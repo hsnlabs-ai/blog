@@ -7,9 +7,9 @@ description: Posts e notas de campo sobre arquitetura de agentes enterprise, ont
 
 <img src="../assets/images/author/hugo-nascimento.jpg" alt="Hugo S. Nascimento" class="author-photo" width="200" height="250" loading="eager" />
 
-Empresário, consultor e diretor de tecnologia e produto como CPTO. Pioneiro na implementação de sistemas agênticos em produção para grandes contas e referência na aplicação dessas arquiteturas desde 2022.
+Empresário, consultor e Founder e CPTO na Eva e na hsnlabs. Com dez anos de atuação no mercado B2B, venho lançando agentes de IA em produção desde 2023 e acumulando mais de 1 milhão de interações entre humanos e agentes no dia a dia.
 
-Meu foco operacional é **Arquitetura de Agentes Enterprise**. Construo arquiteturas multiagente customizadas sobre ontologias de domínio executáveis para operações corporativas de missão crítica. Substituo operações manuais frágeis de BPO e gargalos de TI legada por forças de trabalho digitais autônomas que não alucinam nem falham em produção.
+À frente da hsnlabs, acelero empresas de rápido crescimento na adoção de Agentic AI sem amadorismo, conectando dados vivos de sistemas legados, travando fluxos sensíveis fora do modelo e garantindo observabilidade em produção. Começamos pelo Agentic Bootcamp como modelo de trabalho para validar os primeiros agentes em ambiente controlado antes da escala.
 
 Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unipar Carbocloro**, **LWSA**, **Turbi**, **Caju**, **Cast Group** e **Insi**.
 

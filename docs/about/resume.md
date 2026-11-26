@@ -2,18 +2,18 @@
 
 <img src="../../assets/images/author/hugo-nascimento-bio.jpg" alt="Hugo S. Nascimento — Professional Timeline & Leadership" class="author-photo" width="200" height="250" loading="eager" />
 
-Entrepreneur, consultant, and Chief Product & Technology Officer (CPTO), Hugo Nascimento is a pioneer in deploying agentic systems in production for enterprise clients and a leading reference in the field since 2022.
+Entrepreneur, consultant, and Chief Product & Technology Officer (CPTO). With ten years in the B2B market, Hugo Nascimento has been launching AI agents in production since 2023, accumulating over 1 million daily interactions between humans and agents.
 
 ## Current Roles
 
-### Eva People — CPTO
-December 2024 to Present
-Leading B2B SaaS enterprise onboarding platform. Replacing synchronous manual training with measurable digital ramp-up systems. Stack: Google Cloud Platform, Python.
-
-### hsnlabs — Founder & Managing Partner
-November 2020 to Present
-Forward Deployed Engineering boutique building resilient multi-agent architectures on executable business ontologies for mission-critical enterprise operations.
+### hsnlabs — Founder & CPTO
+Agentic AI Adoption Boutique
+Accelerating fast-growing enterprises to adopt Agentic AI without amateurism by integrating live legacy data, enforcing deterministic workflows outside the model, and building production observability through the Agentic Bootcamp working model.
 Portfolio of delivered engagements includes Deloitte, Santander, Softplan, Unipar Carbocloro, LWSA, Turbi, Caju, Cast Group, and Insi.
+
+### Eva People — Founder & CPTO
+November 2020 to Present
+Leading B2B SaaS enterprise onboarding and workforce operations platform. Launching production AI agents since 2023, accumulating over 1 million daily interactions between humans and agents. Stack: Google Cloud Platform, Python.
 
 ### SMU Investimentos — Startup Investor
 August 2021 to Present

@@ -165,4 +165,4 @@ Whatever platform you select, the operational invariant remains identical: **nev
 - <a href="/blog/post/braintrust-evals-cicd-langgraph-agent-architecture/">Braintrust Evals & LangGraph: Replacing Vibe Checks with Deterministic CI/CD</a>
 - <a href="/blog/post/the-poc-graveyard/">Why Agents Fail: The PoC Graveyard</a>
 - <a href="https://www.langchain.com/blog/how-we-build-evals-for-deep-agents">Original LangChain Study: How We Build Evals for Deep Agents</a>
-- <a href="https://hsnlabs.ai/bootcamp/">Apply for the hsnlabs Five-Day Architecture Bootcamp</a>
+- <a href="https://hsnlabs.ai/bootcamp/">Explore the hsnlabs Agentic Bootcamp™</a>

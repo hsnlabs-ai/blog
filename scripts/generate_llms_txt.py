@@ -46,11 +46,11 @@ def main():
 
     header = """# hsnlabs
 
-> AI architecture consulting boutique solving why AI agents fail in production. We handle the complete lifecycle: ontology design, infrastructure, orchestration, and continuous evaluation in production.
+> Agentic AI adoption boutique led by Founder & CPTO Hugo S. Nascimento across Eva People and hsnlabs. Ten years in the B2B market, launching AI agents in production since 2023 with over 1 million daily interactions between humans and agents. We handle ontology design, legacy system integration, deterministic guardrails outside the model, and continuous production observability.
 
 ## Canonical Positioning & Value Proposition
 - Overview: https://hsnlabs.ai/
-hsnlabs is an AI architecture consulting boutique. We build production-grade deep agents tailored to the real business ontology of your enterprise.
+hsnlabs accelerates fast-growing enterprises in adopting Agentic AI without amateurism, deploying reliable production agents tailored to real business data.
 - Why AI Agents Fail in Production: https://hsnlabs.ai/#services
 Over ninety percent of enterprise agent proofs of concept fail when transitioning to production because stochastic models hit legacy systems, unmanaged drift, and rigid business rules. We solve runtime failure through hybrid engineering.
 - Consulting Over Staffing: https://hsnlabs.ai/#services
@@ -72,9 +72,9 @@ Governing the complete Agent Development Lifecycle using market standards like L
 - Agentic AI Advisory: https://hsnlabs.ai/advisory/
 Guiding C-levels through the structural transformation required to protect market share, defend unit margins, and deploy autonomous workflows safely. Core pillars: Operating Models, Margin Defense, Progressive Migration, and Executive Governance.
 
-## Entry Engagement: Agentic Bootcamp™
+## Entry Working Model: Agentic Bootcamp™
 - Bootcamp Deployment Protocol: https://hsnlabs.ai/bootcamp/
-An intensive 1-to-5-day Forward Deployed Engineering sprint inside client infrastructure. We validate data access, connect tools, and deliver a working sandbox prototype and executive business case with verified operational ROI. Qualifying enterprise accounts unlock fully sponsored terms or a 100% Performance Rebate credited toward production rollout.
+Entry working model inside client infrastructure to validate data access, connect legacy tools, enforce deterministic workflows outside the model, and deploy a controlled production prototype with verified operational ROI before enterprise-wide scaling. Backed by US$ 5,000 in ecosystem credits and a 100% Performance Rebate for qualified accounts.
 
 ## Regulated Enterprise Verticals
 - Banking and Capital Markets: https://hsnlabs.ai/#verticals

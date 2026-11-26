@@ -16,17 +16,17 @@ image: assets/images/posts/manifesto/cover.webp
 
 <!-- more -->
 
-*Context: Over five years building Eva and serving dozens of enterprise clients, I learned how AI agents actually behave in production by failing repeatedly in the trenches. Here is why I decided to stop saying no to advisory projects and launch hsnlabs.*
+*Context: Across ten years in the B2B market and leading Eva, I have been launching AI agents in production since 2023 and accumulating over 1 million daily interactions between humans and agents. Here is why I decided to stop saying no to advisory projects and launch hsnlabs.*
 
 Eva stands for employ virtual agents. 
 
-For the past five years leading Eva as founder and CPTO, I have lived entirely in the enterprise AI trenches. Long before generative artificial intelligence became the dominant tech talking point, we were already building, testing, and deploying virtual workers into complex corporate environments.
+Across ten years in the B2B market and leading Eva as Founder & CPTO since 2020, I have lived in the enterprise software trenches. Since 2023, we have been launching AI agents in production inside complex corporate environments, accumulating over 1 million daily interactions between humans and agents.
 
 Along that journey, we had the privilege of working with dozens of enterprise clients across multiple industries, including organizations such as Deloitte, Santander, Unipar, Softplan, Cast Group, LWSA, Turbi, and Caju.
 
 I did not learn agent architecture from academic research papers or YouTube demos. I learned it the hard way: by failing in production.
 
-Over five years of shipping real software to real enterprise users, I watched every conceivable point of failure occur in live environments. I saw prompts silently drift after upstream model updates. I watched microservices choke on unexpected database formats. I saw unconstrained reasoning loops fire redundant calls, and I saw how fragile conversational interfaces collapse the moment they encounter dirty corporate data. 
+Since launching production agents in 2023 for real enterprise users, I watched every conceivable point of failure occur in live environments. I saw prompts silently drift after upstream model updates. I watched microservices choke on unexpected database formats. I saw unconstrained reasoning loops fire redundant calls, and I saw how fragile conversational interfaces collapse the moment they encounter dirty corporate data. 
 
 Through hundreds of iterations, emergency patches, and sleepless nights, we figured out what actually works: rigid schemas, domain ontologies, finite state machines, and continuous production tracing.
 
@@ -60,7 +60,7 @@ The future is not about replacing human workers with cold automation. The future
 
 That transition cannot be achieved through theoretical presentations or fragile chatbot wrappers. It requires deep systems engineering: complete lifecycle management spanning business ontology design, secure infrastructure, bounded orchestration, and continuous evaluation in production.
 
-hsnlabs is the engineering boutique I built to partner with enterprise leaders who are already actively pursuing this transition and demand production systems that do not break.
+hsnlabs is the Agentic AI adoption boutique I built to accelerate fast-growing enterprises out of amateur experimentation into reliable production agents, starting from our Agentic Bootcamp working model.
 
 <figure class="article-editorial-figure landscape">
   <img src="../../assets/images/posts/manifesto/hugo-nascimento-manifesto-mesa.jpg" alt="Hugo S. Nascimento — Founder & Managing Partner at hsnlabs" loading="lazy" width="1200" height="800">
@@ -73,10 +73,10 @@ hsnlabs is the engineering boutique I built to partner with enterprise leaders w
 - <a href="../latam-airlines-case-study/">LATAM Airlines: Production Agents in a 3 Percent Margin Business</a>
 - <a href="../unconstrained-agents-finite-state-machines/">Case Study: 42 Calls in a Loop at 2 AM</a>
 - <a href="../autonomous-negotiations-collections-contracts/">High-Velocity Operations: Autonomous Negotiation, Collections, and Contract Execution</a>
-- <a href="https://hsnlabs.ai/bootcamp/">Apply for the hsnlabs Five-Day Architecture Bootcamp</a>
+- <a href="https://hsnlabs.ai/bootcamp/">Explore the hsnlabs Agentic Bootcamp™</a>
 
 ## Strategic Resources and Related Essays
 - <a href="../bpo-replacement-matrix/">The BPO Replacement Matrix: Operational and Financial Metrics</a>
 - <a href="../kafka-metamorfose-ia-futuro-do-trabalho/">De 1915 a Era da IA: Kafka, utilitarismo e o valor do trabalho</a>
 - <a href="../collapse-of-legacy-rpa/">The RPA Market Is Collapsing</a>
-- <a href="https://hsnlabs.ai/bootcamp/">Apply for the hsnlabs Five-Day Architecture Bootcamp</a>
+- <a href="https://hsnlabs.ai/bootcamp/">Explore the hsnlabs Agentic Bootcamp™</a>

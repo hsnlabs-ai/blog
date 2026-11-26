@@ -15,17 +15,17 @@ image: assets/images/posts/manifesto/cover.webp
 
 <!-- more -->
 
-*Contexto: Ao longo de cinco anos construindo a Eva e atendendo dezenas de clientes corporativos, aprendi como agentes de IA realmente se comportam em produção falhando repetidamente nas trincheiras. Aqui explico por que decidi parar de recusar projetos de advisory e fundei a hsnlabs.*
+*Contexto: Com dez anos no mercado B2B e à frente da Eva, venho lançando agentes de IA em produção desde 2023 e acumulando mais de 1 milhão de interações entre humanos e agentes no dia a dia. Aqui explico por que decidi parar de recusar projetos de advisory e fundei a hsnlabs.*
 
 Eva significa employ virtual agents. 
 
-Nos últimos cinco anos liderando a Eva como fundador e CPTO, vivi inteiramente nas trincheiras da IA corporativa. Muito antes de a inteligência artificial generativa se tornar o assunto dominante na tecnologia, nos já estávamos construindo, testando e implantando trabalhadores virtuais em ambientes corporativos complexos.
+Nos últimos anos liderando a Eva como Founder e CPTO desde 2020, dentro de uma trajetória de dez anos no mercado B2B, vivi as trincheiras da operação corporativa. Desde 2023 lançamos agentes de IA em produção em ambientes complexos, acumulando mais de 1 milhão de interações diárias entre humanos e agentes.
 
 Ao longo dessa jornada, tivemos o privilégio de trabalhar com dezenas de clientes corporativos em múltiplos setores, incluindo organizações como Deloitte, Santander, Unipar, Softplan, Cast Group, LWSA, Turbi e Caju.
 
 Não aprendi arquitetura de agentes em artigos acadêmicos ou demonstrações de YouTube. Aprendi do jeito difícil: falhando em produção.
 
-Ao longo de cinco anos entregando software real para usuários corporativos reais, acompanhei cada ponto de falha concebível acontecer em ambientes vivos. Vi prompts sofrerem deriva silenciosa após atualizações de modelos. Vi microsservicos engasgarem com formatos inesperados de bancos de dados. Vi loops de raciocínio sem limites dispararem chamadas redundantes, e vi como interfaces conversacionais frágeis colapsam no instante em que encontram dados corporativos sujos. 
+Lançando agentes em produção desde 2023 para usuários corporativos reais, acompanhei cada ponto de falha concebível acontecer em ambientes vivos. Vi prompts sofrerem deriva silenciosa após atualizações de modelos. Vi microsservicos engasgarem com formatos inesperados de bancos de dados. Vi loops de raciocínio sem limites dispararem chamadas redundantes, e vi como interfaces conversacionais frágeis colapsam no instante em que encontram dados corporativos sujos. 
 
 Após centenas de iterações, correções de emergência e noites sem dormir, descobrimos o que realmente funciona: esquemas rígidos, ontologias de domínio, máquinas de estados finitos e rastreamento contínuo em produção.
 
@@ -59,7 +59,7 @@ O futuro não se resume a substituir trabalhadores humanos por automação fria.
 
 Essa transição não pode ser alcançada por meio de apresentações teóricas ou wrappers frágeis de chatbot. Ela exige engenharia profunda de sistemas: gestão completa do ciclo de vida cobrindo design de ontologias de negócio, infraestrutura segura, orquestração delimitada e avaliação contínua em produção.
 
-A hsnlabs é a boutique de engenharia que construí para trabalhar em parceria com líderes empresariais que já estão buscando ativamente essa transição e exigem sistemas em produção que não quebrem.
+A hsnlabs é a boutique de Adoção de Agentic AI que construí para acelerar empresas de rápido crescimento a saírem da experimentação amadora para agentes confiáveis em produção, começando pelo nosso Agentic Bootcamp como modelo de trabalho.
 
 <figure class="article-editorial-figure landscape">
   <img src="../../../assets/images/posts/manifesto/hugo-nascimento-manifesto-mesa.jpg" alt="Hugo S. Nascimento — Fundador da hsnlabs" loading="lazy" width="1200" height="800">
@@ -74,8 +74,8 @@ A hsnlabs é a boutique de engenharia que construí para trabalhar em parceria c
 - <a href="/blog/pt/post/negociacoes-autonomas-cobranca-contratos/">Operações em Alta Velocidade: Negociação Autônoma, Cobrança e Contratos</a>
 - <a href="https://hsnlabs.ai/bootcamp/">Conhecer o Agentic Bootcamp™ da hsnlabs</a>
 
-## Recursos Estrategicos e Posts Relacionados
-- <a href="/blog/pt/post/matriz-substituicao-bpo/">A Matriz de Substituicao de BPO: Metricas Operacionais e Financeiras</a>
+## Recursos Estratégicos e Posts Relacionados
+- <a href="/blog/pt/post/matriz-substituicao-bpo/">A Matriz de Substituição de BPO: Métricas Operacionais e Financeiras</a>
 - <a href="/blog/pt/post/kafka-metamorfose-ia-futuro-do-trabalho/">De 1915 a Era da IA: Kafka, utilitarismo e o valor do trabalho</a>
-- <a href="/blog/pt/post/colapso-rpa-legado/">O Mercado de RPA Esta em Colapso</a>
+- <a href="/blog/pt/post/colapso-rpa-legado/">O Mercado de RPA Está em Colapso</a>
 - <a href="https://hsnlabs.ai/bootcamp/">Conhecer o Agentic Bootcamp™ da hsnlabs</a>

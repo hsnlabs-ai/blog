@@ -77,7 +77,7 @@ def update_spoke_en(slug, hub_slug, siblings):
         f'- <a href="../{hub_slug}/">{hub_info["title_en"]}</a>\n'
         f'- <a href="../{siblings[0]}/">{sib1_info["title_en"]}</a>\n'
         f'- <a href="../{siblings[1]}/">{sib2_info["title_en"]}</a>\n'
-        '- <a href="https://hsnlabs.ai/bootcamp">Apply for the hsnlabs Five-Day Architecture Bootcamp</a>'
+        '- <a href="https://hsnlabs.ai/bootcamp">Explore the hsnlabs Agentic Bootcamp™</a>'
     )
     
     pattern = r"## Strategic Resources and Related (?:Essays|Posts)[\s\S]*?(?=\n## |\Z)"
@@ -137,7 +137,7 @@ def update_hub_en(hub_slug, spokes):
     for sp in spokes:
         sp_info = posts_map[sp]
         lines.append(f'- <a href="../{sp}/">{sp_info["title_en"]}</a>')
-    lines.append('- <a href="https://hsnlabs.ai/bootcamp">Apply for the hsnlabs Five-Day Architecture Bootcamp</a>')
+    lines.append('- <a href="https://hsnlabs.ai/bootcamp">Explore the hsnlabs Agentic Bootcamp™</a>')
     new_section = "\n".join(lines)
     
     pattern = r"## (?:Related Field Notes and Technical Spokes|Strategic Resources and Related Essays)[\s\S]*?(?=\n## |\Z)"
