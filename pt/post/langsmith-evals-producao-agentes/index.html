@@ -199,7 +199,7 @@
                 <a href="../estudo-caso-lu-magalu-whatsapp-agentes-ia/">Lu do Magalu no WhatsApp: do desvio de escopo à trava de identidade em produção</a>
                 
                 <div class="blog-sidebar-post-meta">
-                    <span class="blog-sidebar-date" data-date="2026-11-16">há 10 dias</span>
+                    <span class="blog-sidebar-date" data-date="2026-11-16">há 14 dias</span>
                 </div>
                 
             </li>
@@ -208,7 +208,7 @@
                 <a href="./">LangSmith e evals em produção: como medir agentes antes do erro</a>
                 
                 <div class="blog-sidebar-post-meta">
-                    <span class="blog-sidebar-date" data-date="2026-11-15">há 11 dias</span>
+                    <span class="blog-sidebar-date" data-date="2026-11-15">há 15 dias</span>
                 </div>
                 
             </li>
@@ -217,7 +217,7 @@
                 <a href="../loop-engineering-controle-custos-agentes/">Loop Engineering: como controlar agentes de IA sem estourar custos</a>
                 
                 <div class="blog-sidebar-post-meta">
-                    <span class="blog-sidebar-date" data-date="2026-11-14">há 12 dias</span>
+                    <span class="blog-sidebar-date" data-date="2026-11-14">há 16 dias</span>
                 </div>
                 
             </li>
@@ -226,7 +226,7 @@
                 <a href="../context-engineering-engenharia-de-contexto-agentes/">Context Engineering: engenharia de contexto para agentes em produção</a>
                 
                 <div class="blog-sidebar-post-meta">
-                    <span class="blog-sidebar-date" data-date="2026-11-13">há 13 dias</span>
+                    <span class="blog-sidebar-date" data-date="2026-11-13">há 17 dias</span>
                 </div>
                 
             </li>
@@ -235,7 +235,7 @@
                 <a href="../o-que-sao-agentes-de-ia-producao/">O que são agentes de IA na prática corporativa além de chatbots</a>
                 
                 <div class="blog-sidebar-post-meta">
-                    <span class="blog-sidebar-date" data-date="2026-11-12">há 14 dias</span>
+                    <span class="blog-sidebar-date" data-date="2026-11-12">há 18 dias</span>
                 </div>
                 
             </li>
@@ -483,23 +483,10 @@
 <p><strong>Resumo executivo para lideranças de tecnologia:</strong> Aumentar o volume de testes não torna um agente mais confiável. Cada eval exerce pressão sobre seus prompts, descrições de ferramentas e harness. Ao curar datasets direcionados por capacidade no LangSmith, separar testes de unidade do SDK das avaliações de modelo e medir eficiência de trajetória além da acurácia, a engenharia bloqueia regressões em CI antes que loops quebrados cheguem ao usuário final.</p>
 </blockquote>
 <hr />
-<h2 id="nota-de-diligencia-e-atribuicao">Nota de diligência e atribuição</h2>
-<p>Esta análise técnica sintetiza e atribui de forma transparente as práticas de engenharia publicadas pelo time da LangChain em <a href="https://www.langchain.com/blog/how-we-build-evals-for-deep-agents">How We Build Evals for Deep Agents</a>, em conjunto com a documentação oficial da plataforma:</p>
-<ul>
-<li><strong>Estudo original de referência:</strong> metodologia da engenharia da LangChain para curadoria, métricas e execução de evals no Deep Agents, Fleet e Open SWE, publicada no <a href="https://www.langchain.com/blog/how-we-build-evals-for-deep-agents">Blog da LangChain</a>.</li>
-<li><strong>Especificação da plataforma LangSmith:</strong> cascatas de rastreamento, experimentos com datasets, avaliadores online e agentes de análise de rastros, disponível na <a href="https://docs.smith.langchain.com/">Documentação do LangSmith</a>.</li>
-<li><strong>Harness open source Deep Agents:</strong> código aberto do agente e da arquitetura de evals disponível no <a href="https://github.com/langchain-ai/deepagents">Repositório Deep Agents no GitHub</a>.</li>
-</ul>
-<hr />
 <h2 id="1-por-que-mais-evals-nao-significam-agentes-melhores">1. Por que mais evals não significam agentes melhores</h2>
 <p>Pilotos corporativos de IA raramente morrem por falta de inteligência bruta no modelo fundacional. Eles acabam enterrados no <a href="/blog/pt/post/cemiterio-de-pocs/">Cemitério de PoCs</a> porque o time não consegue provar se um ajuste de prompt ou troca de modelo melhorou o fluxo real ou quebrou silenciosamente três rotinas vizinhas.</p>
-<p>Quando finalmente decide testar, a reação padrão da equipe é acumular volume. O time importa quinhentas perguntas genéricas de mercado, roda um benchmark amplo e comemora quando a média sobe de setenta e dois para oitenta e quatro por cento.</p>
+<p>Quando finalmente decide testar, a reação padrão da equipe é acumular volume. O time importa 500 perguntas genéricas de mercado, roda um benchmark amplo e comemora quando a média sobe de 72% para 84%.</p>
 <p>A engenharia da LangChain vai direto ao ponto no trabalho com Deep Agents: <strong>mais evals não significam agentes melhores</strong>.</p>
-<div style="display: flex; align-items: center; gap: 14px; margin: 20px 0; padding: 14px 18px; background: #0E1017; border: 1px solid #222736;">
-  <img src="../../../assets/stack/deepagents-oss-lockup-dark.svg" alt="Deep Agents OSS" style="height: 28px; width: auto;" loading="lazy">
-  <span style="font-size: 0.85rem; color: #94A3B8; font-family: 'Inter', sans-serif;">Harness open source e agnóstico de modelo que sustenta produtos como Fleet e Open SWE, avaliado com suítes direcionadas no LangSmith.</span>
-</div>
-
 <p>Cada teste mantido na suíte funciona como um vetor que empurra o comportamento do agente. Se um eval falha por leitura ineficiente de arquivos, o engenheiro ajusta o prompt de sistema ou a descrição da ferramenta <code>read_file</code> até passar. Manter testes ruidosos e distantes da operação empurra o sistema para teatro de benchmark em vez de confiabilidade em produção.</p>
 <p>Para evitar essa armadilha, a LangChain aplica três regras práticas no Deep Agents:</p>
 <ul>
@@ -566,9 +553,6 @@
     B --&gt; C["3. Acurácia e Eficiência de Trajetória&lt;br&gt;Razão de Passos, Razão de Ferramentas, Latência e Taxa de Resolução"]
     C --&gt; D["4. Travas de Regressão por Tag em CI&lt;br&gt;Pytest e GitHub Actions Bloqueando Deriva Antes do Deploy"]</code></pre>
 <hr />
-<blockquote>
-<p><strong>[Agentes] x [a Gente]</strong> — Fora do hype, discutimos como Agentic AI multiplica e alavanca a capacidade laboral humana. Análises quinzenais publicadas na newsletter de Hugo S. Nascimento no LinkedIn com mais de 1.600 assinantes. <a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7397999984089935872">Acompanhar no LinkedIn ↗</a></p>
-</blockquote>
 <h2 id="3-medindo-eficiencia-de-trajetoria-alem-da-acuracia-binaria">3. Medindo eficiência de trajetória além da acurácia binária</h2>
 <p>Acurácia é apenas a linha de corte inicial. Se o modelo não resolve as tarefas críticas com consistência, o restante não importa. A LangChain mede correção com asserções determinísticas em Python para regras estruturais, correspondência exata em benchmarks como o BFCL e LLM como juiz apenas onde a validação é semântica, como checar se o agente gravou a preferência correta na memória.</p>
 <p>Quando vários modelos passam dessa barreira, a <strong>eficiência de trajetória</strong> define quem sobrevive em produção. Dois modelos que entregam a mesma resposta correta podem operar de forma oposta nos bastidores. Um deles consome turnos extras, dispara ferramentas desnecessárias e multiplica o tempo de resposta. Em fluxos ligados a ERPs ou atendimento corporativo, esse excesso explode a fatura de API, gera timeouts em cascata e derruba a experiência do usuário.</p>
@@ -598,19 +582,19 @@
 <td style="text-align: left;"><strong>Step ratio</strong></td>
 <td style="text-align: left;">Passos observados sobre passos ideais</td>
 <td style="text-align: left;"><code>6 / 4 = 1.50</code></td>
-<td style="text-align: left;">Cinquenta por cento mais turnos do que o ótimo; quanto menor, melhor</td>
+<td style="text-align: left;">50% mais turnos do que o ótimo; quanto menor, melhor</td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Tool call ratio</strong></td>
 <td style="text-align: left;">Chamadas observadas sobre chamadas ideais</td>
 <td style="text-align: left;"><code>5 / 4 = 1.25</code></td>
-<td style="text-align: left;">Vinte e cinco por cento mais chamadas do que o ótimo; quanto menor, melhor</td>
+<td style="text-align: left;">25% mais chamadas do que o ótimo; quanto menor, melhor</td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Latency ratio</strong></td>
 <td style="text-align: left;">Latência observada sobre latência ideal</td>
 <td style="text-align: left;"><code>14 / 8 = 1.75</code></td>
-<td style="text-align: left;">Setenta e cinco por cento mais lento que a referência; quanto menor, melhor</td>
+<td style="text-align: left;">75% mais lento que a referência; quanto menor, melhor</td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Solve rate</strong></td>
@@ -627,6 +611,9 @@
 </figure>
 
 <hr />
+<blockquote>
+<p><strong>[Agentes] x [a Gente]</strong> — Fora do hype, discutimos como Agentic AI multiplica e alavanca a capacidade laboral humana. Análises quinzenais publicadas na newsletter de Hugo S. Nascimento no LinkedIn com mais de 1.600 assinantes. <a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7397999984089935872">Acompanhar no LinkedIn ↗</a></p>
+</blockquote>
 <h2 id="4-executando-suites-por-tag-no-pipeline-de-cicd">4. Executando suítes por tag no pipeline de CI/CD</h2>
 <p>Avaliação só protege a empresa quando roda automaticamente antes de o código entrar em produção. No repositório do Deep Agents, as suítes são executadas via <code>pytest</code> dentro do GitHub Actions, garantindo um ambiente limpo e reprodutível a cada alteração.</p>
 <p>Rodar todos os modelos contra toda a suíte em cada commit rapidamente inviabiliza o orçamento. Ao etiquetar cada teste por categoria funcional, como <code>file_operations</code> ou <code>tool_use</code>, o time dispara apenas os recortes afetados por uma mudança de ferramenta, estratégia de busca ou troca de modelo.</p>

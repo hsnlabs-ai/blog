@@ -199,7 +199,7 @@
                 <a href="../estudo-caso-lu-magalu-whatsapp-agentes-ia/">Lu do Magalu no WhatsApp: do desvio de escopo à trava de identidade em produção</a>
                 
                 <div class="blog-sidebar-post-meta">
-                    <span class="blog-sidebar-date" data-date="2026-11-16">há 10 dias</span>
+                    <span class="blog-sidebar-date" data-date="2026-11-16">há 14 dias</span>
                 </div>
                 
             </li>
@@ -208,7 +208,7 @@
                 <a href="../langsmith-evals-producao-agentes/">LangSmith e evals em produção: como medir agentes antes do erro</a>
                 
                 <div class="blog-sidebar-post-meta">
-                    <span class="blog-sidebar-date" data-date="2026-11-15">há 11 dias</span>
+                    <span class="blog-sidebar-date" data-date="2026-11-15">há 15 dias</span>
                 </div>
                 
             </li>
@@ -217,7 +217,7 @@
                 <a href="../loop-engineering-controle-custos-agentes/">Loop Engineering: como controlar agentes de IA sem estourar custos</a>
                 
                 <div class="blog-sidebar-post-meta">
-                    <span class="blog-sidebar-date" data-date="2026-11-14">há 12 dias</span>
+                    <span class="blog-sidebar-date" data-date="2026-11-14">há 16 dias</span>
                 </div>
                 
             </li>
@@ -226,7 +226,7 @@
                 <a href="../context-engineering-engenharia-de-contexto-agentes/">Context Engineering: engenharia de contexto para agentes em produção</a>
                 
                 <div class="blog-sidebar-post-meta">
-                    <span class="blog-sidebar-date" data-date="2026-11-13">há 13 dias</span>
+                    <span class="blog-sidebar-date" data-date="2026-11-13">há 17 dias</span>
                 </div>
                 
             </li>
@@ -235,7 +235,7 @@
                 <a href="./">O que são agentes de IA na prática corporativa além de chatbots</a>
                 
                 <div class="blog-sidebar-post-meta">
-                    <span class="blog-sidebar-date" data-date="2026-11-12">há 14 dias</span>
+                    <span class="blog-sidebar-date" data-date="2026-11-12">há 18 dias</span>
                 </div>
                 
             </li>
@@ -483,19 +483,6 @@
 <p><strong>Resumo executivo para lideranças de tecnologia:</strong> Um agente de IA não é um chatbot conectado a PDFs. Na engenharia de software, trata-se de um sistema que utiliza um modelo de linguagem para decidir o fluxo de controle da aplicação em tempo de execução. Transferir decisões de fluxo para modelos probabilísticos sem governança gera falhas silenciosas em ERPs e riscos diretos à LGPD. Empresas superam o cemitério de pilotos escolhendo o menor nível de autonomia necessário, ancorando ações em máquinas de estado delimitadas e instrumentando cada execução com observabilidade contínua.</p>
 </blockquote>
 <hr />
-<h2 id="nota-de-diligencia-e-especificacoes-tecnicas">Nota de diligência e especificações técnicas</h2>
-<p>As definições conceituais, a escala de autonomia e os dados de mercado apresentados neste post baseiam-se em documentação técnica oficial e estudos primários do setor:</p>
-<ul>
-<li><strong>Estudo original da LangChain:</strong> análise "What is an AI agent?" sobre posse do fluxo de controle, espectro de autonomia em seis níveis, ciclo de vida de desenvolvimento de agentes e telemetria em produção, disponível em <a href="https://www.langchain.com/blog/what-is-an-agent">LangChain Blog: What Is an AI Agent</a>.</li>
-<li><strong>Documentação de engenharia LangChain e LangGraph:</strong> especificações de orquestração com estado e ferramentas tipadas para ambientes corporativos, disponível em <a href="https://www.langchain.com/">LangChain Platform Documentation</a>.</li>
-<li><strong>Prática LangChain e LangGraph da hsnlabs:</strong> arquitetura de referência para agentes em produção e observabilidade aplicada a empresas brasileiras, disponível em <a href="https://hsnlabs.ai/langchain/">Engenharia LangChain e LangGraph da hsnlabs</a>.</li>
-</ul>
-<div style="display: flex; align-items: center; gap: 14px; margin: 20px 0; padding: 14px 18px; background: #0E1017; border: 1px solid #222736;">
-  <img src="../../../assets/stack/langchain-oss-lockup-dark.svg" alt="Arquitetura LangChain OSS" style="height: 28px; width: auto;" loading="lazy">
-  <span style="font-size: 0.85rem; color: #94A3B8; font-family: 'Inter', sans-serif;">Arquitetura de agentes em produção unindo fluxo de controle decidido por LLM, máquinas de estado em LangGraph e observabilidade contínua no LangSmith.</span>
-</div>
-
-<hr />
 <h2 id="1-o-que-sao-agentes-de-ia-na-engenharia-de-software">1. O que são agentes de IA na engenharia de software</h2>
 <p>O termo muda conforme quem o pronuncia. Fornecedores comerciais usam a palavra agente para qualquer chatbot de atendimento, enquanto pesquisadores acadêmicos descrevem sistemas totalmente independentes. Após quatro anos colocando sistemas em operação real, a LangChain estabeleceu uma definição objetiva: <strong>um agente de IA é um sistema que usa um grande modelo de linguagem para decidir o fluxo de controle de uma aplicação.</strong></p>
 <p>A Anthropic adota uma formulação complementar: agentes são sistemas nos quais modelos de linguagem conduzem dinamicamente seus próprios processos e o uso de ferramentas, mantendo o controle sobre como concluir a tarefa. Para arquitetos e CTOs, o critério é direto: o agente começa no momento em que o modelo escolhe qual será o próximo passo, em vez de apenas gerar texto dentro de uma sequência fixa programada pelo time de desenvolvimento.</p>
@@ -504,9 +491,9 @@
 <h2 id="2-os-seis-niveis-de-autonomia-entre-fluxos-e-maquinas-de-estado">2. Os seis níveis de autonomia entre fluxos e máquinas de estado</h2>
 <p>Debater se determinada aplicação merece o rótulo de agente desperdiça tempo de diretoria. A indústria automotiva resolveu esse impasse ao adotar a escala numerada de direção autônoma, permitindo que engenheiros discutam requisitos técnicos de cada nível em vez de semântica comercial. Na inteligência artificial corporativa, a mesma clareza vem de enxergar a <strong>autonomia como um espectro</strong>.</p>
 <p>A matriz publicada pela LangChain organiza seis níveis de autonomia conforme quem controla três decisões críticas: quem define a saída de cada etapa, quem decide qual etapa vem a seguir e quem determina o conjunto de etapas disponíveis.</p>
-<figure class="article-editorial-figure">
-  <img src="../../../assets/diagrams/langchain/agent_autonomy_levels.png" alt="Seis níveis de autonomia em aplicações com LLM do código determinístico ao agente autônomo" loading="lazy">
-  <figcaption class="editorial-caption">Seis níveis de autonomia em aplicações com LLM, estudo publicado pela LangChain, detalhando quem controla a saída da etapa, a próxima transição e as ações disponíveis.</figcaption>
+<figure class="article-editorial-figure landscape">
+  <img src="../../../assets/diagrams/autonomy-levels-pt.png" alt="Seis níveis de autonomia em aplicações com LLM do código determinístico ao agente autônomo" loading="lazy">
+  <figcaption class="editorial-caption">Seis níveis de autonomia em aplicações com LLM, detalhando quem controla a saída da etapa, a próxima transição e o espaço de ações disponíveis.</figcaption>
 </figure>
 
 <p>À medida que o modelo assume mais decisões, o sistema migra de fluxos conduzidos por código humano para ciclos executados pelo próprio agente:</p>
@@ -660,11 +647,12 @@
     <img src="../../../assets/diagrams/canvas_processos_thumb.png" alt="The Agentic Canvas" loading="lazy">
   </div>
 </aside>
-<h2 id="recursos-estrategicos-e-leituras-relacionadas">Recursos estratégicos e leituras relacionadas</h2>
+<h2 id="referencias-tecnicas-e-leituras-relacionadas">Referências técnicas e leituras relacionadas</h2>
 <ul>
 <li><a href="https://hsnlabs.ai/langchain/">Engenharia de produção LangChain e LangGraph da hsnlabs</a></li>
+<li><a href="https://www.langchain.com/blog/what-is-an-agent">Estudo original da LangChain: What Is an AI Agent</a></li>
 <li><a href="/blog/pt/post/chatbot-vs-agente/">Chatbot vs agente: por que substituir BPOs exige ontologias em produção</a></li>
-<li><a href="/blog/pt/post/estudo-caso-latam-airlines/">LATAM Airlines: agentes em produção com margem de 3 por cento</a></li>
+<li><a href="/blog/pt/post/estudo-caso-latam-airlines/">LATAM Airlines: agentes em produção com margem de 3%</a></li>
 <li><a href="/blog/pt/post/arquitetura-agentes-braintrust-evals-cicd-langgraph/">Braintrust Evals e LangGraph: substituindo testes manuais por CI/CD determinístico</a></li>
 <li><a href="/blog/pt/post/cemiterio-de-pocs/">Por que agentes falham: o cemitério de PoCs</a></li>
 </ul>
