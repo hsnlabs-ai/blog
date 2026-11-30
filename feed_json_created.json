@@ -13,6 +13,27 @@
     "language": "en",
     "items": [
         {
+            "id": "https://hsnlabs.ai/blog/post/gtm-less-funnel-more-market-gravity/",
+            "url": "https://hsnlabs.ai/blog/post/gtm-less-funnel-more-market-gravity/",
+            "title": "GTM Is Less About the Funnel and More About Market Gravity",
+            "content_html": "Why pushing strangers through fixed funnel conversion assumptions breaks across micro-niches, and how to build compounding market gravity in B2B.",
+            "image": "https://hsnlabs.ai/blog/assets/images/posts/gtm-less-funnel-more-market-gravity/cover.webp",
+            "date_modified": "2026-11-30T00:00:00+00:00",
+            "date_published": "2026-11-30T00:00:00+00:00",
+            "authors": [
+                {
+                    "name": "Hugo S. Nascimento"
+                }
+            ],
+            "tags": [
+                "Future of Work",
+                "b2b",
+                "economics",
+                "future-of-work",
+                "gtm"
+            ]
+        },
+        {
             "id": "https://hsnlabs.ai/blog/post/lu-magalu-whatsapp-ai-agent-case-study/",
             "url": "https://hsnlabs.ai/blog/post/lu-magalu-whatsapp-ai-agent-case-study/",
             "title": "Lu do Magalu on WhatsApp: From Scope Drift to Identity Locks in Production",
@@ -423,28 +444,6 @@
                 "mcp",
                 "ontology",
                 "operational-ontology"
-            ]
-        },
-        {
-            "id": "https://hsnlabs.ai/blog/post/what-is-an-ontology-for-ai-agents/",
-            "url": "https://hsnlabs.ai/blog/post/what-is-an-ontology-for-ai-agents/",
-            "title": "What Is an Ontology for AI Agents? The Definitive Guide",
-            "content_html": "The complete guide to operational ontologies for enterprise AI agents: why prompt-based systems fail, how to map business invariants into executable code, and how to govern autonomous actions.",
-            "image": "https://hsnlabs.ai/blog/assets/images/posts/what-is-an-ontology-for-ai-agents/cover.webp",
-            "date_modified": "2026-09-27T00:00:00+00:00",
-            "date_published": "2026-09-27T00:00:00+00:00",
-            "authors": [
-                {
-                    "name": "Hugo S. Nascimento"
-                }
-            ],
-            "tags": [
-                "Why Agents Fail",
-                "ai-agents",
-                "architecture",
-                "deterministic-ai",
-                "enterprise",
-                "ontology"
             ]
         }
     ]

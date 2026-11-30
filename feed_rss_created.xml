@@ -13,8 +13,8 @@
     <language>en</language>
 
     
-    <pubDate>Mon, 30 Nov 2026 12:07:56 -0000</pubDate>
-    <lastBuildDate>Mon, 30 Nov 2026 12:07:56 -0000</lastBuildDate>
+    <pubDate>Mon, 30 Nov 2026 12:28:24 -0000</pubDate>
+    <lastBuildDate>Mon, 30 Nov 2026 12:28:24 -0000</lastBuildDate>
     <ttl>1440</ttl>
 
     
@@ -30,6 +30,39 @@
     
 
     
+    
+    <item>
+      <title>GTM Is Less About the Funnel and More About Market Gravity</title>
+      
+      
+        
+      <dc:creator>Hugo S. Nascimento</dc:creator>
+        
+      
+      
+      
+        
+      <category>Future of Work</category>
+        
+      <category>b2b</category>
+        
+      <category>economics</category>
+        
+      <category>future-of-work</category>
+        
+      <category>gtm</category>
+        
+      
+      <description>Why pushing strangers through fixed funnel conversion assumptions breaks across micro-niches, and how to build compounding market gravity in B2B.</description>
+      <link>https://hsnlabs.ai/blog/post/gtm-less-funnel-more-market-gravity/</link>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <source url="https://hsnlabs.ai/blog/feed_rss_created.xml">Hugo Nascimento · Enterprise Agent Architecture</source>
+      
+      <guid isPermaLink="true">https://hsnlabs.ai/blog/post/gtm-less-funnel-more-market-gravity/</guid>
+      
+      <enclosure url="https://hsnlabs.ai/blog/assets/images/posts/gtm-less-funnel-more-market-gravity/cover.webp" type="image/webp" length="0" />
+      
+    </item>
     
     <item>
       <title>Lu do Magalu on WhatsApp: From Scope Drift to Identity Locks in Production</title>
@@ -683,41 +716,6 @@
       <guid isPermaLink="true">https://hsnlabs.ai/blog/post/the-operational-ontology/</guid>
       
       <enclosure url="https://hsnlabs.ai/blog/assets/images/posts/the-operational-ontology/cover.webp" type="image/webp" length="0" />
-      
-    </item>
-    
-    <item>
-      <title>What Is an Ontology for AI Agents? The Definitive Guide</title>
-      
-      
-        
-      <dc:creator>Hugo S. Nascimento</dc:creator>
-        
-      
-      
-      
-        
-      <category>Why Agents Fail</category>
-        
-      <category>ai-agents</category>
-        
-      <category>architecture</category>
-        
-      <category>deterministic-ai</category>
-        
-      <category>enterprise</category>
-        
-      <category>ontology</category>
-        
-      
-      <description>The complete guide to operational ontologies for enterprise AI agents: why prompt-based systems fail, how to map business invariants into executable code, and how to govern autonomous actions.</description>
-      <link>https://hsnlabs.ai/blog/post/what-is-an-ontology-for-ai-agents/</link>
-      <pubDate>Sun, 27 Sep 2026 00:00:00 +0000</pubDate>
-      <source url="https://hsnlabs.ai/blog/feed_rss_created.xml">Hugo Nascimento · Enterprise Agent Architecture</source>
-      
-      <guid isPermaLink="true">https://hsnlabs.ai/blog/post/what-is-an-ontology-for-ai-agents/</guid>
-      
-      <enclosure url="https://hsnlabs.ai/blog/assets/images/posts/what-is-an-ontology-for-ai-agents/cover.webp" type="image/webp" length="0" />
       
     </item>
     

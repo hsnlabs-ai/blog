@@ -7,6 +7,28 @@
   "icon": "https://hsnlabs.ai/blog/assets/brand/symbol/symbol-square-pure-cyan.png",
   "items": [
     {
+      "id": "https://hsnlabs.ai/blog/pt/post/gtm-e-menos-sobre-funil-e-mais-sobre-gravidade-do-mercado/",
+      "url": "https://hsnlabs.ai/blog/pt/post/gtm-e-menos-sobre-funil-e-mais-sobre-gravidade-do-mercado/",
+      "title": "GTM é menos sobre funil e mais sobre gravidade do mercado",
+      "summary": "Por que empurrar desconhecidos por taxas fixas de funil falha em micro nichos e como construir gravidade do mercado em B2B.",
+      "image": "https://hsnlabs.ai/blog/assets/images/posts/gtm-less-funnel-more-market-gravity/cover.webp",
+      "date_published": "2026-11-30T00:00:00+00:00",
+      "language": "pt-BR",
+      "tags": [
+        "Future of Work",
+        "future-of-work",
+        "gtm",
+        "b2b",
+        "economics"
+      ],
+      "authors": [
+        {
+          "name": "Hugo S. Nascimento",
+          "url": "https://hsnlabs.ai"
+        }
+      ]
+    },
+    {
       "id": "https://hsnlabs.ai/blog/pt/post/estudo-caso-lu-magalu-whatsapp-agentes-ia/",
       "url": "https://hsnlabs.ai/blog/pt/post/estudo-caso-lu-magalu-whatsapp-agentes-ia/",
       "title": "Lu do Magalu no WhatsApp: do desvio de escopo à trava de identidade em produção",
