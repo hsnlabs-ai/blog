@@ -86,19 +86,19 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       <div class="blog-row-body">
         <h2 class="blog-row-title">LangChain vs LangGraph vs Deep Agents: quando usar cada um em produção</h2>
         <p class="blog-row-meta">2026-11-11 &bull; Agentic AI</p>
-        <p class="blog-row-description">Comparativo técnico de LangChain vs LangGraph e Deep Agents em produção: entenda quando usar runtime determinístico, middleware ou harness completo.</p>
+        <p class="blog-row-description">Comparativo técnico de LangChain vs LangGraph e Deep Agents em produção no Brasil: escolha entre runtime determinístico, middleware ou harness completo.</p>
       </div>
     </a>
   </article>
   <article class="blog-row blog-post-item" data-page="1" data-category="Why Agents Fail" data-tags="agent-harness,deep-agents,langgraph,architecture,production">
     <a class="blog-row-card-link" href="/blog/pt/post/o-que-e-agent-harness-producao/">
       <div class="blog-row-thumb">
-        <img src="../assets/images/posts/what-is-agent-harness-production/cover.webp" alt="O que é Agent Harness e por que agentes quebram sem ele" loading="lazy">
+        <img src="../assets/images/posts/what-is-agent-harness-production/cover.webp" alt="A Anatomia do Agent Harness em 2026" loading="lazy">
       </div>
       <div class="blog-row-body">
-        <h2 class="blog-row-title">O que é Agent Harness e por que agentes quebram sem ele</h2>
+        <h2 class="blog-row-title">A Anatomia do Agent Harness em 2026</h2>
         <p class="blog-row-meta">2026-11-10 &bull; Por Que Agentes Falham</p>
-        <p class="blog-row-description">O que é agent harness, por que modelos isolados falham na produção corporativa e como Deep Agents e LangGraph resolvem context rot e loops longos.</p>
+        <p class="blog-row-description">A anatomia do agent harness em 2026: por que modelos isolados falham em produção e como arquivos, sandboxes e LangGraph protegem ERPs no Brasil.</p>
       </div>
     </a>
   </article>

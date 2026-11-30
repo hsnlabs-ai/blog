@@ -23,21 +23,6 @@ image: assets/images/posts/what-are-ai-agents-enterprise-production/cover.webp
 
 ---
 
-## Diligence Note and Technical Specifications
-
-The definitions, autonomy taxonomy, and production engineering principles in this post synthesize primary engineering research and official platform documentation:
-
-* **LangChain Primary Architectural Study:** "What is an AI agent?" detailing control-flow ownership, the six-level autonomy spectrum, the Agent Development Lifecycle, and production reliability data, available at <a href="https://www.langchain.com/blog/what-is-an-agent">LangChain Blog: What Is an AI Agent</a>.
-* **LangChain & LangGraph Production Stack:** open-source orchestration and stateful execution frameworks for bounded corporate workflows, available at <a href="https://www.langchain.com/">LangChain Platform Documentation</a>.
-* **hsnlabs LangChain & LangGraph Practice:** independent enterprise deployment patterns and observability architectures, available at <a href="https://hsnlabs.ai/en/langchain/">hsnlabs LangChain & LangGraph Engineering</a>.
-
-<div style="display: flex; align-items: center; gap: 14px; margin: 20px 0; padding: 14px 18px; background: #0E1017; border: 1px solid #222736;">
-  <img src="../../assets/stack/langchain-oss-lockup-dark.svg" alt="LangChain OSS Architecture" style="height: 28px; width: auto;" loading="lazy">
-  <span style="font-size: 0.85rem; color: #94A3B8; font-family: 'Inter', sans-serif;">Production agent architecture combining LLM-directed control flow, bounded LangGraph state machines, and LangSmith runtime observability.</span>
-</div>
-
----
-
 ## 1. What Defines an AI Agent in Software Engineering
 
 Vendors routinely label FAQ chatbots as agents, while academic researchers reserve the term for open-ended autonomous systems. After four years of shipping agents into production, LangChain offers a crisp engineering definition: **an AI agent is a system that uses a large language model to decide the control flow of an application.**
@@ -54,9 +39,9 @@ Arguing whether a system is "truly" an agent wastes executive time. Just as auto
 
 LangChain maps six levels of autonomy across three control decisions: who decides the output of each step, who decides which step comes next, and who decides what steps are available to take.
 
-<figure class="article-editorial-figure">
-  <img src="../../assets/diagrams/langchain/agent_autonomy_levels.png" alt="Six levels of autonomy in LLM applications from deterministic code to autonomous agents" loading="lazy">
-  <figcaption class="editorial-caption">Six levels of autonomy in LLM applications, published by LangChain, mapping control over step output, next step selection, and available action space.</figcaption>
+<figure class="article-editorial-figure landscape">
+  <img src="../../assets/diagrams/autonomy-levels-en.png" alt="Six levels of autonomy in LLM applications from deterministic code to autonomous agents" loading="lazy">
+  <figcaption class="editorial-caption">Six levels of autonomy in LLM applications, mapping control over step output, next step selection, and available action space.</figcaption>
 </figure>
 
 Across this spectrum, systems shift from **human-driven** code paths to **agent-executed** loops:
@@ -149,8 +134,9 @@ Start at the simplest tier on the autonomy spectrum that solves the business bot
 
 ---
 
-## Strategic Resources and Related Reading
+## Technical References and Related Reading
 - <a href="https://hsnlabs.ai/en/langchain/">hsnlabs LangChain & LangGraph Production Engineering</a>
+- <a href="https://www.langchain.com/blog/what-is-an-agent">Original LangChain Study: What Is an AI Agent</a>
 - <a href="/blog/post/chatbot-vs-agent/">Chatbot vs Agent: Why Replacing BPOs Requires Production Guardrails</a>
 - <a href="/blog/post/latam-airlines-case-study/">LATAM Airlines: Production Agents in a 3% Margin Business</a>
 - <a href="/blog/post/braintrust-evals-cicd-langgraph-agent-architecture/">Braintrust Evals & LangGraph: Replacing Vibe Checks with Deterministic CI/CD</a>

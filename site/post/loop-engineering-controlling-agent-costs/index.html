@@ -200,7 +200,7 @@
                 <a href="../lu-magalu-whatsapp-ai-agent-case-study/">Lu do Magalu on WhatsApp: From Scope Drift to Identity Locks in Production</a>
                 
                 <div class="blog-sidebar-post-meta">
-                    <span class="blog-sidebar-date" data-date="2026-11-16">10 days ago</span>
+                    <span class="blog-sidebar-date" data-date="2026-11-16">14 days ago</span>
                 </div>
                 
             </li>
@@ -209,7 +209,7 @@
                 <a href="../langsmith-evals-production-agents/">LangSmith and Production Evals: Measuring Agents Before Failures Hit Users</a>
                 
                 <div class="blog-sidebar-post-meta">
-                    <span class="blog-sidebar-date" data-date="2026-11-15">11 days ago</span>
+                    <span class="blog-sidebar-date" data-date="2026-11-15">15 days ago</span>
                 </div>
                 
             </li>
@@ -218,7 +218,7 @@
                 <a href="./">Loop Engineering: Controlling Production AI Agents Without Runaway Costs</a>
                 
                 <div class="blog-sidebar-post-meta">
-                    <span class="blog-sidebar-date" data-date="2026-11-14">12 days ago</span>
+                    <span class="blog-sidebar-date" data-date="2026-11-14">16 days ago</span>
                 </div>
                 
             </li>
@@ -227,7 +227,7 @@
                 <a href="../context-engineering-enterprise-agents/">Context Engineering for Production Enterprise AI Agents</a>
                 
                 <div class="blog-sidebar-post-meta">
-                    <span class="blog-sidebar-date" data-date="2026-11-13">13 days ago</span>
+                    <span class="blog-sidebar-date" data-date="2026-11-13">17 days ago</span>
                 </div>
                 
             </li>
@@ -236,7 +236,7 @@
                 <a href="../what-are-ai-agents-enterprise-production/">What Are AI Agents in Enterprise Production Beyond Chatbots</a>
                 
                 <div class="blog-sidebar-post-meta">
-                    <span class="blog-sidebar-date" data-date="2026-11-12">14 days ago</span>
+                    <span class="blog-sidebar-date" data-date="2026-11-12">18 days ago</span>
                 </div>
                 
             </li>
@@ -483,22 +483,9 @@
 <p><strong>Executive Summary for Technology Leaders:</strong> Giving a foundation model tools inside an unbounded loop automates failure faster than it automates work. Reliable production systems require <strong>loop engineering</strong>, a disciplined architecture that stacks four distinct control circuits: an inner agent loop for task execution, a verification loop with deterministic graders, an event-driven loop decoupled from synchronous user timeouts, and an outer hill-climbing loop that refines prompts, tools, and guardrails from real production traces.</p>
 </blockquote>
 <hr />
-<h2 id="diligence-note-and-technical-specifications">Diligence Note and Technical Specifications</h2>
-<p>The architectural framework and primitive mappings in this post synthesize primary engineering specifications and open-source agent documentation:</p>
-<ul>
-<li><strong>LangChain Loop Engineering Specification:</strong> detailing the four stacked control loops, <code>create_agent</code>, <code>RubricMiddleware</code>, <code>Fleet</code>, and <code>LangSmith Engine</code>, published in <a href="https://www.langchain.com/blog/the-art-of-loop-engineering">The Art of Loop Engineering</a>, building on Swyx's concept of loopcraft.</li>
-<li><strong>LangGraph Stateful Orchestration Specification:</strong> detailing cyclic state graphs, bounded retry transitions, and native human-in-the-loop interrupts, available at <a href="https://langchain-ai.github.io/langgraph/">LangGraph Technical Documentation</a>.</li>
-<li><strong>hsnlabs Production LangGraph Practice:</strong> enterprise deployment architecture and guardrail playbooks, available at <a href="https://hsnlabs.ai/en/langchain/">hsnlabs LangChain and LangGraph Engineering</a>.</li>
-</ul>
-<hr />
 <h2 id="1-why-single-loop-agents-burn-budget-in-production">1. Why Single-Loop Agents Burn Budget in Production</h2>
 <p>The core algorithm of an AI agent is deceptively simple: give a language model context, wire up external tools, and let it execute actions in a loop until the task is complete.</p>
 <p>In controlled demos, a single loop looks sufficient. In enterprise production, single-loop agents fail silently and expensively. As we documented in <a href="/blog/post/unconstrained-agents-finite-state-machines/">our 2 AM incident audit of 42 recursive API calls</a>, an unconstrained model that hits a database constraint or stale API response keeps retrying variations of the same broken action. Without outer verification, retry ceilings, or trace analysis, those failures compound directly into runaway API bills and land initiatives in <a href="/blog/post/the-poc-graveyard/">the enterprise PoC graveyard</a>.</p>
-<div style="display: flex; align-items: center; gap: 14px; margin: 20px 0; padding: 14px 18px; background: #0E1017; border: 1px solid #222736;">
-  <img src="../../assets/stack/langgraph-oss-lockup-dark.svg" alt="LangGraph OSS Engine" style="height: 28px; width: auto;" loading="lazy">
-  <span style="font-size: 0.85rem; color: #94A3B8; font-family: 'Inter', sans-serif;">Production-tested state graph engine for bounding agent transitions, token budgets, and verification gates.</span>
-</div>
-
 <p>Getting autonomous systems to deliver measurable margin requires shifting focus from prompt wording to the <strong>harness</strong> wrapped around the model. Loop engineering treats an agent not as one loop, but as four concentric loops working together.</p>
 <hr />
 <h2 id="2-the-four-loop-stack-in-loop-engineering">2. The Four-Loop Stack in Loop Engineering</h2>
@@ -516,18 +503,18 @@
 <h3 id="loop-1-the-agent-loop">Loop 1: The Agent Loop</h3>
 <p>At the innermost layer, the agent loop lets a model call tools repeatedly until it reaches a stopping condition. Using LangChain's <code>create_agent</code>, engineering teams bind a foundation model to repository readers, ERP connectors, or documentation writers so the system can plan and act in the real world.</p>
 <p>In LangChain's internal documentation agent example, Loop 1 receives an improvement request, clones repositories, reads files, drafts edits, and opens a pull request.</p>
-<figure class="article-editorial-figure">
-  <img src="../../assets/diagrams/langchain/loop_1_agent.png" alt="Loop 1 Agent Loop diagram showing Request, Model, Tools with Action and Observation cycle, and Result" loading="lazy">
-  <figcaption class="editorial-caption">LangChain architecture diagram for Loop 1: the model alternates between tool actions and observations until it produces a candidate result.</figcaption>
+<figure class="article-editorial-figure landscape">
+  <img src="../../assets/diagrams/loop-1-agent-en.png" alt="Loop 1 Agent Loop diagram showing Request, Model, Tools and ERP cycle, Observation, and Candidate Result" loading="lazy">
+  <figcaption class="editorial-caption">Loop 1 architecture: the model alternates between tool actions and ERP observations until it produces a candidate result.</figcaption>
 </figure>
 
 <p>Loop 1 automates execution, but it does not enforce correctness or cost discipline. Left alone, a model can declare victory on broken links, drift outside the requested scope, or burn tens of thousands of tokens repeating failing tool calls.</p>
 <h3 id="loop-2-the-verification-loop">Loop 2: The Verification Loop</h3>
 <p>When consistency matters more than raw demo speed, Loop 2 wraps the agent loop inside a <strong>grader</strong>. Instead of trusting the agent's first pass, the harness scores the output against an explicit rubric using either deterministic code checks or calibrated LLM-as-a-judge evaluators. In LangChain, teams implement this via <code>RubricMiddleware</code> or an <code>after_agent</code> hook on <code>create_agent</code>.</p>
 <p>For a documentation agent, the deterministic grader automatically runs link checkers, verifies CI pipeline status, and confirms that the code diff stays strictly scoped to the original ticket before a human ever inspects the pull request.</p>
-<figure class="article-editorial-figure">
-  <img src="../../assets/diagrams/langchain/loop_2_verification.png" alt="Loop 2 Verification Loop diagram wrapping the Agent Loop with a Rubric Grader and Retry with Feedback path" loading="lazy">
-  <figcaption class="editorial-caption">LangChain architecture diagram for Loop 2: a rubric grader inspects the candidate result and sends structured feedback back to the model when checks fail.</figcaption>
+<figure class="article-editorial-figure landscape">
+  <img src="../../assets/diagrams/loop-2-verification-en.png" alt="Loop 2 Verification Loop diagram wrapping the Agent Loop with a Rubric Grader and Retry with Feedback path" loading="lazy">
+  <figcaption class="editorial-caption">Loop 2 architecture: a rubric grader inspects the candidate result and sends structured feedback back to the model when verification fails.</figcaption>
 </figure>
 
 <p>The operational tradeoff is explicit: <strong>verification increases latency and token cost per run</strong>. In production, teams must enforce strict retry caps and exit thresholds inside Loop 2. Without a hard maximum on grader retries, a verification loop designed to protect quality will quietly multiply token expenditure on unresolvable edge cases.</p>

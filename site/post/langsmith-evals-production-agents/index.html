@@ -200,7 +200,7 @@
                 <a href="../lu-magalu-whatsapp-ai-agent-case-study/">Lu do Magalu on WhatsApp: From Scope Drift to Identity Locks in Production</a>
                 
                 <div class="blog-sidebar-post-meta">
-                    <span class="blog-sidebar-date" data-date="2026-11-16">10 days ago</span>
+                    <span class="blog-sidebar-date" data-date="2026-11-16">14 days ago</span>
                 </div>
                 
             </li>
@@ -209,7 +209,7 @@
                 <a href="./">LangSmith and Production Evals: Measuring Agents Before Failures Hit Users</a>
                 
                 <div class="blog-sidebar-post-meta">
-                    <span class="blog-sidebar-date" data-date="2026-11-15">11 days ago</span>
+                    <span class="blog-sidebar-date" data-date="2026-11-15">15 days ago</span>
                 </div>
                 
             </li>
@@ -218,7 +218,7 @@
                 <a href="../loop-engineering-controlling-agent-costs/">Loop Engineering: Controlling Production AI Agents Without Runaway Costs</a>
                 
                 <div class="blog-sidebar-post-meta">
-                    <span class="blog-sidebar-date" data-date="2026-11-14">12 days ago</span>
+                    <span class="blog-sidebar-date" data-date="2026-11-14">16 days ago</span>
                 </div>
                 
             </li>
@@ -227,7 +227,7 @@
                 <a href="../context-engineering-enterprise-agents/">Context Engineering for Production Enterprise AI Agents</a>
                 
                 <div class="blog-sidebar-post-meta">
-                    <span class="blog-sidebar-date" data-date="2026-11-13">13 days ago</span>
+                    <span class="blog-sidebar-date" data-date="2026-11-13">17 days ago</span>
                 </div>
                 
             </li>
@@ -236,7 +236,7 @@
                 <a href="../what-are-ai-agents-enterprise-production/">What Are AI Agents in Enterprise Production Beyond Chatbots</a>
                 
                 <div class="blog-sidebar-post-meta">
-                    <span class="blog-sidebar-date" data-date="2026-11-12">14 days ago</span>
+                    <span class="blog-sidebar-date" data-date="2026-11-12">18 days ago</span>
                 </div>
                 
             </li>
@@ -459,7 +459,7 @@
         <p class="page-dates">
             
                 Created on 2026-11-15
-                 — updated on November 15, 2026
+                 — updated on November 26, 2026
             
         </p>
         
@@ -483,23 +483,10 @@
 <p><strong>Executive Summary for Technology Leaders:</strong> Adding more evaluation tests does not automatically make an agent safer. Every eval exerts design pressure on your prompts, tool schemas, and harness. By curating targeted capability datasets in LangSmith, separating deterministic SDK tests from model capability evals, and tracking trajectory efficiency ratios alongside correctness, engineering teams catch regressions in CI before broken tool loops reach production users.</p>
 </blockquote>
 <hr />
-<h2 id="diligence-note-and-attribution">Diligence Note and Attribution</h2>
-<p>This technical analysis synthesizes and attributes primary engineering practices published by the LangChain team in <a href="https://www.langchain.com/blog/how-we-build-evals-for-deep-agents">How We Build Evals for Deep Agents</a>, alongside official platform specifications:</p>
-<ul>
-<li><strong>Primary Source Study:</strong> LangChain engineering methodology for curating, scoring, and executing model capability evals across Deep Agents, Fleet, and Open SWE, published at <a href="https://www.langchain.com/blog/how-we-build-evals-for-deep-agents">LangChain Blog</a>.</li>
-<li><strong>LangSmith Platform Specification:</strong> Tracing waterfalls, dataset experiments, online evaluators, and trace analysis agents, documented at <a href="https://docs.smith.langchain.com/">LangSmith Documentation</a>.</li>
-<li><strong>Deep Agents Open-Source Harness:</strong> Model-agnostic agent harness and open-sourced evaluation suite available at <a href="https://github.com/langchain-ai/deepagents">Deep Agents GitHub Repository</a>.</li>
-</ul>
-<hr />
 <h2 id="1-why-more-evals-do-not-equal-better-agents">1. Why More Evals Do Not Equal Better Agents</h2>
 <p>Enterprise AI pilots rarely die because the underlying foundation model lacks raw intelligence. They land in <a href="/blog/post/the-poc-graveyard/">the PoC Graveyard</a> because teams cannot tell whether a prompt tweak or model swap improved real operational behavior or silently broke three adjacent workflows.</p>
-<p>The instinct when teams finally adopt testing is to accumulate volume. They import five hundred generic questions, wire up a broad benchmark, and celebrate when the aggregate percentage climbs from seventy-two to eighty-four.</p>
+<p>The instinct when teams finally adopt testing is to accumulate volume. They import 500 generic questions, wire up a broad benchmark, and celebrate when the aggregate score climbs from 72% to 84%.</p>
 <p>LangChain's engineering team calls this out directly in their Deep Agents evaluation work: <strong>more evals do not equal better agents</strong>.</p>
-<div style="display: flex; align-items: center; gap: 14px; margin: 20px 0; padding: 14px 18px; background: #0E1017; border: 1px solid #222736;">
-  <img src="../../assets/stack/deepagents-oss-lockup-dark.svg" alt="Deep Agents OSS" style="height: 28px; width: auto;" loading="lazy">
-  <span style="font-size: 0.85rem; color: #94A3B8; font-family: 'Inter', sans-serif;">Open-source, model-agnostic agent harness powering products like Fleet and Open SWE, evaluated through targeted LangSmith suites.</span>
-</div>
-
 <p>Every evaluation test you keep in a suite acts as an optimization vector. If an eval penalizes inefficient file reads, engineers adjust the system prompt or the <code>read_file</code> tool description until it passes. Keeping noisy, unrepresentative tests pushes your agent toward benchmark theater rather than production reliability.</p>
 <p>Instead of maximizing test count, LangChain enforces three discipline rules for Deep Agents:</p>
 <ul>
@@ -566,9 +553,6 @@
     B --&gt; C["3. Correctness &amp; Trajectory Efficiency&lt;br&gt;Step Ratio, Tool Call Ratio, Latency Ratio &amp; Solve Rate"]
     C --&gt; D["4. Tag-Scoped CI Regression Gates&lt;br&gt;Pytest &amp; GitHub Actions Blocking Drift Before Production"]</code></pre>
 <hr />
-<blockquote>
-<p><strong>[Agentes] x [a Gente]</strong> — Beyond the hype: how Agentic AI multiplies and leverages human labor capacity. Bi-weekly field notes published in Hugo S. Nascimento's LinkedIn newsletter with over 1,600 subscribers. <a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7397999984089935872">Follow on LinkedIn ↗</a></p>
-</blockquote>
 <h2 id="3-measuring-trajectory-efficiency-beyond-binary-correctness">3. Measuring Trajectory Efficiency Beyond Binary Correctness</h2>
 <p>Accuracy is only the entry gate. If a model cannot complete the core task reliably, nothing else matters. LangChain scores correctness using deterministic Python assertions for structural behaviors, exact ground-truth matching for benchmarks like BFCL, and LLM-as-a-judge strictly where outcomes are semantic, such as verifying whether the agent persisted the right preference in memory.</p>
 <p>Once multiple candidate models clear the correctness bar, <strong>trajectory efficiency</strong> determines what survives in enterprise production. Two models that both return the right final string can behave completely differently under the hood. One takes extra turns, fires redundant tool calls, and drags out response latency. On live customer traffic or ERP integrations, those extra hops translate directly into higher API bills, timeout cascades, and lower user retention.</p>
@@ -627,6 +611,9 @@
 </figure>
 
 <hr />
+<blockquote>
+<p><strong>[Agentes] x [a Gente]</strong> — Beyond the hype: how Agentic AI multiplies and leverages human labor capacity. Bi-weekly field notes published in Hugo S. Nascimento's LinkedIn newsletter with over 1,600 subscribers. <a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7397999984089935872">Follow on LinkedIn ↗</a></p>
+</blockquote>
 <h2 id="4-running-tag-scoped-suites-in-cicd">4. Running Tag-Scoped Suites in CI/CD</h2>
 <p>Evaluation only protects production when it runs automatically before code merges. In the Deep Agents repository, the team executes evals through <code>pytest</code> inside GitHub Actions so every prompt or harness change is tested in a clean, reproducible environment.</p>
 <p>Running an entire cross-model evaluation matrix on every commit quickly becomes expensive. By tagging every test case with its functional category—such as <code>file_operations</code> or <code>tool_use</code>—engineers run targeted subsets filtered by tag whenever they modify a specific tool description, retrieval strategy, or model endpoint.</p>

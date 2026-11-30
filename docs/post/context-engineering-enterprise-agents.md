@@ -23,17 +23,6 @@ image: assets/images/posts/context-engineering-enterprise-agents/cover.webp
 
 ---
 
-## Diligence Note and Technical Specifications
-
-The architectural patterns and context management strategies detailed in this post build on primary industry research and official framework specifications:
-
-* **LangChain Primary Study on Context Engineering:** taxonomy of write, select, compress, and isolate patterns across production agents and research systems, published at <a href="https://www.langchain.com/blog/context-engineering-for-agents">Context Engineering for Agents by LangChain</a>.
-* **LangGraph Stateful Orchestration Specification:** checkpointed short-term state, cross-thread memory stores, and multi-agent isolation primitives, documented at <a href="https://langchain-ai.github.io/langgraph/">LangGraph Technical Documentation</a>.
-* **LangSmith Observability and Evaluation Platform:** token-level trace attribution and regression scoring for context changes, documented at <a href="https://docs.smith.langchain.com/">LangSmith Technical Documentation</a>.
-* **hsnlabs Production LangChain Practice:** enterprise architecture standards and deployment methodology, available at <a href="https://hsnlabs.ai/en/langchain/">hsnlabs LangChain & LangGraph Engineering</a>.
-
----
-
 ## 1. Why the Context Window Is the Production Bottleneck
 
 Andrej Karpathy framed modern LLMs as a new kind of operating system: the model acts as the CPU, and the context window acts as RAM, serving as finite working memory. Just as an operating system kernel decides what stays in RAM and what is paged out, **context engineering** is the discipline of filling the context window with strictly the right information for the next execution step.
@@ -44,16 +33,16 @@ In enterprise applications, that working memory must juggle three distinct class
 * **Knowledge:** verified business facts, policy rules, and retrieved operational records.
 * **Tools:** intermediate parameters and raw feedback returned by external APIs and databases.
 
-<figure class="article-editorial-figure">
-  <img src="../../assets/diagrams/langchain/ctx_1.png" alt="Types of context entering the LLM context window: Instructions, Knowledge, and Tools" loading="lazy">
-  <figcaption class="editorial-caption">Context taxonomy from LangChain: Instructions, Knowledge, and Tools compete for finite working memory inside the LLM context window.</figcaption>
+<figure class="article-editorial-figure landscape">
+  <img src="../../assets/diagrams/context-types-en.png" alt="Context types entering the finite LLM context window: Instructions, Knowledge, and Tools" loading="lazy">
+  <figcaption class="editorial-caption">Enterprise context taxonomy: Instructions, Knowledge, and Tool payloads compete for finite working memory inside the LLM context window.</figcaption>
 </figure>
 
 Single-turn chat interfaces hide this constraint. Autonomous agents, by contrast, run in multi-step loops that interleave LLM reasoning with external tool calls, accumulating every intermediate JSON payload and search output into the active trajectory.
 
-<figure class="article-editorial-figure">
-  <img src="../../assets/diagrams/langchain/ctx_2.png" alt="Agent execution loop interleaving LLM calls, tool calls, and tool feedback" loading="lazy">
-  <figcaption class="editorial-caption">Agent execution loop from LangChain: every tool call injects raw feedback back into the LLM context window on subsequent turns.</figcaption>
+<figure class="article-editorial-figure landscape">
+  <img src="../../assets/diagrams/context-loop-en.png" alt="Context accumulation loop interleaving LLM reasoning, tool calls, and window feedback" loading="lazy">
+  <figcaption class="editorial-caption">Context accumulation in the agent loop: every external tool call injects raw feedback back into the model context window on subsequent turns.</figcaption>
 </figure>
 
 As trajectories span dozens of turns, uncurated accumulation breaks enterprise workflows across four failure modes identified by Drew Breunig and observed across client audits:
@@ -121,11 +110,6 @@ Isolation splits context physically so noisy payloads never compete for attentio
 ---
 
 ## 3. Implementing Context Engineering with LangGraph and LangSmith
-
-<div style="display: flex; align-items: center; gap: 14px; margin: 20px 0; padding: 14px 18px; background: #0E1017; border: 1px solid #222736;">
-  <img src="../../assets/stack/langgraph-oss-lockup-dark.svg" alt="LangGraph OSS Engine" style="height: 28px; width: auto;" loading="lazy">
-  <span style="font-size: 0.85rem; color: #94A3B8; font-family: 'Inter', sans-serif;">Low-level stateful orchestration for write, select, compress, and isolate context control.</span>
-</div>
 
 Theory fails when engineers cannot inspect token burn or test whether a context change actually improved accuracy. Before refactoring prompts, teams need two foundations in **LangSmith**: trace-level token telemetry to spot bloated turns, and automated evaluation datasets to verify that compression or pruning never causes silent regressions.
 

@@ -23,17 +23,6 @@ image: assets/images/posts/context-engineering-enterprise-agents/cover.webp
 
 ---
 
-## Nota de diligência e especificações técnicas
-
-Os padrões arquiteturais e estratégias de **context engineering** detalhados neste post têm como base pesquisa primária de mercado e especificações oficiais de engenharia:
-
-* **Estudo original da LangChain sobre context engineering:** taxonomia das estratégias de escrever, selecionar, comprimir e isolar contexto em agentes de produção e pesquisa, publicada em <a href="https://www.langchain.com/blog/context-engineering-for-agents">Context Engineering for Agents pela LangChain</a>.
-* **Especificação de orquestração com estado no LangGraph:** checkpoints de curto prazo, armazenamentos persistentes entre sessões e isolamento multiagente, documentados em <a href="https://langchain-ai.github.io/langgraph/">LangGraph Technical Documentation</a>.
-* **Plataforma de observabilidade e avaliação LangSmith:** rastreamento granular de tokens e avaliação de regressões após ajustes de contexto, documentados em <a href="https://docs.smith.langchain.com/">LangSmith Technical Documentation</a>.
-* **Prática de engenharia LangChain e LangGraph da hsnlabs:** padrões de arquitetura corporativa e metodologia de implantação, disponíveis em <a href="https://hsnlabs.ai/langchain/">Engenharia de Produção LangChain e LangGraph da hsnlabs</a>.
-
----
-
 ## 1. Por que a janela de contexto é o gargalo de produção em agentes corporativos
 
 Andrej Karpathy comparou LLMs modernos a um novo tipo de sistema operacional: o modelo funciona como a CPU e a janela de contexto equivale à memória RAM, atuando como memória de trabalho finita. Assim como o kernel de um sistema operacional decide o que permanece na RAM e o que sai para disco, **context engineering** é a disciplina de preencher a janela de contexto exclusivamente com a informação necessária para o próximo passo de execução.
@@ -44,16 +33,16 @@ Em aplicações corporativas, essa memória de trabalho disputa espaço entre tr
 * **Knowledge:** fatos verificados do negócio, políticas internas, tabelas tributárias e registros operacionais recuperados.
 * **Tools:** parâmetros intermediários e retornos brutos devolvidos por APIs externas e bancos de dados.
 
-<figure class="article-editorial-figure">
-  <img src="../../../assets/diagrams/langchain/ctx_1.png" alt="Tipos de contexto que entram na janela de contexto do LLM: Instructions, Knowledge e Tools" loading="lazy">
-  <figcaption class="editorial-caption">Taxonomia de contexto publicada pela LangChain: Instructions, Knowledge e Tools disputam espaço finito na memória de trabalho do LLM.</figcaption>
+<figure class="article-editorial-figure landscape">
+  <img src="../../../assets/diagrams/context-types-pt.png" alt="Tipos de contexto que entram na janela de contexto do LLM: instruções, conhecimento e ferramentas" loading="lazy">
+  <figcaption class="editorial-caption">Taxonomia de contexto em produção: instruções, conhecimento e retornos de ferramentas disputam espaço finito na memória de trabalho do LLM.</figcaption>
 </figure>
 
 Interfaces simples de chat escondem essa restrição. Agentes autônomos, ao contrário, executam ciclos contínuos que alternam raciocínio do modelo e chamadas a sistemas externos, acumulando cada retorno JSON e consulta SQL dentro da trajetória ativa.
 
-<figure class="article-editorial-figure">
-  <img src="../../../assets/diagrams/langchain/ctx_2.png" alt="Ciclo de execução do agente alternando chamadas de LLM, tool calls e feedback de ferramentas" loading="lazy">
-  <figcaption class="editorial-caption">Ciclo de execução de agentes publicado pela LangChain: cada chamada de ferramenta injeta feedback bruto de volta na janela de contexto nos turnos seguintes.</figcaption>
+<figure class="article-editorial-figure landscape">
+  <img src="../../../assets/diagrams/context-loop-pt.png" alt="Ciclo de execução do agente alternando chamadas de ferramenta e retornos na janela de contexto" loading="lazy">
+  <figcaption class="editorial-caption">Acúmulo de contexto no ciclo de ferramentas: cada chamada a APIs e ERPs devolve payloads brutos para a janela do LLM nos turnos seguintes.</figcaption>
 </figure>
 
 Quando fluxos financeiros ou fiscais avançam por dezenas de turnos, o acúmulo sem curadoria destrói a confiabilidade em quatro modos de falha descritos por Drew Breunig e recorrentes em auditorias no Brasil:
@@ -107,7 +96,7 @@ Gravar contexto só gera ganho quando o agente recupera apenas o recorte necess�
 
 Consultas extensas a ERPs e integrações de estoque devolvem dezenas de colunas inúteis para a decisão. Comprimir mantém apenas o sinal indispensável e reduz o gasto em USD por transação:
 
-* **Sumarização de trajetória e fronteiras:** ferramentas como o Claude Code executam compactação automática ao atingir noventa e cinco por cento da janela de contexto, resumindo a conversa acumulada. Também é eficaz aplicar sumarização na saída de ferramentas pesadas ou na passagem entre agentes, técnica na qual a Cognition treina modelos específicos para preservar decisões críticas sem descartar exceções.
+* **Sumarização de trajetória e fronteiras:** ferramentas como o Claude Code executam compactação automática ao atingir 95% da janela de contexto, resumindo a conversa acumulada. Também é eficaz aplicar sumarização na saída de ferramentas pesadas ou na passagem entre agentes, técnica na qual a Cognition treina modelos específicos para preservar decisões críticas sem descartar exceções.
 * **Poda determinística de histórico:** diferente da sumarização por LLM, a poda filtra mensagens antigas, cabeçalhos redundantes e campos fiscais inertes por regras fixas ou modelos podadores como o Provence, cortando latência e custo sem chamada extra de inferência.
 
 ### Isolar contexto entre subagentes, sandboxes e schema de estado
@@ -121,11 +110,6 @@ Isolar contexto separa fisicamente grandes volumes de dados para que ruídos ope
 ---
 
 ## 3. Como implementar context engineering com LangGraph e LangSmith
-
-<div style="display: flex; align-items: center; gap: 14px; margin: 20px 0; padding: 14px 18px; background: #0E1017; border: 1px solid #222736;">
-  <img src="../../../assets/stack/langgraph-oss-lockup-dark.svg" alt="Motor LangGraph OSS" style="height: 28px; width: auto;" loading="lazy">
-  <span style="font-size: 0.85rem; color: #94A3B8; font-family: 'Inter', sans-serif;">Orquestração de baixo nível com estado para controlar escrita, seleção, compressão e isolamento de contexto.</span>
-</div>
 
 Ajustar prompts às cegas não funciona quando não há visibilidade sobre onde os tokens estão sendo queimados. Antes de otimizar janelas, a equipe precisa de duas bases no **LangSmith**: rastreamento de consumo de tokens por nó para localizar gargalos de custo em USD, e suítes de avaliação para comprovar que comprimir ou podar contexto não introduziu regressões silenciosas.
 

@@ -23,28 +23,13 @@ image: assets/images/posts/langsmith-evals-production-agents/cover.webp
 
 ---
 
-## Nota de diligência e atribuição
-
-Esta análise técnica sintetiza e atribui de forma transparente as práticas de engenharia publicadas pelo time da LangChain em <a href="https://www.langchain.com/blog/how-we-build-evals-for-deep-agents">How We Build Evals for Deep Agents</a>, em conjunto com a documentação oficial da plataforma:
-
-* **Estudo original de referência:** metodologia da engenharia da LangChain para curadoria, métricas e execução de evals no Deep Agents, Fleet e Open SWE, publicada no <a href="https://www.langchain.com/blog/how-we-build-evals-for-deep-agents">Blog da LangChain</a>.
-* **Especificação da plataforma LangSmith:** cascatas de rastreamento, experimentos com datasets, avaliadores online e agentes de análise de rastros, disponível na <a href="https://docs.smith.langchain.com/">Documentação do LangSmith</a>.
-* **Harness open source Deep Agents:** código aberto do agente e da arquitetura de evals disponível no <a href="https://github.com/langchain-ai/deepagents">Repositório Deep Agents no GitHub</a>.
-
----
-
 ## 1. Por que mais evals não significam agentes melhores
 
 Pilotos corporativos de IA raramente morrem por falta de inteligência bruta no modelo fundacional. Eles acabam enterrados no <a href="/blog/pt/post/cemiterio-de-pocs/">Cemitério de PoCs</a> porque o time não consegue provar se um ajuste de prompt ou troca de modelo melhorou o fluxo real ou quebrou silenciosamente três rotinas vizinhas.
 
-Quando finalmente decide testar, a reação padrão da equipe é acumular volume. O time importa quinhentas perguntas genéricas de mercado, roda um benchmark amplo e comemora quando a média sobe de setenta e dois para oitenta e quatro por cento.
+Quando finalmente decide testar, a reação padrão da equipe é acumular volume. O time importa 500 perguntas genéricas de mercado, roda um benchmark amplo e comemora quando a média sobe de 72% para 84%.
 
 A engenharia da LangChain vai direto ao ponto no trabalho com Deep Agents: **mais evals não significam agentes melhores**.
-
-<div style="display: flex; align-items: center; gap: 14px; margin: 20px 0; padding: 14px 18px; background: #0E1017; border: 1px solid #222736;">
-  <img src="../../../assets/stack/deepagents-oss-lockup-dark.svg" alt="Deep Agents OSS" style="height: 28px; width: auto;" loading="lazy">
-  <span style="font-size: 0.85rem; color: #94A3B8; font-family: 'Inter', sans-serif;">Harness open source e agnóstico de modelo que sustenta produtos como Fleet e Open SWE, avaliado com suítes direcionadas no LangSmith.</span>
-</div>
 
 Cada teste mantido na suíte funciona como um vetor que empurra o comportamento do agente. Se um eval falha por leitura ineficiente de arquivos, o engenheiro ajusta o prompt de sistema ou a descrição da ferramenta `read_file` até passar. Manter testes ruidosos e distantes da operação empurra o sistema para teatro de benchmark em vez de confiabilidade em produção.
 
@@ -110,9 +95,9 @@ Veja o exemplo direto apresentado no estudo para o pedido: *"Qual é a hora atua
 | Métrica | Fórmula | Exemplo Observado | Leitura em Produção |
 | :--- | :--- | :--- | :--- |
 | **Correctness** | Passou ou falhou na tarefa | `1` | Porta de entrada: confirma que o agente entregou o resultado correto |
-| **Step ratio** | Passos observados sobre passos ideais | `6 / 4 = 1.50` | Cinquenta por cento mais turnos do que o ótimo; quanto menor, melhor |
-| **Tool call ratio** | Chamadas observadas sobre chamadas ideais | `5 / 4 = 1.25` | Vinte e cinco por cento mais chamadas do que o ótimo; quanto menor, melhor |
-| **Latency ratio** | Latência observada sobre latência ideal | `14 / 8 = 1.75` | Setenta e cinco por cento mais lento que a referência; quanto menor, melhor |
+| **Step ratio** | Passos observados sobre passos ideais | `6 / 4 = 1.50` | 50% mais turnos do que o ótimo; quanto menor, melhor |
+| **Tool call ratio** | Chamadas observadas sobre chamadas ideais | `5 / 4 = 1.25` | 25% mais chamadas do que o ótimo; quanto menor, melhor |
+| **Latency ratio** | Latência observada sobre latência ideal | `14 / 8 = 1.75` | 75% mais lento que a referência; quanto menor, melhor |
 | **Solve rate** | Passos esperados sobre latência observada | `4 / 14 = 0.29` | Passos esperados por segundo, zerado se errar a tarefa; quanto maior, melhor |
 
 Em logs comuns de aplicação, as duas execuções parecem idênticas porque o texto final está certo. Na cascata do LangSmith, o gargalo de latência, as chamadas sequenciais e o roteamento por etapa ficam expostos imediatamente.

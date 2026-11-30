@@ -23,26 +23,11 @@ image: assets/images/posts/loop-engineering-controlling-agent-costs/cover.webp
 
 ---
 
-## Diligence Note and Technical Specifications
-
-The architectural framework and primitive mappings in this post synthesize primary engineering specifications and open-source agent documentation:
-
-* **LangChain Loop Engineering Specification:** detailing the four stacked control loops, `create_agent`, `RubricMiddleware`, `Fleet`, and `LangSmith Engine`, published in <a href="https://www.langchain.com/blog/the-art-of-loop-engineering">The Art of Loop Engineering</a>, building on Swyx's concept of loopcraft.
-* **LangGraph Stateful Orchestration Specification:** detailing cyclic state graphs, bounded retry transitions, and native human-in-the-loop interrupts, available at <a href="https://langchain-ai.github.io/langgraph/">LangGraph Technical Documentation</a>.
-* **hsnlabs Production LangGraph Practice:** enterprise deployment architecture and guardrail playbooks, available at <a href="https://hsnlabs.ai/en/langchain/">hsnlabs LangChain and LangGraph Engineering</a>.
-
----
-
 ## 1. Why Single-Loop Agents Burn Budget in Production
 
 The core algorithm of an AI agent is deceptively simple: give a language model context, wire up external tools, and let it execute actions in a loop until the task is complete.
 
 In controlled demos, a single loop looks sufficient. In enterprise production, single-loop agents fail silently and expensively. As we documented in <a href="/blog/post/unconstrained-agents-finite-state-machines/">our 2 AM incident audit of 42 recursive API calls</a>, an unconstrained model that hits a database constraint or stale API response keeps retrying variations of the same broken action. Without outer verification, retry ceilings, or trace analysis, those failures compound directly into runaway API bills and land initiatives in <a href="/blog/post/the-poc-graveyard/">the enterprise PoC graveyard</a>.
-
-<div style="display: flex; align-items: center; gap: 14px; margin: 20px 0; padding: 14px 18px; background: #0E1017; border: 1px solid #222736;">
-  <img src="../../assets/stack/langgraph-oss-lockup-dark.svg" alt="LangGraph OSS Engine" style="height: 28px; width: auto;" loading="lazy">
-  <span style="font-size: 0.85rem; color: #94A3B8; font-family: 'Inter', sans-serif;">Production-tested state graph engine for bounding agent transitions, token budgets, and verification gates.</span>
-</div>
 
 Getting autonomous systems to deliver measurable margin requires shifting focus from prompt wording to the **harness** wrapped around the model. Loop engineering treats an agent not as one loop, but as four concentric loops working together.
 
@@ -71,9 +56,9 @@ At the innermost layer, the agent loop lets a model call tools repeatedly until 
 
 In LangChain's internal documentation agent example, Loop 1 receives an improvement request, clones repositories, reads files, drafts edits, and opens a pull request.
 
-<figure class="article-editorial-figure">
-  <img src="../../assets/diagrams/langchain/loop_1_agent.png" alt="Loop 1 Agent Loop diagram showing Request, Model, Tools with Action and Observation cycle, and Result" loading="lazy">
-  <figcaption class="editorial-caption">LangChain architecture diagram for Loop 1: the model alternates between tool actions and observations until it produces a candidate result.</figcaption>
+<figure class="article-editorial-figure landscape">
+  <img src="../../assets/diagrams/loop-1-agent-en.png" alt="Loop 1 Agent Loop diagram showing Request, Model, Tools and ERP cycle, Observation, and Candidate Result" loading="lazy">
+  <figcaption class="editorial-caption">Loop 1 architecture: the model alternates between tool actions and ERP observations until it produces a candidate result.</figcaption>
 </figure>
 
 Loop 1 automates execution, but it does not enforce correctness or cost discipline. Left alone, a model can declare victory on broken links, drift outside the requested scope, or burn tens of thousands of tokens repeating failing tool calls.
@@ -84,9 +69,9 @@ When consistency matters more than raw demo speed, Loop 2 wraps the agent loop i
 
 For a documentation agent, the deterministic grader automatically runs link checkers, verifies CI pipeline status, and confirms that the code diff stays strictly scoped to the original ticket before a human ever inspects the pull request.
 
-<figure class="article-editorial-figure">
-  <img src="../../assets/diagrams/langchain/loop_2_verification.png" alt="Loop 2 Verification Loop diagram wrapping the Agent Loop with a Rubric Grader and Retry with Feedback path" loading="lazy">
-  <figcaption class="editorial-caption">LangChain architecture diagram for Loop 2: a rubric grader inspects the candidate result and sends structured feedback back to the model when checks fail.</figcaption>
+<figure class="article-editorial-figure landscape">
+  <img src="../../assets/diagrams/loop-2-verification-en.png" alt="Loop 2 Verification Loop diagram wrapping the Agent Loop with a Rubric Grader and Retry with Feedback path" loading="lazy">
+  <figcaption class="editorial-caption">Loop 2 architecture: a rubric grader inspects the candidate result and sends structured feedback back to the model when verification fails.</figcaption>
 </figure>
 
 The operational tradeoff is explicit: **verification increases latency and token cost per run**. In production, teams must enforce strict retry caps and exit thresholds inside Loop 2. Without a hard maximum on grader retries, a verification loop designed to protect quality will quietly multiply token expenditure on unresolvable edge cases.

@@ -23,26 +23,11 @@ image: assets/images/posts/loop-engineering-controlling-agent-costs/cover.webp
 
 ---
 
-## Nota de diligência e especificações técnicas
-
-Os padrões arquiteturais e primitivas descritos neste post seguem especificações técnicas oficiais e documentação aberta de engenharia:
-
-* **Especificação de Loop Engineering da LangChain:** detalhando os quatro loops empilhados, `create_agent`, `RubricMiddleware`, `Fleet` e `LangSmith Engine`, publicada em <a href="https://www.langchain.com/blog/the-art-of-loop-engineering">The Art of Loop Engineering</a>, expandindo o conceito de loopcraft proposto por Swyx.
-* **Especificação de orquestração com estado no LangGraph:** detalhando grafos cíclicos, limites rígidos de repetição e interrupções nativas para supervisão humana, disponível em <a href="https://langchain-ai.github.io/langgraph/">LangGraph Technical Documentation</a>.
-* **Prática de engenharia LangGraph da hsnlabs:** arquitetura de implantação corporativa e governança de produção, disponível em <a href="https://hsnlabs.ai/langchain/">Engenharia de Produção LangChain e LangGraph da hsnlabs</a>.
-
----
-
 ## 1. Por que agentes de loop único queimam orçamento em produção
 
 O algoritmo central de um agente de IA parece simples: entregar contexto ao modelo de linguagem, conectar ferramentas externas e deixá-lo agir em ciclo até concluir a solicitação.
 
 Em demonstrações controladas, um único loop parece suficiente. Em ambientes corporativos brasileiros, onde a receita e o orçamento estão em BRL mas o consumo de tokens é faturado em USD, agentes de loop único falham de forma silenciosa e cara. Como documentamos em <a href="/blog/pt/post/agentes-ilimitados-maquinas-estados-finitos/">nossa auditoria de incidente de 42 chamadas em loop às 2 da manhã</a>, um modelo sem travas que esbarra em uma restrição quebrada de banco de dados passa a repetir tentativas inválidas indefinidamente. Sem camadas externas de verificação, teto de tentativas e leitura contínua de telemetria, a conta em dólar explode e o projeto termina enterrado no <a href="/blog/pt/post/cemiterio-de-pocs/">cemitério de PoCs corporativas</a>.
-
-<div style="display: flex; align-items: center; gap: 14px; margin: 20px 0; padding: 14px 18px; background: #0E1017; border: 1px solid #222736;">
-  <img src="../../../assets/stack/langgraph-oss-lockup-dark.svg" alt="Motor open source LangGraph" style="height: 28px; width: auto;" loading="lazy">
-  <span style="font-size: 0.85rem; color: #94A3B8; font-family: 'Inter', sans-serif;">Motor de grafos de estado testado em produção para delimitar transições, orçamentos de tokens e portões de verificação.</span>
-</div>
 
 Transformar agentes em margem operacional exige tirar o foco exclusivo do texto do prompt e projetar o **harness** completo ao redor do modelo. Aplicar loop engineering significa orquestrar quatro loops concêntricos de controle.
 
@@ -71,9 +56,9 @@ Na camada mais interna, o agent loop permite que o modelo chame ferramentas repe
 
 No exemplo interno de documentação da própria LangChain, o Loop 1 recebe um pedido de ajuste, clona repositórios, lê arquivos, redige alterações e abre um pull request.
 
-<figure class="article-editorial-figure">
-  <img src="../../../assets/diagrams/langchain/loop_1_agent.png" alt="Diagrama do Loop 1 mostrando solicitação, modelo, ações com ferramentas, observações e resultado" loading="lazy">
-  <figcaption class="editorial-caption">Diagrama oficial da LangChain para o Loop 1: o modelo alterna entre ações em ferramentas e observações até gerar um resultado candidato.</figcaption>
+<figure class="article-editorial-figure landscape">
+  <img src="../../../assets/diagrams/loop-1-agent-pt.png" alt="Diagrama do Loop 1 mostrando requisição, modelo, ferramentas e ERP, observação e resultado candidato" loading="lazy">
+  <figcaption class="editorial-caption">Arquitetura do Loop 1: o modelo alterna entre ações em ferramentas e observações do ERP até gerar um resultado candidato.</figcaption>
 </figure>
 
 O Loop 1 automatiza a execução, mas não garante qualidade nem previsibilidade financeira. Sozinho, o modelo pode encerrar o trabalho com links quebrados, alterar arquivos fora do escopo pedido ou consumir dezenas de milhares de tokens em tentativas repetidas sem progresso.
@@ -84,9 +69,9 @@ Quando consistência pesa mais do que velocidade bruta, o Loop 2 envolve o agent
 
 No agente de documentação citado pela LangChain, o avaliador testa automaticamente se todos os links resolvem, se as checagens de CI passaram e se o diff permanece estritamente dentro do que foi solicitado, interceptando falhas antes da revisão humana.
 
-<figure class="article-editorial-figure">
-  <img src="../../../assets/diagrams/langchain/loop_2_verification.png" alt="Diagrama do Loop 2 mostrando o agent loop envolvido por um avaliador de rubrica com ciclo de nova tentativa" loading="lazy">
-  <figcaption class="editorial-caption">Diagrama oficial da LangChain para o Loop 2: o avaliador confere o resultado contra uma rubrica e devolve feedback estruturado quando a entrega falha.</figcaption>
+<figure class="article-editorial-figure landscape">
+  <img src="../../../assets/diagrams/loop-2-verification-pt.png" alt="Diagrama do Loop 2 mostrando o loop do agente envolvido por um avaliador de rubrica com ciclo de correção" loading="lazy">
+  <figcaption class="editorial-caption">Arquitetura do Loop 2: o avaliador de rubrica confere a entrega candidata e devolve feedback estruturado para correção antes da liberação final.</figcaption>
 </figure>
 
 O compromisso arquitetural é direto: **adicionar verificação eleva a latência e o custo por execução**. Em produção, o Loop 2 exige limite máximo rígido de reenvios e condições claras de parada. Sem um teto explícito de tentativas, o ciclo de correção pode multiplicar a fatura em dólar em casos insolúveis e ainda estourar janelas curtas de resposta em canais como Slack ou WhatsApp.

@@ -13,8 +13,8 @@
     <language>en</language>
 
     
-    <pubDate>Thu, 26 Nov 2026 14:44:33 -0000</pubDate>
-    <lastBuildDate>Thu, 26 Nov 2026 14:44:33 -0000</lastBuildDate>
+    <pubDate>Mon, 30 Nov 2026 12:05:56 -0000</pubDate>
+    <lastBuildDate>Mon, 30 Nov 2026 12:05:56 -0000</lastBuildDate>
     <ttl>1440</ttl>
 
     
@@ -230,7 +230,7 @@
       <category>langgraph</category>
         
       
-      <description>Compare LangChain, LangGraph, and Deep Agents in production. Learn when to choose runtime determinism, middleware loops, or an opinionated agent harness.</description>
+      <description>Compare LangChain, LangGraph, and Deep Agents in enterprise production. Learn when to choose runtime determinism, middleware loops, or an agent harness.</description>
       <link>https://hsnlabs.ai/blog/post/langchain-vs-langgraph-vs-deep-agents/</link>
       <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
       <source url="https://hsnlabs.ai/blog/feed_rss_updated.xml">Hugo Nascimento · Enterprise Agent Architecture</source>
@@ -242,7 +242,7 @@
     </item>
     
     <item>
-      <title>What Is an Agent Harness and Why Production Agents Fail Without It</title>
+      <title>The Anatomy of an Agent Harness in 2026</title>
       
       
         
@@ -265,7 +265,7 @@
       <category>production</category>
         
       
-      <description>What an agent harness is, why raw LLMs fail in enterprise production without harness engineering, and how Deep Agents and LangGraph solve context rot and long-horizon loops.</description>
+      <description>The anatomy of an agent harness in 2026: why raw models fail in enterprise production and how filesystems, sandboxes, and LangGraph protect core workflows.</description>
       <link>https://hsnlabs.ai/blog/post/what-is-agent-harness-production/</link>
       <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
       <source url="https://hsnlabs.ai/blog/feed_rss_updated.xml">Hugo Nascimento · Enterprise Agent Architecture</source>

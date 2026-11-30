@@ -23,28 +23,13 @@ image: assets/images/posts/langsmith-evals-production-agents/cover.webp
 
 ---
 
-## Diligence Note and Attribution
-
-This technical analysis synthesizes and attributes primary engineering practices published by the LangChain team in <a href="https://www.langchain.com/blog/how-we-build-evals-for-deep-agents">How We Build Evals for Deep Agents</a>, alongside official platform specifications:
-
-* **Primary Source Study:** LangChain engineering methodology for curating, scoring, and executing model capability evals across Deep Agents, Fleet, and Open SWE, published at <a href="https://www.langchain.com/blog/how-we-build-evals-for-deep-agents">LangChain Blog</a>.
-* **LangSmith Platform Specification:** Tracing waterfalls, dataset experiments, online evaluators, and trace analysis agents, documented at <a href="https://docs.smith.langchain.com/">LangSmith Documentation</a>.
-* **Deep Agents Open-Source Harness:** Model-agnostic agent harness and open-sourced evaluation suite available at <a href="https://github.com/langchain-ai/deepagents">Deep Agents GitHub Repository</a>.
-
----
-
 ## 1. Why More Evals Do Not Equal Better Agents
 
 Enterprise AI pilots rarely die because the underlying foundation model lacks raw intelligence. They land in <a href="/blog/post/the-poc-graveyard/">the PoC Graveyard</a> because teams cannot tell whether a prompt tweak or model swap improved real operational behavior or silently broke three adjacent workflows.
 
-The instinct when teams finally adopt testing is to accumulate volume. They import five hundred generic questions, wire up a broad benchmark, and celebrate when the aggregate percentage climbs from seventy-two to eighty-four.
+The instinct when teams finally adopt testing is to accumulate volume. They import 500 generic questions, wire up a broad benchmark, and celebrate when the aggregate score climbs from 72% to 84%.
 
 LangChain's engineering team calls this out directly in their Deep Agents evaluation work: **more evals do not equal better agents**.
-
-<div style="display: flex; align-items: center; gap: 14px; margin: 20px 0; padding: 14px 18px; background: #0E1017; border: 1px solid #222736;">
-  <img src="../../assets/stack/deepagents-oss-lockup-dark.svg" alt="Deep Agents OSS" style="height: 28px; width: auto;" loading="lazy">
-  <span style="font-size: 0.85rem; color: #94A3B8; font-family: 'Inter', sans-serif;">Open-source, model-agnostic agent harness powering products like Fleet and Open SWE, evaluated through targeted LangSmith suites.</span>
-</div>
 
 Every evaluation test you keep in a suite acts as an optimization vector. If an eval penalizes inefficient file reads, engineers adjust the system prompt or the `read_file` tool description until it passes. Keeping noisy, unrepresentative tests pushes your agent toward benchmark theater rather than production reliability.
 

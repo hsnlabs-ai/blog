@@ -58,9 +58,9 @@ Technical posts, case studies, and post-mortems on enterprise agent architecture
 - What Are AI Agents in Enterprise Production Beyond Chatbots: https://hsnlabs.ai/blog/post/what-are-ai-agents-enterprise-production/
   Why an AI agent is defined by LLM-owned control flow, the six autonomy levels from chains to state machines, and what LangSmith observability requires in production.
 - LangChain vs LangGraph vs Deep Agents: Choosing the Right Production Layer: https://hsnlabs.ai/blog/post/langchain-vs-langgraph-vs-deep-agents/
-  Compare LangChain, LangGraph, and Deep Agents in production. Learn when to choose runtime determinism, middleware loops, or an opinionated agent harness.
-- What Is an Agent Harness and Why Production Agents Fail Without It: https://hsnlabs.ai/blog/post/what-is-agent-harness-production/
-  What an agent harness is, why raw LLMs fail in enterprise production without harness engineering, and how Deep Agents and LangGraph solve context rot and long-horizon loops.
+  Compare LangChain, LangGraph, and Deep Agents in enterprise production. Learn when to choose runtime determinism, middleware loops, or an agent harness.
+- The Anatomy of an Agent Harness in 2026: https://hsnlabs.ai/blog/post/what-is-agent-harness-production/
+  The anatomy of an agent harness in 2026: why raw models fail in enterprise production and how filesystems, sandboxes, and LangGraph protect core workflows.
 - The High IC Phenomenon: Why Team Size No Longer Measures Productivity: https://hsnlabs.ai/blog/post/the-high-ic-phenomenon/
   Why measuring organizational capacity by headcount is obsolete as autonomous enterprise AI agents unlock the era of high-impact individual contributors.
 - Databricks Lakehouse & LangGraph: Binding Unity Catalog and Mosaic AI to Operational State Machines: https://hsnlabs.ai/blog/post/databricks-lakehouse-unity-catalog-langgraph-agent-architecture/
@@ -154,9 +154,9 @@ Technical posts, case studies, and post-mortems on enterprise agent architecture
 - O que são agentes de IA na prática corporativa além de chatbots: https://hsnlabs.ai/blog/pt/post/o-que-sao-agentes-de-ia-producao/
   Entenda o que são agentes de IA além de chatbots, os seis níveis de autonomia até máquinas de estado em LangGraph e a infraestrutura do LangSmith em produção.
 - LangChain vs LangGraph vs Deep Agents: quando usar cada um em produção: https://hsnlabs.ai/blog/pt/post/langchain-vs-langgraph-vs-deep-agents/
-  Comparativo técnico de LangChain vs LangGraph e Deep Agents em produção: entenda quando usar runtime determinístico, middleware ou harness completo.
-- O que é Agent Harness e por que agentes quebram sem ele: https://hsnlabs.ai/blog/pt/post/o-que-e-agent-harness-producao/
-  O que é agent harness, por que modelos isolados falham na produção corporativa e como Deep Agents e LangGraph resolvem context rot e loops longos.
+  Comparativo técnico de LangChain vs LangGraph e Deep Agents em produção no Brasil: escolha entre runtime determinístico, middleware ou harness completo.
+- A Anatomia do Agent Harness em 2026: https://hsnlabs.ai/blog/pt/post/o-que-e-agent-harness-producao/
+  A anatomia do agent harness em 2026: por que modelos isolados falham em produção e como arquivos, sandboxes e LangGraph protegem ERPs no Brasil.
 - O Fenômeno High IC: Produtividade e Equipes Enxutas: https://hsnlabs.ai/blog/pt/post/o-fenomeno-high-ic/
   Por que medir capacidade operacional pelo tamanho da equipe perdeu o sentido com a chegada dos agentes de inteligência artificial corporativos.
 - Databricks Lakehouse e LangGraph: Conectando Unity Catalog e Mosaic AI a Máquinas de Estado Operacionais: https://hsnlabs.ai/blog/pt/post/arquitetura-agentes-databricks-lakehouse-unity-catalog-langgraph/

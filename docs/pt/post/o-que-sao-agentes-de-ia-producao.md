@@ -23,21 +23,6 @@ image: assets/images/posts/what-are-ai-agents-enterprise-production/cover.webp
 
 ---
 
-## Nota de diligência e especificações técnicas
-
-As definições conceituais, a escala de autonomia e os dados de mercado apresentados neste post baseiam-se em documentação técnica oficial e estudos primários do setor:
-
-* **Estudo original da LangChain:** análise "What is an AI agent?" sobre posse do fluxo de controle, espectro de autonomia em seis níveis, ciclo de vida de desenvolvimento de agentes e telemetria em produção, disponível em <a href="https://www.langchain.com/blog/what-is-an-agent">LangChain Blog: What Is an AI Agent</a>.
-* **Documentação de engenharia LangChain e LangGraph:** especificações de orquestração com estado e ferramentas tipadas para ambientes corporativos, disponível em <a href="https://www.langchain.com/">LangChain Platform Documentation</a>.
-* **Prática LangChain e LangGraph da hsnlabs:** arquitetura de referência para agentes em produção e observabilidade aplicada a empresas brasileiras, disponível em <a href="https://hsnlabs.ai/langchain/">Engenharia LangChain e LangGraph da hsnlabs</a>.
-
-<div style="display: flex; align-items: center; gap: 14px; margin: 20px 0; padding: 14px 18px; background: #0E1017; border: 1px solid #222736;">
-  <img src="../../../assets/stack/langchain-oss-lockup-dark.svg" alt="Arquitetura LangChain OSS" style="height: 28px; width: auto;" loading="lazy">
-  <span style="font-size: 0.85rem; color: #94A3B8; font-family: 'Inter', sans-serif;">Arquitetura de agentes em produção unindo fluxo de controle decidido por LLM, máquinas de estado em LangGraph e observabilidade contínua no LangSmith.</span>
-</div>
-
----
-
 ## 1. O que são agentes de IA na engenharia de software
 
 O termo muda conforme quem o pronuncia. Fornecedores comerciais usam a palavra agente para qualquer chatbot de atendimento, enquanto pesquisadores acadêmicos descrevem sistemas totalmente independentes. Após quatro anos colocando sistemas em operação real, a LangChain estabeleceu uma definição objetiva: **um agente de IA é um sistema que usa um grande modelo de linguagem para decidir o fluxo de controle de uma aplicação.**
@@ -54,9 +39,9 @@ Debater se determinada aplicação merece o rótulo de agente desperdiça tempo 
 
 A matriz publicada pela LangChain organiza seis níveis de autonomia conforme quem controla três decisões críticas: quem define a saída de cada etapa, quem decide qual etapa vem a seguir e quem determina o conjunto de etapas disponíveis.
 
-<figure class="article-editorial-figure">
-  <img src="../../../assets/diagrams/langchain/agent_autonomy_levels.png" alt="Seis níveis de autonomia em aplicações com LLM do código determinístico ao agente autônomo" loading="lazy">
-  <figcaption class="editorial-caption">Seis níveis de autonomia em aplicações com LLM, estudo publicado pela LangChain, detalhando quem controla a saída da etapa, a próxima transição e as ações disponíveis.</figcaption>
+<figure class="article-editorial-figure landscape">
+  <img src="../../../assets/diagrams/autonomy-levels-pt.png" alt="Seis níveis de autonomia em aplicações com LLM do código determinístico ao agente autônomo" loading="lazy">
+  <figcaption class="editorial-caption">Seis níveis de autonomia em aplicações com LLM, detalhando quem controla a saída da etapa, a próxima transição e o espaço de ações disponíveis.</figcaption>
 </figure>
 
 À medida que o modelo assume mais decisões, o sistema migra de fluxos conduzidos por código humano para ciclos executados pelo próprio agente:
@@ -149,9 +134,10 @@ Comece pelo nível mais simples da escala de autonomia capaz de destravar o garg
 
 ---
 
-## Recursos estratégicos e leituras relacionadas
+## Referências técnicas e leituras relacionadas
 - <a href="https://hsnlabs.ai/langchain/">Engenharia de produção LangChain e LangGraph da hsnlabs</a>
+- <a href="https://www.langchain.com/blog/what-is-an-agent">Estudo original da LangChain: What Is an AI Agent</a>
 - <a href="/blog/pt/post/chatbot-vs-agente/">Chatbot vs agente: por que substituir BPOs exige ontologias em produção</a>
-- <a href="/blog/pt/post/estudo-caso-latam-airlines/">LATAM Airlines: agentes em produção com margem de 3 por cento</a>
+- <a href="/blog/pt/post/estudo-caso-latam-airlines/">LATAM Airlines: agentes em produção com margem de 3%</a>
 - <a href="/blog/pt/post/arquitetura-agentes-braintrust-evals-cicd-langgraph/">Braintrust Evals e LangGraph: substituindo testes manuais por CI/CD determinístico</a>
 - <a href="/blog/pt/post/cemiterio-de-pocs/">Por que agentes falham: o cemitério de PoCs</a>
