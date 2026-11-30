@@ -18,6 +18,18 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
 ---
 
 <div class="blog-list" id="component-blog-list" data-posts-per-page="10">
+  <article class="blog-row blog-post-item" data-page="1" data-category="Future of Work" data-tags="future-of-work,gtm,b2b,economics">
+    <a class="blog-row-card-link" href="/blog/pt/post/gtm-e-menos-sobre-funil-e-mais-sobre-gravidade-do-mercado/">
+      <div class="blog-row-thumb">
+        <img src="../assets/images/posts/gtm-less-funnel-more-market-gravity/cover.webp" alt="GTM é menos sobre funil e mais sobre gravidade do mercado" loading="lazy">
+      </div>
+      <div class="blog-row-body">
+        <h2 class="blog-row-title">GTM é menos sobre funil e mais sobre gravidade do mercado</h2>
+        <p class="blog-row-meta">2026-11-30 &bull; O Futuro do Trabalho</p>
+        <p class="blog-row-description">Por que empurrar desconhecidos por taxas fixas de funil falha em micro nichos e como construir gravidade do mercado em B2B.</p>
+      </div>
+    </a>
+  </article>
   <article class="blog-row blog-post-item" data-page="1" data-category="Why Agents Fail" data-tags="why-agents-fail,case-studies,production,guardrails,ontology">
     <a class="blog-row-card-link" href="/blog/pt/post/estudo-caso-lu-magalu-whatsapp-agentes-ia/">
       <div class="blog-row-thumb">
@@ -126,7 +138,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="1" data-category="Agentic AI" data-tags="evaluation,langgraph,architecture,production,guardrails">
+  <article class="blog-row blog-post-item" data-page="2" data-category="Agentic AI" data-tags="evaluation,langgraph,architecture,production,guardrails" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/arquitetura-agentes-braintrust-evals-cicd-langgraph/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/braintrust-evals-cicd-langgraph-agent-architecture/cover.webp" alt="Braintrust Evals e LangGraph: Substituindo Testes Manuais por CI/CD Determinístico" loading="lazy">
@@ -246,7 +258,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="2" data-category="Why Agents Fail" data-tags="ontology,database,vector-stores" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="3" data-category="Why Agents Fail" data-tags="ontology,database,vector-stores" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/ontologia-vs-schema-banco-dados/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/ontology-vs-database-schema/cover.webp" alt="Ontologia vs Schema de Banco de Dados: Por Que Tabelas Relacionais e Vetores Não Bastam para IA" loading="lazy">
@@ -366,7 +378,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="3" data-category="Why Agents Fail" data-tags="palantir,databricks,architecture" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="4" data-category="Why Agents Fail" data-tags="palantir,databricks,architecture" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/palantir-vs-databricks-arquitetura-agentes/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/palantir-vs-databricks-agent-architecture/cover.webp" alt="Palantir vs Databricks: Por Que Data Lakes Falham em Operações com Agentes Autônomos" loading="lazy">
@@ -486,7 +498,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="4" data-category="Why Agents Fail" data-tags="architecture,schema-drift,mcp" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="5" data-category="Why Agents Fail" data-tags="architecture,schema-drift,mcp" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/deriva-de-integracao/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/integration-drift/cover.webp" alt="A Deriva de Integração: Quando Prompts Quebram Agentes em Produção" loading="lazy">
@@ -536,7 +548,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
   </article>
   <div id="blog-pagination" class="blog-pagination" data-total-pages="5" data-page-size="10">
     <div class="pagination-info">
-      <span id="pagination-status">Mostrando 1–10 de 43 posts</span>
+      <span id="pagination-status">Mostrando 1–10 de 44 posts</span>
     </div>
     <nav class="pagination-controls" aria-label="Paginação do Blog">
       <button class="pagination-btn pagination-nav" id="pagination-prev" disabled aria-label="Página anterior">
