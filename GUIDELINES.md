@@ -10,16 +10,16 @@
   - Footer sitemaps, brand taglines, and metadata
 - Target audience: Global C-Suite executives, enterprise CTOs, CIOs, and economic buyers evaluating multi-agent architectures.
 
-## 2. Visual Identity & Design Tokens
-- Primary Brand Blue: `#52B4FD` (identical to the corporate flagship site `https://hsnlabs.ai/`).
+## 2. Visual Identity & Design Tokens (Paper Wireframe UI)
+- Canvas & Surfaces: Matte E-Paper `#F3F4F1` canvas, `#F8F9F6` inset fill, `#FFFFFF` cards bounded by crisp `1.25px` / `1.5px` `#14181F` ink strokes. Zero drop shadows, zero backdrop blur, and zero crumpled paper overlays.
+- Primary Brand Blue: `#52B4FD` with dark ink `#07090E` on primary buttons and widgets.
 - Text Cyan / High Contrast: `#0284c7`.
-- Hover Accent: `#42abfc`.
-- Border Accent: `#3fa5f3`.
-- Geometry: Strict 90-degree sharp corners across all buttons, containers, cards, and inputs (`border-radius: 0 !important`). Rounded corners, pill shapes, status chips, and uppercase eyebrow/kicker tags above card or banner titles are strictly prohibited as AI slop. Inline article banners must carry zero pills/kickers and strictly a single primary CTA.
+- Hover & Selection Wash: `#D6EEFD` (soft cyan paper tint).
+- Geometry: `border-radius: 0` strictly on the square `hsnlabs` carp mark; `8px` on buttons, inputs, pagination controls, and widget headers; `10px` on cards, posts, callouts, and inline banners; `6px` on tags and avatars. Inline article banners carry zero pills/kickers and strictly a single primary CTA.
 - Typography:
-  - Editorial & Display Titles: `Cormorant Garamond`
-  - Body & Interface: `Inter`
-  - Code & Monospace: `Fira Code`
+  - Editorial & Display Titles: `Plus Jakarta Sans` (`600`, `700`)
+  - Body & Interface: `Inter` (`tabular-nums`)
+  - Code, Dates & Telemetry: `JetBrains Mono`
 
 ## 3. Layout & Structure
 - Homepage (`docs/index.md`): Clean author profile with executive bio, authority proof points, and engineering essays feed. Must never display generic `HOME` page headers or automatic date stamps.

@@ -56,6 +56,6 @@ When working in this repository, you must adhere to the following rules:
     - Destination: Directly targets the homepage contact section (`https://hsnlabs.ai/#contact` in EN, `https://hsnlabs.ai/pt/#contact` in PT).
 - **Localization and Invariants:**
   - **Strict Zero-Parentheses Invariant:** Zero parentheses `(` and `)` permitted in visible Portuguese text, labels, or links.
-  - **Geometry & Brand:** Sharp 90-degree corners on card, avatar, and button (`border-radius: 0`). Crumpled paper texture overlay via `mix-blend-mode: multiply` at 50% opacity.
+  - **Geometry & Brand:** Unified **Paper Wireframe UI** (`#F3F4F1` matte canvas, `#FFFFFF` cards bounded by `1.25px solid #14181F`, zero shadows, zero blur, zero crumpled paper overlay). Corners use `0px` strictly on the square `hsnlabs` carp mark, `8px` on buttons/controls, `10px` on cards/containers, and `6px` on tags/avatars. Typography pairs `Plus Jakarta Sans` + `Inter` + `JetBrains Mono`.
   - **Official Title:** Always `Founder & CPTO` / `CPTO` (EN) or `Founder e CPTO` / `CPTO` (PT). Never use "Arquiteto" or "Principal Architect".
 

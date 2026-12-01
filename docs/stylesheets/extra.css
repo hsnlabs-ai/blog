@@ -1,12 +1,12 @@
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500;600;700&family=Fira+Code:wght@400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap');
 
 /* ==========================================================
    hsnlabs BRAND DESIGN TOKENS
    ========================================================== */
 :root {
-  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-display: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
   --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-  --font-mono: 'Fira Code', monospace;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
 
   /* hsnlabs Brand Blue / Cyan - Identical to Site */
   --primary: #52B4FD !important;
@@ -19,16 +19,16 @@
   --brand-blue-border: #3fa5f3;
 
   /* Surfaces and Canvas */
-  --canvas: #f5f5f5;
-  --canvas-soft: #fafafa;
+  --canvas: #F3F4F1;
+  --canvas-soft: #F8F9F6;
   --surface-card: #ffffff;
-  --surface-strong: #f0efed;
-  --ink: #07090e;
+  --surface-strong: #F0EFEA;
+  --ink: #14181F;
   --body: #475569;
-  --muted: #64748b;
+  --muted: #526071;
   --muted-soft: #94a3b8;
-  --hairline: #e2e8f0;
-  --hairline-strong: #cbd5e1;
+  --hairline: #CBD5E1;
+  --hairline-strong: #14181F;
 
   /* Code Syntax Highlighting Overrides */
   --code-bg: #0f172a !important;
@@ -1262,7 +1262,7 @@ td code {
   content: '';
   position: absolute;
   inset: 0;
-  background-image: url('https://hsnlabs.ai/assets/textures/paper_crumpled_clean.jpg');
+  background-image: none;
   background-size: cover;
   background-position: center;
   mix-blend-mode: multiply;
@@ -1495,7 +1495,7 @@ pre.mermaid {
   content: '';
   position: absolute;
   inset: 0;
-  background-image: url('../assets/textures/paper_crumpled_clean.jpg');
+  background-image: none;
   background-size: cover;
   background-position: center;
   mix-blend-mode: multiply;
@@ -1577,3 +1577,155 @@ pre.mermaid {
     max-width: 100%;
   }
 }
+
+/* === PAPER WIREFRAME UI BLOG LAYER === */
+body {
+  background-color: #F3F4F1 !important;
+  color: #475569;
+}
+
+.header-nav {
+  background: #F3F4F1 !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  border-bottom: 1.5px solid #14181F !important;
+  box-shadow: none !important;
+}
+
+h1, h2, h3, h4,
+.component-title, .blog-row-title, .author-hero-name,
+.hsn-canvas-banner-title, .founder-callout-title,
+.blog-sidebar-widget-title {
+  font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif !important;
+  letter-spacing: -0.025em;
+  font-weight: 700;
+}
+
+code, kbd, pre, samp, .blog-sidebar-date, .blog-row-meta, .article-meta {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace !important;
+  font-variant-numeric: tabular-nums;
+}
+
+.btn, .btn-primary, .btn-outline, .blog-header-cta, .article-nav-cta-btn,
+.article-nav-btn, .founder-callout-btn, .hsn-canvas-banner-cta,
+.blog-lang-pill, .blog-lang-btn, .blog-search-btn, #blog-search-input,
+.blog-sidebar-widget-title, .blog-sidebar-cta-outline, .footer-li-btn,
+.footer-social-icon {
+  border-radius: 8px !important;
+  box-shadow: none !important;
+}
+
+.btn-primary, .blog-header-cta, .article-nav-cta-btn, .hsn-canvas-banner-cta,
+.blog-sidebar-widget-title {
+  background: #52B4FD !important;
+  background-color: #52B4FD !important;
+  color: #07090E !important;
+  border: 1.25px solid #14181F !important;
+  font-weight: 600 !important;
+}
+
+.btn-primary:hover, .blog-header-cta:hover, .article-nav-cta-btn:hover,
+.hsn-canvas-banner-cta:hover {
+  background: #3FA5F3 !important;
+  border-color: #14181F !important;
+  color: #07090E !important;
+  transform: none !important;
+  box-shadow: none !important;
+}
+
+.btn-outline, .article-nav-btn, .founder-callout-btn, .blog-search-btn,
+.blog-lang-pill, .blog-sidebar-cta-outline, .footer-li-btn {
+  background: #FFFFFF !important;
+  color: #14181F !important;
+  border: 1.25px solid #14181F !important;
+  font-weight: 600 !important;
+}
+
+.btn-outline:hover, .article-nav-btn:hover, .founder-callout-btn:hover,
+.blog-search-btn:hover, .blog-lang-pill:hover, .blog-sidebar-cta-outline:hover,
+.footer-li-btn:hover, .blog-sidebar-tag:hover {
+  background: #D6EEFD !important;
+  color: #07090E !important;
+  border-color: #14181F !important;
+  transform: none !important;
+  box-shadow: none !important;
+}
+
+#blog-search-input {
+  background: #FFFFFF !important;
+  border: 1.25px solid #14181F !important;
+  color: #14181F !important;
+}
+#blog-search-input:focus {
+  background: #F4FAFF !important;
+  box-shadow: 0 0 0 2px #D6EEFD !important;
+}
+
+.blog-sidebar-tag, .footer-rss-chip, .footer-llms-chip,
+.founder-callout-avatar, .hsn-canvas-banner-thumb,
+.article-editorial-figure img, .article-editorial-figure-float img {
+  border-radius: 6px !important;
+  border: 1.25px solid #14181F !important;
+  box-shadow: none !important;
+}
+
+.blog-row, .blog-sidebar-widget, .container.post, .founder-callout-card,
+.hsn-canvas-banner, #collapseExample, .article-hero-figure, .author-hero-card,
+.blog-author-card {
+  border-radius: 10px !important;
+  border: 1.25px solid #14181F !important;
+  background: #FFFFFF !important;
+  box-shadow: none !important;
+}
+
+.hsn-canvas-banner {
+  border-top: 3px solid #14181F !important;
+}
+
+.blog-row:hover {
+  background: #F4FAFF !important;
+  border-color: #14181F !important;
+  transform: none !important;
+  box-shadow: none !important;
+}
+
+.founder-callout-card::before, .hsn-canvas-banner::before {
+  display: none !important;
+  content: none !important;
+}
+
+.highlight, .highlight pre {
+  border-radius: 10px !important;
+  border: 1.25px solid #14181F !important;
+}
+
+:not(pre) > code {
+  background: #F8F9F6 !important;
+  border: 1px solid #CBD5E1 !important;
+  border-radius: 6px !important;
+  color: #14181F !important;
+}
+
+.site-footer {
+  background: #F3F4F1 !important;
+  border-top: 1.5px solid #14181F !important;
+}
+.footer-bottom-bar {
+  border-top: 1px solid #CBD5E1 !important;
+}
+
+.blog-row {
+  overflow: hidden !important;
+}
+.blog-sidebar-tag {
+  background: #F8F9F6 !important;
+  border: 1px solid #CBD5E1 !important;
+  color: #14181F !important;
+  border-radius: 6px !important;
+}
+.author-photo {
+  border-radius: 10px !important;
+  border: 1.25px solid #14181F !important;
+  box-shadow: none !important;
+}
+/* === END PAPER WIREFRAME UI BLOG LAYER === */

@@ -177,10 +177,12 @@ def test_d11_brand_typography_and_colors():
     assert css_file.exists(), "ERRO: stylesheets/extra.css nao compilado no site"
     with open(css_file, "r", encoding="utf-8") as f:
         css = f.read()
-    assert 'Cormorant Garamond' in css, "ERRO: Tipografia Cormorant Garamond ausente no CSS"
+    assert 'Plus Jakarta Sans' in css, "ERRO: Tipografia Plus Jakarta Sans ausente no CSS"
     assert 'Inter' in css, "ERRO: Tipografia Inter ausente no CSS"
+    assert 'JetBrains Mono' in css, "ERRO: Tipografia JetBrains Mono ausente no CSS"
     assert '--cyan: #52B4FD' in css or '--cyan:' in css, "ERRO: Token de cor Brand Cyan ausente"
-    print("PASS: Gate D11 Cores e tipografia institucionais hsnlabs ativas")
+    assert '#F3F4F1' in css and '#14181F' in css, "ERRO: Tokens Paper Wireframe UI ausentes no CSS"
+    print("PASS: Gate D11 Cores Paper Wireframe UI e tipografia institucionais hsnlabs ativas")
 
 def test_d12_geo_indexnow_and_websub():
     indexnow_file = SITE_DIR / "fb6d944d28fc4484bd669f6d9c4d3292.txt"

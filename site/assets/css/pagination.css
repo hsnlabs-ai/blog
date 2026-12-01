@@ -3,7 +3,7 @@
   width: 100%;
   margin: 3.5rem 0 2rem;
   padding-top: 2rem;
-  border-top: 1px solid var(--hairline);
+  border-top: 1.25px solid #CBD5E1;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -12,10 +12,12 @@
 }
 
 .pagination-info {
-  font-size: 0.82rem;
+  font-family: var(--font-mono, 'JetBrains Mono', monospace);
+  font-size: 0.8rem;
   font-weight: 500;
-  letter-spacing: 0.02em;
+  letter-spacing: 0.01em;
   color: var(--muted);
+  font-variant-numeric: tabular-nums;
 }
 
 .pagination-controls {
@@ -33,45 +35,47 @@
 }
 
 .pagination-btn {
-  background: var(--surface-card);
-  color: var(--ink);
-  border: 1px solid var(--hairline-strong);
-  border-radius: 0 !important;
+  background: #FFFFFF;
+  color: #14181F;
+  border: 1.25px solid #14181F;
+  border-radius: 8px !important;
   padding: 0 0.85rem;
   height: 38px;
   min-width: 38px;
-  font-family: var(--font-sans);
-  font-size: 0.84rem;
+  font-family: var(--font-mono, 'JetBrains Mono', monospace);
+  font-size: 0.82rem;
   font-weight: 600;
+  font-variant-numeric: tabular-nums;
   cursor: pointer;
-  transition: all 0.15s ease;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   text-decoration: none;
-  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
+  box-shadow: none;
 }
 
 .pagination-btn:hover:not(:disabled) {
-  background: var(--surface-strong);
-  border-color: var(--ink);
-  color: var(--ink);
-  transform: translateY(-1px);
+  background: #D6EEFD;
+  border-color: #14181F;
+  color: #07090E;
+  transform: none;
 }
 
 .pagination-btn.active {
-  background: var(--cyan) !important;
-  border-color: var(--brand-blue-border) !important;
-  color: #ffffff !important;
-  box-shadow: 0 2px 8px rgba(82, 180, 253, 0.35);
+  background: #52B4FD !important;
+  border-color: #14181F !important;
+  color: #07090E !important;
+  box-shadow: none;
   cursor: default;
 }
 
 .pagination-btn:disabled {
-  opacity: 0.35;
+  opacity: 0.4;
   cursor: not-allowed;
-  border-color: var(--hairline);
-  background: var(--canvas-soft);
+  border-color: #CBD5E1;
+  background: #F8F9F6;
+  color: #526071;
   box-shadow: none;
 }
 
@@ -82,6 +86,7 @@
   width: 28px;
   height: 38px;
   color: var(--muted);
+  font-family: var(--font-mono, 'JetBrains Mono', monospace);
   font-weight: 600;
   font-size: 0.9rem;
 }
