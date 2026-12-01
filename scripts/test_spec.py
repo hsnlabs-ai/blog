@@ -182,7 +182,10 @@ def test_d11_brand_typography_and_colors():
     assert 'JetBrains Mono' in css, "ERRO: Tipografia JetBrains Mono ausente no CSS"
     assert '--cyan: #52B4FD' in css or '--cyan:' in css, "ERRO: Token de cor Brand Cyan ausente"
     assert '#F3F4F1' in css and '#14181F' in css, "ERRO: Tokens Paper Wireframe UI ausentes no CSS"
-    print("PASS: Gate D11 Cores Paper Wireframe UI e tipografia institucionais hsnlabs ativas")
+    assert 'paper_crumpled_clean' not in css, "ERRO: Textura legada paper_crumpled_clean presente no CSS"
+    assert '.blog-badge-text' in css and '.blog-action-icon' in css, "ERRO: Seletores header blog Paper Wireframe ausentes"
+    assert 'border-radius: 8px !important' in css and 'border-radius: 10px !important' in css, "ERRO: Escala 8px/10px ausente no CSS do blog"
+    print("PASS: Gate D11 Cores Paper Wireframe UI, cantos 6/8/10px e tipografia institucionais ativas")
 
 def test_d12_geo_indexnow_and_websub():
     indexnow_file = SITE_DIR / "fb6d944d28fc4484bd669f6d9c4d3292.txt"

@@ -15,7 +15,7 @@
 - Primary Brand Blue: `#52B4FD` with dark ink `#07090E` on primary buttons and widgets.
 - Text Cyan / High Contrast: `#0284c7`.
 - Hover & Selection Wash: `#D6EEFD` (soft cyan paper tint).
-- Geometry: `border-radius: 0` strictly on the square `hsnlabs` carp mark; `8px` on buttons, inputs, pagination controls, and widget headers; `10px` on cards, posts, callouts, and inline banners; `6px` on tags and avatars. Inline article banners carry zero pills/kickers and strictly a single primary CTA.
+- Geometry: `border-radius: 0` strictly on the square `hsnlabs` carp mark; `8px` on buttons, header icon buttons (`.blog-action-icon`), search inputs (`.search-query`), return buttons (`.article-nav-return-btn`), pagination controls, widget headers, and `blockquote`; `10px` on cards, posts, author portrait (`.author-photo`), callouts, and inline banners; `6px` on `.blog-badge-text`, tags, chips, and small avatars. Zero inline `box-shadow` or `border-radius: 0` on overrides. Inline article banners carry zero pills/kickers and strictly a single primary CTA.
 - Typography:
   - Editorial & Display Titles: `Plus Jakarta Sans` (`600`, `700`)
   - Body & Interface: `Inter` (`tabular-nums`)
