@@ -19,7 +19,7 @@ image: assets/images/posts/what-is-agent-harness-production/cover.webp
 
 *Contexto: Nas implantações que acompanhamos na hsnlabs no Brasil, a maior parte dos times de engenharia gasta 90% da energia debatendo qual modelo de fronteira contratar e menos de 10% projetando o ambiente de execução ao redor dele. Quando um piloto trava na homologação ou estoura o orçamento em dólar na produção, raramente o problema está nos pesos do modelo. A peça ausente é o Agent Harness. Neste guia arquitetural, dissecamos a anatomia completa de um harness em produção e como transformamos previsores estocásticos em motores confiáveis para ERPs e canais corporativos.*
 
-> **Resumo executivo para lideranças de tecnologia:** Um agente em produção equivale ao modelo somado ao harness que o governa. O modelo entrega capacidade de raciocínio, enquanto o harness fornece todo o sistema determinístico ao redor: prompts, contratos tipados de ferramentas, sistema de arquivos durável, sandboxes isoladas, compactação de contexto e travas de verificação. Trocar o modelo base não corrige um harness frágil. No benchmark público Terminal Bench 2.0, alterar exclusivamente a arquitetura do harness elevou o mesmo modelo do Top 30 para o Top 5. Para CTOs e lideranças de engenharia, dominar essa camada é o que separa pilotos estagnados de retorno real na operação.
+> **Resumo executivo para lideranças de tecnologia:** Um agente em produção equivale ao modelo somado ao harness que o governa. O modelo entrega capacidade de raciocínio, enquanto o harness fornece todo o sistema determinístico ao redor: prompts, contratos tipados de ferramentas, sistema de arquivos durável, sandboxes isoladas, compactação de contexto e travas de verificação. Trocar o modelo base não corrige um harness frágil. No benchmark público Terminal Bench 2.0, a LangChain elevou o `deepagents-cli` de 52,8% para 66,5%, saindo de fora do Top 30 para o Top 5 mantendo o modelo `gpt-5.2-codex` fixo e alterando apenas a arquitetura do harness. Para CTOs e lideranças de engenharia, dominar essa camada é o que separa pilotos estagnados de retorno real na operação.
 
 ---
 
@@ -62,7 +62,7 @@ A tabela a seguir traduz essa derivação para operações corporativas no Brasi
 | **Executar com segurança em ERPs** | Sandboxes isoladas, listas de permissão e bloqueio de rede | Protege TOTVS Protheus e SAP contra scripts não validados e vazamento sob a LGPD |
 | **Lembrar regras e dados atuais** | Arquivos de memória como AGENTS.md, busca e servidores MCP | Supera a data de corte do treinamento e preserva políticas entre atendimentos |
 | **Manter precisão em fluxos longos** | Compactação de histórico, externalização de saídas e skills | Contém o context rot em longos fluxos de webhooks no WhatsApp e faturas extensas |
-| **Concluir missões extensas** | Ralph Loops, planos persistentes e suítes de teste | Impede encerramento prematuro e evita queima de tokens em USD sobre receita em BRL |
+| **Concluir missões extensas** | Loops persistentes de execução, planos e suítes de teste | Impede encerramento prematuro e evita queima de tokens em USD sobre receita em BRL |
 
 ### Filesystem e Git como memória durável de trabalho
 
@@ -78,7 +78,7 @@ Em empresas operando sobre TOTVS Protheus, SAP ou bases financeiras, o isolament
 
 ### Combate ao context rot em webhooks do WhatsApp e retorno de ERP
 
-Mesmo com janelas amplas, o **context rot** degrada a qualidade de decisão muito antes do limite técnico de tokens. Em operações brasileiras que recebem longas sequências de webhooks do WhatsApp Business API, XMLs de NF-e ou respostas extensas de APIs legadas do TOTVS Protheus, a janela satura em poucos turnos e a acurácia despenca enquanto a fatura em dólar sobe sobre margens em real.
+Mesmo com janelas amplas, o **context rot** documentado pela Chroma degrada a qualidade de decisão muito antes do limite técnico de tokens. Em operações brasileiras que recebem longas sequências de webhooks do WhatsApp Business API, XMLs de NF-e ou respostas extensas de APIs legadas do TOTVS Protheus, a janela satura em poucos turnos e a acurácia despenca enquanto a fatura em dólar sobe sobre margens em real.
 
 O harness neutraliza essa degradação com três defesas determinísticas:
 
@@ -86,11 +86,13 @@ O harness neutraliza essa degradação com três defesas determinísticas:
 2. **Externalização de saídas de ferramentas:** mantém apenas o cabeçalho e o resumo final de retornos volumosos no contexto ativo, gravando o payload completo em disco para leitura pontual.
 3. **Carregamento progressivo de skills:** injeta apenas metadados leves na inicialização em vez de carregar dezenas de schemas MCP completos logo no primeiro passo.
 
-### Execução de longo horizonte e Ralph Loops
+### Execução de longo horizonte e travas de loop
 
 Missões longas expõem duas falhas crônicas dos modelos atuais: o **encerramento prematuro antes da entrega**, quando o modelo declara conclusão na metade do trabalho, e a **perda de coerência** quando a tarefa cruza múltiplas janelas de contexto.
 
-O padrão **Ralph Loop** resolve esse gargalo na camada de controle. Um hook do harness intercepta a tentativa de saída do modelo, verifica o critério objetivo de término contra testes ou arquivos de entrega e reinjeta o objetivo original em uma janela limpa, ancorado no progresso gravado em filesystem e Git. Em fluxos comerciais ou fiscais que rodam em dólar contra faturamento em real, essa trava impede que o agente encerre com a tarefa pela metade ou queime orçamento repetindo o mesmo erro.
+As **travas de continuação em loop** resolvem esse gargalo na camada de controle. Um hook do harness intercepta a tentativa de saída do modelo, verifica o critério objetivo de término contra testes ou arquivos de entrega e reinjeta o objetivo original em uma janela limpa, ancorado no progresso gravado em filesystem e Git. Em fluxos comerciais ou fiscais que rodam em dólar contra faturamento em real, essa trava impede que o agente encerre com a tarefa pela metade ou queime orçamento repetindo o mesmo erro.
+
+Além da continuação em loop, o harness precisa impor planejamento em arquivo e autoverificação determinística antes de encerrar. Modelos tendem a aprovar a própria resposta após uma leitura superficial. Em produção, ganchos de pré-conclusão interceptam a entrega final, exigem execução real de testes, leitura de logs e validação contra a especificação original, além de detectar edições repetidas no mesmo arquivo para quebrar loops cegos antes de queimar orçamento.
 
 ---
 
@@ -98,9 +100,9 @@ O padrão **Ralph Loop** resolve esse gargalo na camada de controle. Um hook do 
 
 Modelos modernos de engenharia passam por pós-treinamento já acoplados ao próprio harness de execução. Essa co-evolução ensina os pesos a navegar diretórios, rodar shell, manter planos explícitos e delegar tarefas para subagentes em paralelo.
 
-Esse acoplamento, contudo, cria um efeito colateral sutil: a **dependência acoplada ao harness do fornecedor**. Alterar uma convenção de ferramenta, como o formato esperado para edição de arquivos, pode derrubar a taxa de acerto mesmo sem alterar os pesos do modelo.
+Esse acoplamento, contudo, cria um efeito colateral sutil: a **dependência acoplada ao harness do fornecedor**. Alterar uma convenção de ferramenta, como o formato da ferramenta `apply_patch` documentado no guia do Codex-5.3, pode derrubar a taxa de acerto mesmo sem alterar os pesos do modelo.
 
-Na prática corporativa, o harness genérico de um fornecedor raramente atende às restrições de compliance e ERP do seu negócio. No ranking público **Terminal Bench 2.0**, exatamente os mesmos pesos do Opus 4.6 registraram desempenhos muito distantes conforme a camada de execução. A LangChain documentou como levou seu agente do **Top 30 para o Top 5** no Terminal Bench 2.0 alterando exclusivamente a engenharia do harness, sem tocar nos pesos do modelo.
+Na prática corporativa, o harness genérico de um fornecedor raramente atende às restrições de compliance e ERP do seu negócio. No ranking público **Terminal Bench 2.0**, exatamente os mesmos pesos do Opus 4.6 registram pontuações bem abaixo dentro do Claude Code em comparação com outros harnesses. Em paralelo, a LangChain documentou como levou o `deepagents-cli` do **Top 30 para o Top 5** nas 89 tarefas do mesmo benchmark, subindo **13,7 pontos de 52,8% para 66,5%** com o modelo **`gpt-5.2-codex`** fixo, mexendo apenas no contexto inicial, em ganchos de autoverificação e em travas contra loops cegos.
 
 Na frente open source, bibliotecas como **Deep Agents** sobre **LangGraph** consolidam três avanços imediatos para equipes de engenharia: isolamento real de subagentes em paralelo, agentes que analisam os próprios rastros no LangSmith para corrigir falhas do harness e montagem de ferramentas sob demanda no instante exato da tarefa.
 
@@ -112,7 +114,7 @@ Com o avanço dos modelos, parte das rotinas básicas de planejamento continuar�
 
 ```mermaid
 flowchart TD
-    A["1. Injeção de contexto e memória<br>Prompts de sistema, AGENTS.md, skills sob demanda e dados sanitizados"] --> B["2. Núcleo de raciocínio e controle<br>Decisão do modelo, trava de compactação e continuação em Ralph Loop"]
+    A["1. Injeção de contexto e memória<br>Prompts de sistema, AGENTS.md, skills sob demanda e dados sanitizados"] --> B["2. Núcleo de raciocínio e controle<br>Decisão do modelo, trava de compactação e continuação em loop"]
     B --> C["3. Execução isolada e estado durável<br>Sandbox em bash, contratos MCP, filesystem e histórico em Git"]
     C --> D["4. Autoverificação e auditoria<br>Execução de testes, logs de erro, checagem em navegador e telemetria de custo"]
     D --> B
@@ -123,7 +125,7 @@ Na hsnlabs, estruturamos o harness de produção sobre máquinas de estado em **
 | Camada do harness | Responsabilidade determinística | Garantia operacional em produção |
 | :--- | :--- | :--- |
 | **Perímetro de contexto** | Carregamento progressivo de skills, arquivo `AGENTS.md` e mascaramento LGPD | Controla o consumo de tokens em dólar e evita poluição inicial de prompt |
-| **Controle de estado** | Máquinas de estado finito em LangGraph, gatilhos de compactação e Ralph Loops | Bloqueia encerramentos prematuros e trava espirais infinitas de retentativas |
+| **Controle de estado** | Máquinas de estado finito em LangGraph, gatilhos de compactação e travas de loop | Bloqueia encerramentos prematuros e trava espirais infinitas de retentativas |
 | **Sandbox de execução** | Contêineres efêmeros, shell restrito e contratos MCP validados em Pydantic v2 | Protege bancos de ERP como TOTVS e SAP contra mutações fora de esquema |
 | **Laço de verificação** | Suítes automáticas de teste, checagem de logs, capturas visuais e rastros no LangSmith | Converte propostas estocásticas em ações auditadas e reversíveis |
 
@@ -133,7 +135,8 @@ Se a sua equipe de tecnologia ainda culpa o modelo de linguagem por falhas inter
 
 ## Referências técnicas e leituras relacionadas
 - <a href="https://hsnlabs.ai/langchain/">Engenharia de produção LangChain e LangGraph da hsnlabs</a>
-- <a href="https://www.langchain.com/blog/the-anatomy-of-an-agent-harness">LangChain Blog: The Anatomy of an Agent Harness</a>
+- <a href="https://www.langchain.com/blog/the-anatomy-of-an-agent-harness">Vivek Trivedy, LangChain Blog: The Anatomy of an Agent Harness</a>
+- <a href="https://blog.langchain.com/improving-deep-agents-with-harness-engineering">LangChain Blog: Improving Deep Agents with harness engineering</a>
 - <a href="https://github.com/langchain-ai/deepagents">Deep Agents no GitHub: biblioteca open-source de harness sobre LangGraph</a>
 - <a href="https://langchain-ai.github.io/langgraph/">LangGraph Technical Documentation: execução com estado e checkpoints</a>
 - <a href="/blog/pt/post/cemiterio-de-pocs/">O Cemitério de PoCs: por que 90% dos pilotos corporativos colapsam em dados sujos</a>

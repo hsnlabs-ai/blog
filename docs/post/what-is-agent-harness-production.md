@@ -19,7 +19,7 @@ image: assets/images/posts/what-is-agent-harness-production/cover.webp
 
 *Context: Across our production deployments at hsnlabs, most enterprise engineering teams spend 90% of their energy debating which frontier model to license and less than 10% engineering the runtime wrapped around it. When pilots collapse in staging or burn inference budget in production, the foundation model rarely caused the outage. The missing layer is the agent harness. This architectural guide dissects the anatomy of a production harness and explains how deterministic primitives turn stochastic text predictors into reliable enterprise work engines.*
 
-> **Executive Summary for Technology Leaders:** An autonomous agent in production equals the language model plus the harness that governs it. The model supplies raw reasoning intelligence, while the harness supplies every deterministic system wrapped around it: prompts, typed tool contracts, durable filesystems, isolated sandboxes, context compaction, and verification hooks. Upgrading model weights cannot compensate for a weak harness. On Terminal Bench 2.0, changing only the harness lifted the exact same underlying model from Top 30 into the Top 5. For CTOs and Heads of Architecture, harness engineering is the decisive lever separating stalled pilots from production-grade ROI.
+> **Executive Summary for Technology Leaders:** An autonomous agent in production equals the language model plus the harness that governs it. The model supplies raw reasoning intelligence, while the harness supplies every deterministic system wrapped around it: prompts, typed tool contracts, durable filesystems, isolated sandboxes, context compaction, and verification hooks. Upgrading model weights cannot compensate for a weak harness. On Terminal Bench 2.0, LangChain lifted `deepagents-cli` from **52.8% to 66.5%**, moving from outside the Top 30 into the Top 5 while keeping `gpt-5.2-codex` fixed and changing only the harness architecture. For CTOs and Heads of Architecture, harness engineering is the decisive lever separating stalled pilots from production-grade ROI.
 
 ---
 
@@ -62,7 +62,7 @@ The table below maps that behavioral derivation to enterprise production safegua
 | **Run safely over enterprise ERPs** | Isolated sandboxes, allow-listed CLIs, and network egress rules | Protects corporate VPCs, SAP, and TOTVS cores from unvalidated generated code |
 | **Remember rules and live data** | Memory files like `AGENTS.md`, web search, and MCPs | Bridges training cutoffs and preserves operational policies across sessions |
 | **Sustain accuracy in long runs** | Context compaction, tool offloading, and progressive skills | Prevents context rot on long webhook queues and multi-step ERP lookups |
-| **Finish multi-window tasks** | Ralph Loops, persistent plan files, and test hooks | Stops premature termination and prevents wasted token spend across retries |
+| **Finish multi-window tasks** | Loop guards, persistent plan files, and test hooks | Stops premature termination and prevents wasted token spend across retries |
 
 ### Filesystems and Git for Durable Working Memory
 
@@ -78,7 +78,7 @@ In enterprise production connected to SAP, TOTVS, or financial ledgers, isolatio
 
 ### Battling Context Rot Across High-Volume Webhooks and ERP Payloads
 
-Even with large context windows, **context rot** degrades reasoning quality long before the hard token limit arrives. In live enterprise workflows ingesting dense messaging webhooks, multi-line invoices, or verbose legacy ERP API responses, transcripts saturate quickly, pushing accuracy down while inference costs climb.
+Even with large context windows, **context rot** as documented by Chroma degrades reasoning quality long before the hard token limit arrives. In live enterprise workflows ingesting dense messaging webhooks, multi-line invoices, or verbose legacy ERP API responses, transcripts saturate quickly, pushing accuracy down while inference costs climb.
 
 Production harnesses counter context rot with three deterministic mechanisms:
 
@@ -86,11 +86,13 @@ Production harnesses counter context rot with three deterministic mechanisms:
 2. **Tool Call Offloading:** retaining only head and tail tokens of oversized tool responses in active context while persisting the complete payload to the filesystem for targeted inspection.
 3. **Progressive Skills Disclosure:** loading compact skill metadata on startup rather than stuffing dozens of heavy MCP schemas into the initial prompt.
 
-### Long-Horizon Execution and Ralph Loops
+### Long-Horizon Execution and Loop Guards
 
 Long tasks expose two chronic LLM failure modes: **premature termination**, where the model declares completion halfway through the checklist, and **cross-window drift**, where restarting with a clean context erases prior progress.
 
-**Ralph Loops** resolve that failure mode at the control layer. An execution hook intercepts the model's exit attempt, validates objective completion criteria against tests or output files, and reinjects the original goal into a clean window anchored to durable filesystem and Git state. Combined with explicit plan files and automated test runners, the agent iterates until deterministic checks pass instead of burning budget across incomplete runs.
+**Loop guards** resolve that failure mode at the control layer. An execution hook intercepts the model's exit attempt, validates objective completion criteria against tests or output files, and reinjects the original goal into a clean window anchored to durable filesystem and Git state. Combined with explicit plan files and automated test runners, the agent iterates until deterministic checks pass instead of burning budget across incomplete runs.
+
+Beyond loop continuation, harnesses must enforce file-backed planning and deterministic **self-verification** before exit. Models tend to approve their own output after a superficial read. In production, pre-completion hooks intercept exit attempts, require running real test suites, checking logs against the original specification, and detecting repeated edits to the same file to break blind doom loops before burning inference budget.
 
 ---
 
@@ -98,9 +100,9 @@ Long tasks expose two chronic LLM failure modes: **premature termination**, wher
 
 Modern engineering models undergo post-training with harnesses directly inside the training loop. That co-evolution teaches weights to navigate filesystems, run shell commands, follow persistent plans, and delegate work to parallel subagents natively.
 
-However, training inside a loop introduces subtle **vendor harness coupling**. Altering a low-level tool convention, such as patch formatting, can measurably drop task success rates even when the underlying model weights stay identical.
+However, training inside a loop introduces subtle **vendor harness coupling**. Altering a low-level tool convention, such as the `apply_patch` format documented in the Codex-5.3 prompting guide, can measurably drop task success rates even when the underlying model weights stay identical.
 
-Crucially, a provider's default harness rarely matches your enterprise compliance and ERP perimeter. On the **Terminal Bench 2.0** leaderboard, identical weights for Opus 4.6 produced dramatically different scores across competing harnesses. LangChain demonstrated how modifying only the harness, without touching model weights, moved their agent from **Top 30 into the Top 5** on Terminal Bench 2.0.
+Crucially, a provider's default harness rarely matches your enterprise compliance and ERP perimeter. On the **Terminal Bench 2.0** leaderboard, identical weights for Opus 4.6 score far below in Claude Code compared with specialized harnesses. In parallel, LangChain documented how `deepagents-cli` jumped **13.7 points from 52.8% to 66.5%** across the 89 Terminal Bench 2.0 tasks, moving from outside the Top 30 into the Top 5 while keeping `gpt-5.2-codex` fixed and adjusting only initial context, self-verification hooks, and loop detection guards.
 
 In the open-source ecosystem, libraries such as **Deep Agents** built atop **LangGraph** advance three practical capabilities for enterprise teams: parallel subagent isolation, trace-driven self-auditing in LangSmith to repair harness failure modes, and just-in-time tool assembly at the moment of execution.
 
@@ -112,7 +114,7 @@ While foundation models will continue absorbing basic planning and self-correcti
 
 ```mermaid
 flowchart TD
-    A["1. Context & Memory Injection<br>System Prompts, AGENTS.md, Progressive Skills & Sanitized Payloads"] --> B["2. Reasoning Core & Control Loop<br>LLM Decision Step, Compaction Guard & Ralph Loop Continuation"]
+    A["1. Context & Memory Injection<br>System Prompts, AGENTS.md, Progressive Skills & Sanitized Payloads"] --> B["2. Reasoning Core & Control Loop<br>LLM Decision Step, Compaction Guard & Loop Continuation"]
     B --> C["3. Isolated Execution & Durable State<br>Sandboxed Bash, MCP Tool Contracts, Filesystem & Git Ledger"]
     C --> D["4. Self-Verification & Audit Gate<br>Test Runners, Error Logs, Browser Checks & Cost Telemetry"]
     D --> B
@@ -123,7 +125,7 @@ At hsnlabs, we deploy production harnesses over **LangGraph** state machines usi
 | Harness Layer | Deterministic Responsibility | Production Guarantee |
 | :--- | :--- | :--- |
 | **Context Perimeter** | Progressive skill loading, `AGENTS.md` operational priors, and PII redaction | Bounds token spend and prevents prompt bloat before step one |
-| **State Control** | LangGraph finite state machines, compaction thresholds, and Ralph Loop hooks | Prevents premature exits and stops infinite retry spirals |
+| **State Control** | LangGraph finite state machines, compaction thresholds, and loop guards | Prevents premature exits and stops infinite retry spirals |
 | **Execution Sandbox** | Ephemeral containers, allow-listed bash, and typed Pydantic v2 MCP tools | Protects ERP databases such as SAP and TOTVS from out-of-schema mutations |
 | **Verification Loop** | Automated test suites, lint gates, screenshot checks, and LangSmith traces | Converts stochastic model proposals into audited, reversible actions |
 
@@ -133,7 +135,8 @@ If your engineering organization is still debugging fragile prompt wrappers or b
 
 ## Technical References and Related Reading
 - <a href="https://hsnlabs.ai/en/langchain/">hsnlabs LangChain & LangGraph Production Engineering</a>
-- <a href="https://www.langchain.com/blog/the-anatomy-of-an-agent-harness">LangChain Blog: The Anatomy of an Agent Harness</a>
+- <a href="https://www.langchain.com/blog/the-anatomy-of-an-agent-harness">Vivek Trivedy, LangChain Blog: The Anatomy of an Agent Harness</a>
+- <a href="https://blog.langchain.com/improving-deep-agents-with-harness-engineering">LangChain Blog: Improving Deep Agents with harness engineering</a>
 - <a href="https://github.com/langchain-ai/deepagents">Deep Agents on GitHub: Open-Source Harness Library Over LangGraph</a>
 - <a href="https://langchain-ai.github.io/langgraph/">LangGraph Technical Documentation: Stateful Execution & Checkpoints</a>
 - <a href="/blog/post/the-poc-graveyard/">The PoC Graveyard: Why 90% of Enterprise Pilots Collapse Under Dirty Data</a>
