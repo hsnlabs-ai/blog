@@ -13,6 +13,28 @@
     "language": "en",
     "items": [
         {
+            "id": "https://hsnlabs.ai/blog/post/always-on-agents-event-driven-architecture/",
+            "url": "https://hsnlabs.ai/blog/post/always-on-agents-event-driven-architecture/",
+            "title": "Always-On Agentic Architecture: 24/7 AI Agents Without Token Waste",
+            "content_html": "How 24/7 AI agents operate without burning token budgets: event inbox, durable timers, persistent memory, zero-trust proxy, and outbox governance.",
+            "image": "https://hsnlabs.ai/blog/assets/images/posts/always-on-agents-event-driven-architecture/cover.webp",
+            "date_modified": "2026-12-03T00:00:00+00:00",
+            "date_published": "2026-12-03T00:00:00+00:00",
+            "authors": [
+                {
+                    "name": "Hugo S. Nascimento"
+                }
+            ],
+            "tags": [
+                "Agentic AI",
+                "always-on-agents",
+                "architecture",
+                "event-driven",
+                "guardrails",
+                "production"
+            ]
+        },
+        {
             "id": "https://hsnlabs.ai/blog/post/gtm-less-funnel-more-market-gravity/",
             "url": "https://hsnlabs.ai/blog/post/gtm-less-funnel-more-market-gravity/",
             "title": "GTM Is Less About the Funnel and More About Market Gravity",
@@ -422,28 +444,6 @@
                 "enterprise",
                 "knowledge-graph",
                 "ontology"
-            ]
-        },
-        {
-            "id": "https://hsnlabs.ai/blog/post/the-operational-ontology/",
-            "url": "https://hsnlabs.ai/blog/post/the-operational-ontology/",
-            "title": "The Operational Ontology: How Enterprises Connect Data, Business Rules, and Autonomous Actions",
-            "content_html": "The core architecture of executable business ontologies: moving from static documentation to kinetic action engines, Palantir AIP mechanics, and deploying production MCP harnesses.",
-            "image": "https://hsnlabs.ai/blog/assets/images/posts/the-operational-ontology/cover.webp",
-            "date_modified": "2026-09-27T00:00:00+00:00",
-            "date_published": "2026-09-27T00:00:00+00:00",
-            "authors": [
-                {
-                    "name": "Hugo S. Nascimento"
-                }
-            ],
-            "tags": [
-                "Agentic AI",
-                "ai-agents",
-                "architecture",
-                "mcp",
-                "ontology",
-                "operational-ontology"
             ]
         }
     ]

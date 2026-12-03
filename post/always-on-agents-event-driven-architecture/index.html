@@ -1,0 +1,912 @@
+
+
+<!doctype html>
+<html lang="en" data-bs-theme="">
+
+<head>
+    <title>Always-On Agentic Architecture: 24/7 AI Agents Without Token Waste - Hugo S. Nascimento</title>
+
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="icon" type="image/x-icon" href="../../assets/brand/favicons/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="../../assets/brand/favicons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../../assets/brand/favicons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../../assets/brand/favicons/favicon-16x16.png">
+    <meta name="theme-color" content="#52B4FD"><link rel="canonical" href="https://hsnlabs.ai/blog/post/always-on-agents-event-driven-architecture/">
+    <meta name="title" content="Always-On Agentic Architecture: 24/7 AI Agents Without Token Waste">
+    <meta name="description" content="How 24/7 AI agents operate without burning token budgets: event inbox, durable timers, persistent memory, zero-trust proxy, and outbox governance.">
+
+    <!-- OpenGraph Metadata -->
+    <meta property="og:site_name" content="hsnlabs">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="pt_BR">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Always-On Agentic Architecture: 24/7 AI Agents Without Token Waste">
+    <meta property="og:description" content="How 24/7 AI agents operate without burning token budgets: event inbox, durable timers, persistent memory, zero-trust proxy, and outbox governance.">
+    <meta property="og:url" content="https://hsnlabs.ai/blog/post/always-on-agents-event-driven-architecture/">
+    <meta property="og:image" content="https://hsnlabs.ai/blog/assets/images/posts/always-on-agents-event-driven-architecture/cover.webp">
+    <meta property="og:image:secure_url" content="https://hsnlabs.ai/blog/assets/images/posts/always-on-agents-event-driven-architecture/cover.webp">
+    <meta property="og:image:alt" content="Always-On Agentic Architecture: 24/7 AI Agents Without Token Waste"><meta property="og:image:type" content="image/webp"><!-- Twitter Card Metadata -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@hsnlabs">
+    <meta name="twitter:creator" content="@hugo_nasc">
+    <meta name="twitter:title" content="Always-On Agentic Architecture: 24/7 AI Agents Without Token Waste">
+    <meta name="twitter:description" content="How 24/7 AI agents operate without burning token budgets: event inbox, durable timers, persistent memory, zero-trust proxy, and outbox governance.">
+    <meta name="twitter:image" content="https://hsnlabs.ai/blog/assets/images/posts/always-on-agents-event-driven-architecture/cover.webp"><meta name="author" content="Hugo S. Nascimento"><meta name="date" content="2026-12-03">
+      <meta property="article:published_time" content="2026-12-03"><meta property="article:section" content="Agentic AI">
+
+    <script>var base_url = '../..';</script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <link rel="stylesheet" href="../../assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../../assets/css/root.min.css">
+    <link rel="stylesheet" href="../../assets/css/main.min.css">
+    <link rel="stylesheet" href="../../assets/css/media.min.css">
+    <link rel="stylesheet" href="../../assets/css/mkdocstrings.min.css">
+    <link href="../../stylesheets/extra.css" rel="stylesheet">
+    <link href="../../assets/css/pagination.css" rel="stylesheet">
+    
+
+
+<!-- Feeds and Crawlers -->
+
+<link rel="alternate" type="application/rss+xml" title="RSS Feed - Hugo S. Nascimento" href="../../feed_rss_created.xml">
+<link rel="alternate" type="application/json" title="JSON Feed - Hugo S. Nascimento" href="../../feed_json_created.json">
+
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+
+<!-- Search Engine Verification -->
+<meta name="msvalidate.01" content="fb6d944d28fc4484bd669f6d9c4d3292">
+<meta name="google-site-verification" content="G-GMK24ECXMF">
+
+<!-- GEO and Local SEO -->
+<meta name="geo.region" content="BR-SP">
+<meta name="geo.placename" content="São Paulo">
+<meta name="geo.position" content="-23.561684;-46.655981">
+<meta name="ICBM" content="-23.561684, -46.655981">
+
+<!-- Typography: Plus Jakarta Sans, Inter & JetBrains Mono -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+
+<!-- Google Analytics (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-GMK24ECXMF"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-GMK24ECXMF');
+</script>
+
+<!-- Structured Data -->
+
+</head>
+
+<body>
+    <!-- FIXED / STICKY HEADER -->
+    <header class="header-nav" id="component-header">
+        <div class="container header-container">
+            <!-- block header -->
+<div class="blog-header-inner">
+  <div class="blog-header-brand-group">
+    
+    <a href="https://hsnlabs.ai/en/" class="blog-brand-link" title="hsnlabs Main Site">
+      <img src="../../assets/brand/lockups/hsnlabs-lockup-horizontal-light.png" alt="hsnlabs" class="blog-brand-logo">
+    </a>
+    <span class="blog-brand-sep" aria-hidden="true">/</span>
+    <a href="../.." class="blog-badge-link" title="hsnlabs Blog">
+      <span class="blog-badge-text">Blog</span>
+    </a>
+    
+  </div>
+
+  <nav class="blog-header-menu" aria-label="Main Navigation">
+    
+    <a href="../.." class="blog-nav-link ">All Posts</a>
+    <a href="https://hsnlabs.ai/en/bootcamp/" class="blog-nav-link">Agentic Bootcamp™</a>
+    <a href="https://hsnlabs.ai/en/advisory/" class="blog-nav-link">Advisory</a>
+    <a href="../../about/resume/" class="blog-nav-link ">About Hugo</a>
+    
+  </nav>
+
+  <div class="blog-header-actions">
+    <button class="blog-action-icon blog-search-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#collapseExample" aria-expanded="false" aria-controls="collapseExample" title="Search posts" aria-label="Search posts">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="11" cy="11" r="8"></circle>
+        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+      </svg>
+    </button>
+    
+    <a href="../../feed_rss_created.xml" class="blog-action-icon blog-rss-link" title="RSS Feed 2.0" target="_blank" rel="noopener" aria-label="RSS Feed">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M6.18 15.64a2.18 2.18 0 0 1 2.18 2.18C8.36 19 7.38 20 6.18 20C5 20 4 19 4 17.82a2.18 2.18 0 0 1 2.18-2.18M4 4.44A15.56 15.56 0 0 1 19.56 20h-2.83A12.73 12.73 0 0 0 4 7.27V4.44m0 5.66a9.9 9.9 0 0 1 9.9 9.9h-2.83A7.07 7.07 0 0 0 4 12.93v-2.83z"/>
+      </svg>
+    </a>
+
+    <a href="https://github.com/hsnlabs-ai" class="header-github-link" target="_blank" rel="noopener" title="View GitHub">
+      <svg viewBox="0 0 24 24"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.462-1.11-1.462-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.831.092-.646.35-1.086.636-1.336-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0112 6.836c.85.004 1.705.114 2.504.336 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.578.688.48C19.138 20.161 22 16.416 22 12c0-5.523-4.477-10-10-10z"/></svg>
+      <span>hsnlabs</span>
+    </a>
+
+    
+    <div class="lang-switch">
+      <span class="lang-item active">EN</span>
+      <span class="lang-sep">·</span>
+      <a href="../../pt/post/agentes-always-on-arquitetura-orientada-eventos/" class="lang-item">PT</a>
+    </div>
+    <a href="https://hsnlabs.ai/en/bootcamp/" class="btn btn-primary blog-header-cta">Explore Agentic Bootcamp™</a>
+    
+  </div>
+</div>
+<!-- endblock -->
+        </div>
+    </header>
+
+    <div class="blog-body-wrapper">
+        <main class="blog-main-content">
+            <div class="container search-container-wrap"><!-- block search -->
+<div class="collapse" id="collapseExample">
+    <div role="search" class="search-box">
+        <form id="rtd-search-form" class="wy-form" action="../../search.html" method="get">
+            <input type="text" name="q" class="search-query"
+            placeholder="Search docs" title="Type search term here" />
+        </form>
+    </div>
+</div>
+<!-- endblock -->
+            </div>
+
+            
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-3 d-none d-md-block" id="component-sidebar">
+                        <!-- block sidebar -->
+<div class="navbar-expand-md" role="complementary">
+    
+    
+</div>
+
+<!-- block blog_sidebar -->
+
+
+
+<div class="blog-sidebar" id="component-blog-sidebar">
+
+    <div class="blog-sidebar-widget" style="background: #FFFFFF; border: 1.25px solid #14181F; border-radius: 10px; padding: 18px 16px; margin-bottom: 24px; position: relative; overflow: hidden;">
+        <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 12px;">
+            <div class="founder-callout-avatar" data-initial-index="0" style="width: 44px; height: 44px; border: 1.25px solid #14181F; border-radius: 6px; flex-shrink: 0; overflow: hidden; background: #F8F9F6;">
+                <img src="https://hsnlabs.ai/assets/images/author/pool/hugo_01.jpg" alt="Hugo S. Nascimento" width="44" height="44" style="display: block; width: 100%; height: 100%; object-fit: cover;" />
+            </div>
+            <div>
+                <div style="font-size: 0.72rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted);">Technical Leadership</div>
+                <div style="font-size: 0.88rem; font-weight: 600; color: var(--ink); line-height: 1.2;">Share it with Hugo, CPTO</div>
+            </div>
+        </div>
+        <a href="https://hsnlabs.ai/en/#contact" class="blog-sidebar-cta-outline" style="display: block; text-align: center; background: #FFFFFF; color: #14181F; border: 1.25px solid #14181F; border-radius: 8px; padding: 7px 12px; font-size: 0.8rem; font-weight: 600; text-decoration: none; transition: background-color 0.15s ease; white-space: nowrap;">
+            Start a Conversation
+        </a>
+    </div>
+
+    
+    <div class="blog-sidebar-widget">
+        <h3 class="blog-sidebar-widget-title">Recent Posts</h3>
+        <ul class="blog-sidebar-list">
+            
+            
+            <li>
+                <a href="./">Always-On Agentic Architecture: 24/7 AI Agents Without Token Waste</a>
+                
+                <div class="blog-sidebar-post-meta">
+                    <span class="blog-sidebar-date" data-date="2026-12-03">posted today</span>
+                </div>
+                
+            </li>
+            
+            <li>
+                <a href="../gtm-less-funnel-more-market-gravity/">GTM Is Less About the Funnel and More About Market Gravity</a>
+                
+                <div class="blog-sidebar-post-meta">
+                    <span class="blog-sidebar-date" data-date="2026-11-30">3 days ago</span>
+                </div>
+                
+            </li>
+            
+            <li>
+                <a href="../lu-magalu-whatsapp-ai-agent-case-study/">Lu do Magalu on WhatsApp: From Scope Drift to Identity Locks in Production</a>
+                
+                <div class="blog-sidebar-post-meta">
+                    <span class="blog-sidebar-date" data-date="2026-11-16">17 days ago</span>
+                </div>
+                
+            </li>
+            
+            <li>
+                <a href="../langsmith-evals-production-agents/">LangSmith and Production Evals: Measuring Agents Before Failures Hit Users</a>
+                
+                <div class="blog-sidebar-post-meta">
+                    <span class="blog-sidebar-date" data-date="2026-11-15">18 days ago</span>
+                </div>
+                
+            </li>
+            
+            <li>
+                <a href="../loop-engineering-controlling-agent-costs/">Loop Engineering: Controlling Production AI Agents Without Runaway Costs</a>
+                
+                <div class="blog-sidebar-post-meta">
+                    <span class="blog-sidebar-date" data-date="2026-11-14">19 days ago</span>
+                </div>
+                
+            </li>
+            
+        </ul>
+    </div>
+    
+
+    
+    <div class="blog-sidebar-widget">
+        <h3 class="blog-sidebar-widget-title">Categories</h3>
+        <ul class="blog-sidebar-list">
+            
+                
+                <li><a href="../../category/agentic-ai/">Agentic AI</a></li>
+                
+                <li><a href="../../category/future-of-work/">Future of Work</a></li>
+                
+                <li><a href="../../category/why-agents-fail/">Why Agents Fail</a></li>
+                
+            
+        </ul>
+    </div>
+    
+
+    
+    <div class="blog-sidebar-widget">
+        <h3 class="blog-sidebar-widget-title">Tags</h3>
+        <div class="blog-sidebar-tags">
+            
+                
+                <a class="blog-sidebar-tag" href="../../tag/always-on-agents/">always-on-agents</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/event-driven/">event-driven</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/architecture/">architecture</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/production/">production</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/guardrails/">guardrails</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/future-of-work/">future-of-work</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/gtm/">gtm</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/b2b/">b2b</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/economics/">economics</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/why-agents-fail/">why-agents-fail</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/case-studies/">case-studies</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/ontology/">ontology</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/langsmith/">langsmith</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/evaluation/">evaluation</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/deep-agents/">deep-agents</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/observability/">observability</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/loop-engineering/">loop-engineering</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/langgraph/">langgraph</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/context-engineering/">context-engineering</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/agent-memory/">agent-memory</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/rag/">rag</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/ai-agents/">ai-agents</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/langchain/">langchain</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/enterprise/">enterprise</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/comparison/">comparison</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/agent-harness/">agent-harness</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/c-suite/">c-suite</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/databricks/">databricks</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/data-contracts/">data-contracts</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/snowflake/">snowflake</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/canvas/">canvas</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/enterprise-agents/">enterprise-agents</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/methodology/">methodology</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/crm/">crm</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/model-context-protocol/">model-context-protocol</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/saas/">saas</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/bpo/">bpo</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/roi/">roi</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/ebitda/">ebitda</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/mcp/">mcp</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/python/">python</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/database/">database</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/sql/">sql</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/vector-database/">vector-database</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/ai-failures/">ai-failures</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/knowledge-graph/">knowledge-graph</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/data-engineering/">data-engineering</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/operational-ontology/">operational-ontology</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/deterministic-ai/">deterministic-ai</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/margins/">margins</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/consulting/">consulting</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/sprint/">sprint</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/artificial-intelligence/">artificial-intelligence</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/philosophy/">philosophy</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/hr/">hr</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/collections/">collections</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/hr-tech/">hr-tech</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/insurance/">insurance</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/arbitrage/">arbitrage</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/erp-support/">erp-support</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/helpdesk/">helpdesk</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/rpa/">rpa</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/automation/">automation</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/poc/">poc</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/latam-airlines/">latam-airlines</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/llm-judge/">llm-judge</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/audit/">audit</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/api-loops/">api-loops</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/erp/">erp</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/legacy-core/">legacy-core</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/mainframe/">mainframe</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/schema-drift/">schema-drift</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/state-machines/">state-machines</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/legacy-it/">legacy-it</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/reliability/">reliability</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/hsnlabs/">hsnlabs</a>
+                
+                <a class="blog-sidebar-tag" href="../../tag/manifesto/">manifesto</a>
+                
+            
+        </div>
+    </div>
+    
+
+</div>
+
+<!-- endblock -->
+
+<!-- endblock -->
+                    </div>
+                    <div class="col-md-9 col-12" id="component-content">
+                        <!-- block content -->
+<section class="container post" id="component-content">
+    <article>
+        
+        <nav class="article-breadcrumb-nav" aria-label="Breadcrumb">
+            
+            <a href="../.." class="article-breadcrumb-back">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="19" y1="12" x2="5" y2="12"></line>
+                    <polyline points="12 19 5 12 12 5"></polyline>
+                </svg>
+                All Posts
+            </a>
+            
+            
+            <span class="article-breadcrumb-sep">/</span>
+            
+            <span class="article-breadcrumb-category">Agentic AI</span>
+            
+            
+        </nav>
+
+        <header>
+            
+                <h1 class=" title" id="component-title">Always-On Agentic Architecture: 24/7 AI Agents Without Token Waste</h1>
+            
+        </header>
+        
+        
+        
+        <p class="page-dates">
+            
+                Created on 2026-12-03
+                 — updated on December 3, 2026
+            
+        </p>
+        
+        <hr class="page-dates-divider">
+        
+        
+        
+
+        
+        <figure class="article-hero-figure">
+            <img src="../../assets/images/posts/always-on-agents-event-driven-architecture/cover.webp" alt="Always-On Agentic Architecture: 24/7 AI Agents Without Token Waste" loading="eager" />
+        </figure>
+        
+
+        <div class="article-content-body">
+            <p><em>Reading time: 9 minutes. Author: Hugo S. Nascimento.</em></p>
+<!-- more -->
+
+<p><em>Context: Over the past few months, proactive assistants and autonomous background agents have surged across consumer and developer products. To the end user, the system feels continuously awake, monitoring channels, following up on stalled threads, and acting without constant prompting. In enterprise production, however, keeping an LLM loop spinning 24/7 burns token budgets in hours and corrupts operational records. Drawing on Anthropic's engineering blueprint and our production deployments at hsnlabs, this post dissects the event-driven architecture that powers 24/7 agents safely without token waste.</em></p>
+<blockquote>
+<p><strong>Executive Summary for Technology Leaders:</strong> An always-on agent is not actually running all the time. "Always-on" describes the user experience, not the compute topology. Under the hood, the agent sleeps at zero token cost and wakes up only for brief, bounded runs triggered by external events. Delivering that reliability over enterprise ERPs, WhatsApp, or Slack requires five deterministic primitives around the model: an event inbox with single-worker locking, durable timers, persistent memory outside the context window, a zero-trust permission proxy, and an outbox with notification governance.</p>
+</blockquote>
+<hr />
+<h2 id="diligence-note-and-primary-engineering-sources">Diligence Note and Primary Engineering Sources</h2>
+<p>The architectural primitives and operational trade-offs analyzed in this post draw directly from primary engineering specifications and official documentation:</p>
+<ul>
+<li><strong>Anthropic — Building always-on agents:</strong> architectural reference detailing the five core primitives, run lifecycle, session management, and deferred tool calls, available at <a href="https://claude.com/resources/articles/building-always-on-agents">Building always-on agents | Claude by Anthropic</a>.</li>
+<li><strong>Anthropic — Optimizing for cost and intelligence:</strong> empirical benchmarks on long-horizon task economics, documenting a 78% cost reduction per solved task between Opus 5 and Opus 5.5 on extended coding workloads, available at <a href="https://platform.claude.com/docs/en/about-claude/models/optimizing-for-cost-and-intelligence">Optimizing for cost and intelligence</a>.</li>
+<li><strong>Anthropic — Components of agent memory &amp; Compaction:</strong> patterns for persistent state, prompt caching, and context compaction, available at <a href="https://www.anthropic.com/research/components-of-agent-memory">Components of agent memory</a> and <a href="https://platform.claude.com/docs/en/build-with-claude/compaction">Compaction Documentation</a>.</li>
+<li><strong>Anthropic — Enterprise guide to securing coding agents &amp; Auto mode:</strong> classifier-based risk gating and external credential proxies, available at <a href="https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents">Enterprise guide to securing coding agents</a>.</li>
+<li><strong>Model Context Protocol — MCP Apps:</strong> interactive human-in-the-loop approval surfaces for deferred tool calls, available at <a href="https://modelcontextprotocol.io/extensions/apps/overview">MCP Apps Specification</a>.</li>
+</ul>
+<hr />
+<h2 id="1-the-illusion-of-continuous-execution">1. The Illusion of Continuous Execution</h2>
+<p>Most enterprise chatbots are strictly reactive. A user sends a message, an API endpoint invokes the model, tools execute synchronously, and the session goes idle until the next human prompt.</p>
+<p>Proactive agents invert this model. You ask an agent to monitor a supplier invoice, watch a pricing feed, or follow up on an unpaid receivable, and notify you only when a material state change occurs. As documented in <a href="https://claude.com/resources/articles/building-always-on-agents">Anthropic's always-on architecture guide</a>, the model still runs the exact same core reasoning loop, but the surrounding <a href="../what-is-agent-harness-production/">agent harness</a> shifts from synchronous request-response to an <strong>asynchronous, event-driven cycle</strong>:</p>
+<ol>
+<li><strong>Sleep:</strong> The agent consumes zero tokens and zero active compute while waiting.</li>
+<li><strong>Wake:</strong> An external message, webhook, or scheduled timer lands in an inbox and wakes a worker.</li>
+<li><strong>Run:</strong> The worker loads durable state, executes a bounded agent loop inside a session, and writes back updated progress.</li>
+<li><strong>Return to Sleep:</strong> Any outgoing notification is routed to an outbox, and the agent halts until the next event arrives.</li>
+</ol>
+<figure class="article-editorial-figure landscape">
+  <img src="../../assets/diagrams/always-on-architecture-en.png" alt="Always-on agent production topology showing event inbox, single-worker lock, deterministic control boundary, durable memory, credential proxy, HITL gate, and outbox decision model" loading="lazy">
+  <figcaption class="editorial-caption">Enterprise production topology for always-on agents: an asynchronous event inbox and durable timers feed a single-worker deterministic harness with externalized secrets and an outbox decision gate.</figcaption>
+</figure>
+
+<p>Two recent shifts make this pattern viable in production. First, frontier models exhibit stronger judgment on when to act versus when to stay silent. Second, inference economics on long-horizon tasks have dropped sharply, with Anthropic reporting <a href="https://platform.claude.com/docs/en/about-claude/models/optimizing-for-cost-and-intelligence">78% lower cost per solved task</a> on long-horizon benchmarks with Opus 5.5 compared to Opus 5, versus 40% on standard workloads.</p>
+<hr />
+<h2 id="2-event-inbox-eliminating-race-conditions-and-lost-webhooks">2. Event Inbox: Eliminating Race Conditions and Lost Webhooks</h2>
+<p>When teams first build proactive agents, they often wire webhooks, cron jobs, and chat channels directly to the agent endpoint. In production, that topology fails immediately and sends pilots straight into <a href="../the-poc-graveyard/">the PoC graveyard</a>:</p>
+<ul>
+<li><strong>Competing Runs:</strong> Two events arriving within milliseconds spawn parallel agent loops that overwrite each other's state.</li>
+<li><strong>Webhook Timeouts:</strong> External providers such as WhatsApp Business API or payment gateways expect sub-second HTTP acknowledgments and treat slow LLM calls as failed deliveries.</li>
+<li><strong>Silent Event Loss:</strong> If the worker crashes mid-run, the in-memory payload disappears permanently.</li>
+</ul>
+<p>The <strong>Event Inbox</strong> solves this by decoupling ingestion from execution through a durable relational queue.</p>
+<figure class="article-editorial-figure landscape">
+  <img src="../../assets/diagrams/always-on-inbox-en.png" alt="hsnlabs Event Inbox topology showing webhooks and channels entering an HTTP handler, persisting to a deduplicated inbox table, and serializing execution through a single worker per account" loading="lazy">
+  <figcaption class="editorial-caption">Event Inbox topology: an HTTP handler persists and deduplicates incoming events before waking a single serialized worker per account.</figcaption>
+</figure>
+
+<p>In enterprise deployments at hsnlabs, four invariants govern the inbox:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Inbox Invariant</th>
+<th style="text-align: left;">Engineering Mechanism</th>
+<th style="text-align: left;">Failure Prevented</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Fast HTTP Acknowledgment</strong></td>
+<td style="text-align: left;">Handler validates signature, writes row, returns <code>200 OK</code></td>
+<td style="text-align: left;">Prevents webhook retries and duplicate billing triggers</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Idempotent Deduplication</strong></td>
+<td style="text-align: left;">Unique constraint on source event ID drops duplicates</td>
+<td style="text-align: left;">Eliminates double-processing from at-least-once delivery</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Single-Worker Lock</strong></td>
+<td style="text-align: left;">One active worker per user or account inbox at a time</td>
+<td style="text-align: left;">Stops concurrent runs from corrupting shared memory</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Pending Event Batching</strong></td>
+<td style="text-align: left;">Worker drains all pending rows into one combined run</td>
+<td style="text-align: left;">Prevents fragmented replies when users send rapid bursts</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="3-timers-follow-ups-vs-recurring-schedules">3. Timers: Follow-Ups vs. Recurring Schedules</h2>
+<p>An event inbox handles external triggers, but proactivity requires the agent to wake itself up. <strong>Timers</strong> provide that mechanism without keeping any process resident in memory or risking <a href="../unconstrained-agents-finite-state-machines/">unconstrained loops running unchecked overnight</a>.</p>
+<figure class="article-editorial-figure landscape">
+  <img src="../../assets/diagrams/always-on-timers-en.png" alt="hsnlabs Timers topology showing an agent run writing follow-ups and schedules to a dedicated timer store polled by a background scheduler that enqueues events into the inbox" loading="lazy">
+  <figcaption class="editorial-caption">Durable Timers topology: a dedicated timer table separates future deadlines from ready-to-process inbox events.</figcaption>
+</figure>
+
+<p>Timers belong in a separate table from the inbox so the inbox holds only immediately actionable work. Production systems distinguish two timer types:</p>
+<ol>
+<li><strong>Follow-ups:</strong> One-shot deadlines created dynamically by the agent during a run, such as checking in 48 hours later if a supplier has not confirmed a purchase order. Once fired, the scheduler marks the follow-up as done.</li>
+<li><strong>Schedules:</strong> Recurring cadences defined by business policy or user preference, such as a daily 8:00 AM ERP reconciliation digest. When fired, the scheduler advances the due timestamp to the next occurrence and writes a fresh event to the inbox.</li>
+</ol>
+<p>Because the agent manages timers via explicit tools, it can create, reschedule, or cancel follow-ups autonomously as business conditions change, while <a href="../loop-engineering-controlling-agent-costs/">loop engineering controls</a> cap retry budgets.</p>
+<hr />
+<blockquote>
+<p><strong>[Agentes] x [a Gente]</strong> — Beyond the hype: how Agentic AI multiplies and leverages human labor capacity. Bi-weekly field notes published in Hugo S. Nascimento's LinkedIn newsletter with over 1,600 subscribers. <a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7397999984089935872">Follow on LinkedIn ↗</a></p>
+</blockquote>
+<h2 id="4-durable-memory-and-context-engineering">4. Durable Memory and Context Engineering</h2>
+<p>Because an always-on agent executes across dozens of disconnected runs, it cannot rely on ephemeral conversation history alone. Following the patterns in <a href="https://www.anthropic.com/research/components-of-agent-memory">Components of agent memory</a>, durable memory splits into four distinct layers, which in enterprise environments must live in a relational database or object store rather than local markdown files so state survives container restarts.</p>
+<figure class="article-editorial-figure landscape">
+  <img src="../../assets/diagrams/always-on-memory-en.png" alt="hsnlabs Durable Memory topology showing fixed per-run baseline layers for instructions, index, and reported messages alongside on-demand retrieval for notes and task progress" loading="lazy">
+  <figcaption class="editorial-caption">Durable Memory layout: core instructions, a lightweight index, and past reported messages load on every run, while detailed notes and task progress are pulled on demand.</figcaption>
+</figure>
+
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Memory Layer</th>
+<th style="text-align: left;">Loading Strategy</th>
+<th style="text-align: left;">Enterprise Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>User Instructions</strong></td>
+<td style="text-align: left;">Loaded on every run</td>
+<td style="text-align: left;">Enforces standing behavioral rules when no human is present to steer</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Notes Index</strong></td>
+<td style="text-align: left;">Index loaded; details on demand</td>
+<td style="text-align: left;">Tracks user role, preferences, and past corrections without bloating context</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Reported Messages</strong></td>
+<td style="text-align: left;">Loaded or fetched by worker</td>
+<td style="text-align: left;">Prevents the agent from repeating identical alerts across consecutive runs</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Task Progress</strong></td>
+<td style="text-align: left;">Index loaded; files on demand</td>
+<td style="text-align: left;">Allows a fresh run to resume multi-day workflows from the exact last checkpoint</td>
+</tr>
+</tbody>
+</table>
+<p>Every byte loaded at the start of a run adds to fixed context overhead. Keeping the baseline lean, pairing it with <a href="https://platform.claude.com/docs/en/build-with-claude/prompt-caching">prompt caching</a>, and running <a href="../context-engineering-enterprise-agents/">context engineering and compaction</a> when transcripts grow prevents context rot and keeps token burn predictable.</p>
+<hr />
+<h2 id="5-permissions-credential-proxies-and-deferred-hitl">5. Permissions, Credential Proxies, and Deferred HITL</h2>
+<p>Unattended agents hold real operational authority. Connecting an always-on agent directly to SAP, TOTVS Protheus, or corporate email introduces severe security exposure if permissions live solely inside the system prompt.</p>
+<p>As outlined in <a href="https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents">Anthropic's enterprise security guide</a> and our <a href="../how-to-build-operational-ontology-python-mcp/">operational ontology and MCP architecture</a>, production governance relies on three deterministic controls:</p>
+<ol>
+<li><strong>External Credential Proxy:</strong> API keys, OAuth tokens, and database passwords never enter the agent's runtime environment. The agent emits unauthenticated tool requests to a hardened proxy outside its sandbox, which injects credentials only after policy checks pass.</li>
+<li><strong>Role-Based Access and Classifiers:</strong> In multi-tenant enterprise setups, tool availability must be enforced via RBAC at the gateway layer, paired with risk classifiers that block destructive mutations automatically.</li>
+<li><strong>Non-Blocking Deferred Tool Calls:</strong> When an agent requires human approval for a high-stakes action, such as releasing a wire transfer or cancelling a contract, a hook defers the tool call, saves the session mid-execution, and dispatches an approval card via <a href="https://modelcontextprotocol.io/extensions/apps/overview">MCP Apps</a>. The worker is immediately freed to process other accounts. When the executive approves, the response re-enters the inbox as a new event and resumes the saved session.</li>
+</ol>
+<hr />
+<h2 id="6-outbox-governance-deciding-when-to-stay-silent">6. Outbox Governance: Deciding When to Stay Silent</h2>
+<p>In synchronous chat, every turn produces a visible response. In an always-on system, most background runs should produce <strong>no user-facing message at all</strong>. If a price-monitoring agent checks an API every hour and nothing changed, sending an "all clear" message every 60 minutes destroys user trust.</p>
+<figure class="article-editorial-figure landscape">
+  <img src="../../assets/diagrams/always-on-outbox-en.png" alt="hsnlabs Outbox Governance topology showing a completed run passing through an Outbox Gate decision model that dispatches alerts, silences and audits no-ops, or triggers deferred HITL approvals" loading="lazy">
+  <figcaption class="editorial-caption">Outbox Governance topology: a dedicated decision gate routes material updates to channels, logs silent no-ops for auditing, and isolates deferred HITL approvals.</figcaption>
+</figure>
+
+<p>There is a critical architectural trade-off in who decides whether a message reaches the user:</p>
+<pre class="mermaid"><code>flowchart TD
+    A["1. Agent Run Completes&lt;br&gt;Reasoning, Memory Update &amp; Tool Execution"] --&gt; B["2. Outbox Decision Boundary&lt;br&gt;Evaluate Run Trace vs. Notification Threshold"]
+    B --&gt;|Material Change| C["Dispatch to Channel&lt;br&gt;WhatsApp, Slack or Email via Outbox"]
+    B --&gt;|No New Signal| D["Suppress &amp; Log&lt;br&gt;Mark Ignored in Outbox Audit Table"]
+    B --&gt;|High-Risk Action| E["Deferred HITL Gate&lt;br&gt;Pause Session &amp; Request Executive Approval"]</code></pre>
+<p>Giving the primary agent a <code>send_message</code> tool works well with top-tier frontier models, but adds tool-selection burden on top of memory, scheduling, and domain tools. When teams run smaller or cost-optimized models in production, overloading the primary agent degrades precision.</p>
+<p>An effective enterprise alternative is offloading notification gating to the <strong>Outbox Dispatcher</strong> using a dedicated lightweight decision model or deterministic rule set. The primary agent focuses strictly on domain execution and returns its findings to the worker; the dispatcher inspects the run summary against prior reported messages, dispatches genuine alerts, and logs suppressed runs with an <code>ignored</code> flag for full observability and debugging.</p>
+<hr />
+<blockquote>
+<p><strong>Validate Always-On Agents Before Scale with the Agentic Bootcamp™:</strong> At hsnlabs, we embed senior Forward Deployed Engineers with your team to design your operational boundaries with <a href="https://hsnlabs.ai/en/canvas/">The Agentic Canvas™</a>, implement private MCP connectors, and deliver a production-validated Business Case in 1 to 5 days. <a href="https://hsnlabs.ai/en/bootcamp/">Apply for the Agentic Bootcamp™</a>.</p>
+</blockquote>
+<hr />
+<h2 id="strategic-resources-and-related-reading">Strategic Resources and Related Reading</h2>
+<ul>
+<li><a href="https://hsnlabs.ai/en/mcp/">hsnlabs Enterprise MCP Servers Architecture</a></li>
+<li><a href="https://hsnlabs.ai/en/langchain/">hsnlabs LangChain &amp; LangGraph Production Engineering</a></li>
+<li><a href="../what-is-agent-harness-production/">The Anatomy of an Agent Harness in 2026</a></li>
+<li><a href="../context-engineering-enterprise-agents/">Context Engineering for Enterprise AI Agents</a></li>
+<li><a href="../loop-engineering-controlling-agent-costs/">Loop Engineering: Controlling Agent Costs in Production</a></li>
+<li><a href="../unconstrained-agents-finite-state-machines/">Unconstrained Agents vs. Finite State Machines in Production</a></li>
+</ul>
+<hr />
+<p><em>Article originally published on <a href="https://hsnlabs.ai/blog/post/always-on-agents-event-driven-architecture/">hsnlabs</a>. Author: <a href="https://hsnlabs.ai">Hugo S. Nascimento</a>.</em></p>
+<link rel="alternate" hreflang="en" href="https://hsnlabs.ai/blog/post/always-on-agents-event-driven-architecture/">
+<link rel="alternate" hreflang="pt-BR" href="https://hsnlabs.ai/blog/pt/post/agentes-always-on-arquitetura-orientada-eventos/">
+<link rel="alternate" hreflang="x-default" href="https://hsnlabs.ai/blog/post/always-on-agents-event-driven-architecture/">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Always-On Agentic Architecture: 24/7 AI Agents Without Token Waste",
+  "url": "https://hsnlabs.ai/blog/post/always-on-agents-event-driven-architecture/",
+  "description": "How 24/7 AI agents operate without burning token budgets: event inbox, durable timers, persistent memory, zero-trust proxy, and outbox governance.",
+  "inLanguage": "en",
+  "image": [
+    "https://hsnlabs.ai/blog/assets/images/posts/always-on-agents-event-driven-architecture/cover.webp"
+  ],
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://hsnlabs.ai/blog/post/always-on-agents-event-driven-architecture/"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "Hugo S. Nascimento",
+    "url": "https://hsnlabs.ai",
+    "jobTitle": "Founder & CPTO"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "hsnlabs",
+    "url": "https://hsnlabs.ai",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://hsnlabs.ai/assets/brand/lockups/hsnlabs-lockup-horizontal-light.png"
+    }
+  },
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "articleSection": "Agentic AI",
+  "keywords": "always-on-agents, event-driven, architecture, production, guardrails"
+}
+</script>
+
+        </div>
+
+        
+        <!-- Founder Callout Component -->
+        <div class="founder-callout-card">
+            <div style="display: flex; align-items: center; gap: 14px; flex-shrink: 0;">
+                <div class="founder-callout-avatar" data-initial-index="0">
+                    <img src="https://hsnlabs.ai/assets/images/author/pool/hugo_01.jpg" alt="Hugo S. Nascimento" width="52" height="52" class="founder-avatar-img" />
+                </div>
+                <div>
+                    
+                    <div class="founder-callout-label">Have a project in mind?</div>
+                    <div class="founder-callout-name">Share it with Hugo, CPTO</div>
+                    
+                </div>
+            </div>
+
+            <div class="founder-cred-group">
+                
+                <a href="https://hsnlabs.ai/en/langchain/" class="founder-cred-item" title="LangChain & LangGraph Production">
+                    <img src="https://hsnlabs.ai/assets/brand/langchain/lc-lockup-black.svg" alt="LangChain" class="founder-cred-logo">
+                    <span class="founder-cred-sub">Production <span class="founder-cred-arrow">↗</span></span>
+                </a>
+                <a href="https://hsnlabs.ai/en/snowflake/" class="founder-cred-item" title="Snowflake AI Data Cloud Partner">
+                    <img src="https://hsnlabs.ai/assets/brand/snowflake/snowflake-lockup-blue.svg" alt="Snowflake" class="founder-cred-logo">
+                    <span class="founder-cred-sub">Partner <span class="founder-cred-arrow">↗</span></span>
+                </a>
+                <a href="https://hsnlabs.ai/en/databricks/" class="founder-cred-item" title="Databricks Lakehouse &amp; Mosaic AI Partner">
+                    <img src="https://hsnlabs.ai/assets/brand/databricks/databricks-lockup-color.svg" alt="Databricks" class="founder-cred-logo">
+                    <span class="founder-cred-sub">Partner <span class="founder-cred-arrow">↗</span></span>
+                </a>
+                
+            </div>
+
+            
+            <a href="https://hsnlabs.ai/en/#contact" class="founder-callout-btn" style="white-space: nowrap; flex-shrink: 0;">
+                Start a Conversation
+            </a>
+            
+        </div>
+
+        <div class="article-footer-nav">
+            
+            <a href="../.." class="btn btn-outline article-nav-return-btn">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="19" y1="12" x2="5" y2="12"></line>
+                    <polyline points="12 19 5 12 12 5"></polyline>
+                </svg>
+                Back to All Posts
+            </a>
+            <a href="https://hsnlabs.ai/en/bootcamp/" class="btn btn-primary article-nav-cta-btn">
+                Explore Agentic Bootcamp™ →
+            </a>
+            
+        </div>
+        
+    </article>
+
+    
+</section>
+<!-- endblock -->
+                    </div>
+                </div>
+            </div>
+            
+        </main>
+
+        
+        <!-- block preview -->
+<!-- endblock -->
+        
+
+        
+        <!-- block footer -->
+<footer class="site-footer" id="component-footer">
+  <div class="container footer-container">
+    
+    <!-- Editorial & SEO Sitemap Grid -->
+    <div class="footer-seo-grid">
+      
+      
+      <!-- Brand & Positioning Column (EN) -->
+      <div class="footer-seo-col brand-col">
+        <a href="https://hsnlabs.ai/en/" class="footer-brand-link" title="hsnlabs">
+          <img src="../../assets/brand/lockups/hsnlabs-lockup-horizontal-light.png" alt="hsnlabs" class="footer-brand-logo">
+        </a>
+        <p class="footer-brand-tagline">
+          hsnlabs accelerates fast-growing enterprises in adopting Agentic AI without amateurism, launching production agents since 2023.
+        </p>
+        <p class="footer-brand-meta">
+          Agentic AI Adoption Boutique<br>
+          São Paulo, Brazil · Rua Pais Leme, 215, Pinheiros<br>
+          <a href="mailto:hugo@hsnlabs.ai" class="footer-link-subtle">hugo@hsnlabs.ai</a>
+        </p>
+        <div class="footer-badges-row">
+          <a href="../../feed_rss_created.xml" class="footer-rss-chip" target="_blank" rel="noopener">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" style="display:inline-block;vertical-align:-1px;margin-right:4px;"><path d="M6.18 15.64a2.18 2.18 0 0 1 2.18 2.18C8.36 19 7.38 20 6.18 20C5 20 4 19 4 17.82a2.18 2.18 0 0 1 2.18-2.18M4 4.44A15.56 15.56 0 0 1 19.56 20h-2.83A12.73 12.73 0 0 0 4 7.27V4.44m0 5.66a9.9 9.9 0 0 1 9.9 9.9h-2.83A7.07 7.07 0 0 0 4 12.93V10.1z"/></svg>RSS Feed 2.0
+          </a>
+          <a href="../../llms.txt" class="footer-llms-chip">llms.txt for LLMs &amp; Agents</a>
+        </div>
+      </div>
+
+      <!-- Pillar 1: Why Agents Fail (EN) -->
+      <div class="footer-seo-col">
+        <div class="footer-col-header">Why Agents Fail</div>
+        <ul class="footer-link-list">
+          <li><a href="../what-is-an-ontology-for-ai-agents/">What Is an Ontology for AI Agents</a></li>
+          <li><a href="../the-poc-graveyard/">The Enterprise PoC Graveyard</a></li>
+          <li><a href="../integration-drift/">Integration Drift in Production</a></li>
+          <li><a href="../why-rag-breaks-on-erp/">Why RAG Breaks on Financial ERPs</a></li>
+          <li><a href="../llm-as-judge-fallacy/">LLM-as-a-Judge Fallacy in Banking</a></li>
+        </ul>
+      </div>
+
+      <!-- Pillar 2: Agentic AI (EN) -->
+      <div class="footer-seo-col">
+        <div class="footer-col-header">Agentic AI</div>
+        <ul class="footer-link-list">
+          <li><a href="../how-to-build-an-enterprise-ontology-from-scratch/">Building Enterprise Ontologies from Scratch</a></li>
+          <li><a href="../perimeter-isolation-mcp-data-contracts/">Perimeter Isolation and MCP</a></li>
+          <li><a href="../legacy-core-backing-engine/">Legacy Core as Agentic Engine</a></li>
+          <li><a href="../latam-airlines-case-study/">LATAM Airlines: 3% Margin Engine</a></li>
+          <li><a href="../unconstrained-agents-finite-state-machines/">State Machines vs API Loops</a></li>
+          <li><a href="../databricks-lakehouse-unity-catalog-langgraph-agent-architecture/">Databricks Lakehouse &amp; LangGraph</a></li>
+          <li><a href="https://hsnlabs.ai/en/canvas/" target="_blank" rel="noopener">The Agentic Canvas™ ↗</a></li>
+        </ul>
+      </div>
+
+      <!-- Pillar 3: Future of Work (EN) -->
+      <div class="footer-seo-col">
+        <div class="footer-col-header">Future of Work</div>
+        <ul class="footer-link-list">
+          <li><a href="../bpo-replacement-matrix/">BPO Replacement Matrix</a></li>
+          <li><a href="../balance-sheet-guard-bpo-extinction/">Extinction of HR Outsourcing</a></li>
+          <li><a href="../collapse-of-legacy-rpa/">Collapse of Legacy RPA</a></li>
+          <li><a href="../c-suite-margin-protection-playbook/">C-Suite Margin Playbook</a></li>
+          <li><a href="../cost-legacy-it/">Cost of Unbounded AI in Legacy IT</a></li>
+          <li><a href="../manifesto/">Why I Built hsnlabs</a></li>
+          <li style="margin-top: 14px; padding-top: 10px; border-top: 1px solid var(--hairline);">
+            <div style="font-size: 11px; font-family: var(--font-mono); color: var(--cyan-text); text-transform: uppercase; margin-bottom: 6px;">Newsletter</div>
+            <div style="display: flex; gap: 10px; align-items: center; justify-content: space-between; flex-wrap: wrap;">
+              <div style="display: flex; gap: 10px; align-items: center; min-width: 145px; flex: 1 1 auto;">
+                <img src="../../assets/brand/newsletter/agentes-x-gente.png" alt="[Agentes] x [a Gente]" style="width: 36px; height: 36px; border: 1.25px solid #14181F; flex-shrink: 0; display: block; border-radius: 6px;">
+                <div style="min-width: 0;">
+                  <div style="font-weight: 600; font-size: 13px; color: var(--ink); line-height: 1.2;">[Agentes] x [a Gente]</div>
+                  <div style="font-size: 10.5px; color: var(--muted); margin-top: 2px;">1,600+ subscribers</div>
+                </div>
+              </div>
+              <a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7397999984089935872" target="_blank" rel="noopener" aria-label="Subscribe to [Agentes] x [a Gente] on LinkedIn" class="footer-li-btn" style="background: #ffffff; border: 1.25px solid #14181F; color: #14181F; padding: 5px 10px; font-size: 11px; font-weight: 600; border-radius: 8px; text-decoration: none; display: inline-flex; align-items: center; gap: 5px; flex-shrink: 0; transition: background-color 0.15s ease;">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="#0A66C2" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+                <span>LinkedIn</span>
+              </a>
+            </div>
+            <div style="font-size: 10.5px; color: var(--muted); margin-top: 6px; line-height: 1.35;">
+              Beyond the hype: how Agentic AI multiplies and leverages human labor capacity.
+            </div>
+          </li>
+        </ul>
+      </div>
+      
+
+    </div>
+
+    <!-- Minimalist Bottom Line -->
+    <div class="footer-bottom-bar">
+      <div class="footer-bottom-copy">
+        
+        2026 hsnlabs. Agentic AI Adoption.
+        
+      </div>
+      <div class="footer-bottom-nav">
+        <a href="https://github.com/hsnlabs-ai" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/company/hsnlabs" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://x.com/hsnlabs" target="_blank" rel="noopener">X</a>
+        <a href="../../feed_rss_created.xml">RSS Feed</a>
+        <a href="../../feed_json_created.json">JSON Feed</a>
+        <a href="../../sitemap.xml">Sitemap</a>
+        
+        <a href="https://hsnlabs.ai/en/canvas/">The Agentic Canvas™</a>
+        <a href="https://hsnlabs.ai/en/bootcamp/">Bootcamp</a>
+        <a href="https://hsnlabs.ai/en/advisory/">Advisory</a>
+        <a href="https://hsnlabs.ai/en/langchain/">LangChain</a>
+        <a href="https://hsnlabs.ai/en/snowflake/">Snowflake</a>
+        <a href="https://hsnlabs.ai/en/databricks/">Databricks</a>
+        <a href="https://hsnlabs.ai/en/braintrust/">Braintrust</a>
+        <a href="https://hsnlabs.ai/en/privacy-policy/">Privacy Policy</a>
+        <a href="https://hsnlabs.ai/en/modern-slavery-statement/">Compliance</a>
+        
+      </div>
+    </div>
+
+  </div>
+</footer>
+<!-- endblock -->
+        
+    </div>
+    <script src="../../assets/js/jquery-3.3.1.slim.min.js"></script>
+    <script src="../../assets/js/bootstrap.bundle.min.js"></script>
+    <script src="../../assets/js/main.min.js"></script>
+    <script src="../../assets/js/pagination.js" defer></script>
+    <script src="../../assets/js/relative_dates.js" defer></script>
+    <script src="../../assets/js/mermaid_init.js" defer></script>
+    <script src="../../assets/js/founder-rotation.js" defer></script>
+    <script src="../../assets/js/canvas_cta_tracking.js" defer></script>
+    <script src="../../search/main.js" defer></script>
+
+</body>
+
+</html>

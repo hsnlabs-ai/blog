@@ -7,6 +7,29 @@
   "icon": "https://hsnlabs.ai/blog/assets/brand/symbol/symbol-square-pure-cyan.png",
   "items": [
     {
+      "id": "https://hsnlabs.ai/blog/pt/post/agentes-always-on-arquitetura-orientada-eventos/",
+      "url": "https://hsnlabs.ai/blog/pt/post/agentes-always-on-arquitetura-orientada-eventos/",
+      "title": "Arquitetura Agêntica Always-On: Agentes 24h Sem Desperdício de Tokens",
+      "summary": "Como agentes de IA operam 24h sem desperdício de tokens: event inbox, timers duráveis, memória persistente, proxy zero-trust e governança de saída.",
+      "image": "https://hsnlabs.ai/blog/assets/images/posts/always-on-agents-event-driven-architecture/cover.webp",
+      "date_published": "2026-12-03T00:00:00+00:00",
+      "language": "pt-BR",
+      "tags": [
+        "Agentic AI",
+        "always-on-agents",
+        "event-driven",
+        "architecture",
+        "production",
+        "guardrails"
+      ],
+      "authors": [
+        {
+          "name": "Hugo S. Nascimento",
+          "url": "https://hsnlabs.ai"
+        }
+      ]
+    },
+    {
       "id": "https://hsnlabs.ai/blog/pt/post/gtm-e-menos-sobre-funil-e-mais-sobre-gravidade-do-mercado/",
       "url": "https://hsnlabs.ai/blog/pt/post/gtm-e-menos-sobre-funil-e-mais-sobre-gravidade-do-mercado/",
       "title": "GTM é menos sobre funil e mais sobre gravidade do mercado",
