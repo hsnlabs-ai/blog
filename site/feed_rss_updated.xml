@@ -13,8 +13,8 @@
     <language>en</language>
 
     
-    <pubDate>Thu, 03 Dec 2026 12:32:07 -0000</pubDate>
-    <lastBuildDate>Thu, 03 Dec 2026 12:32:07 -0000</lastBuildDate>
+    <pubDate>Thu, 03 Dec 2026 19:25:26 -0000</pubDate>
+    <lastBuildDate>Thu, 03 Dec 2026 19:25:26 -0000</lastBuildDate>
     <ttl>1440</ttl>
 
     
@@ -30,6 +30,41 @@
     
 
     
+    
+    <item>
+      <title>Always-On Agentic Architecture: 24/7 AI Agents Without Token Waste</title>
+      
+      
+        
+      <author>Hugo S. Nascimento</author>
+        
+      
+      
+      
+        
+      <category>Agentic AI</category>
+        
+      <category>always-on-agents</category>
+        
+      <category>architecture</category>
+        
+      <category>event-driven</category>
+        
+      <category>guardrails</category>
+        
+      <category>production</category>
+        
+      
+      <description>How 24/7 AI agents operate without burning token budgets: event inbox, durable timers, persistent memory, zero-trust proxy, and outbox governance.</description>
+      <link>https://hsnlabs.ai/blog/post/always-on-agents-event-driven-architecture/</link>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <source url="https://hsnlabs.ai/blog/feed_rss_updated.xml">Hugo Nascimento · Enterprise Agent Architecture</source>
+      
+      <guid isPermaLink="true">https://hsnlabs.ai/blog/post/always-on-agents-event-driven-architecture/</guid>
+      
+      <enclosure url="https://hsnlabs.ai/blog/assets/images/posts/always-on-agents-event-driven-architecture/cover.webp" type="image/webp" length="None" />
+      
+    </item>
     
     <item>
       <title>GTM Is Less About the Funnel and More About Market Gravity</title>
@@ -681,41 +716,6 @@
       <guid isPermaLink="true">https://hsnlabs.ai/blog/post/ontology-vs-knowledge-graph/</guid>
       
       <enclosure url="https://hsnlabs.ai/blog/assets/images/posts/ontology-vs-knowledge-graph/cover.webp" type="image/webp" length="None" />
-      
-    </item>
-    
-    <item>
-      <title>The Operational Ontology: How Enterprises Connect Data, Business Rules, and Autonomous Actions</title>
-      
-      
-        
-      <author>Hugo S. Nascimento</author>
-        
-      
-      
-      
-        
-      <category>Agentic AI</category>
-        
-      <category>ai-agents</category>
-        
-      <category>architecture</category>
-        
-      <category>mcp</category>
-        
-      <category>ontology</category>
-        
-      <category>operational-ontology</category>
-        
-      
-      <description>The core architecture of executable business ontologies: moving from static documentation to kinetic action engines, Palantir AIP mechanics, and deploying production MCP harnesses.</description>
-      <link>https://hsnlabs.ai/blog/post/the-operational-ontology/</link>
-      <pubDate>Sun, 27 Sep 2026 00:00:00 +0000</pubDate>
-      <source url="https://hsnlabs.ai/blog/feed_rss_updated.xml">Hugo Nascimento · Enterprise Agent Architecture</source>
-      
-      <guid isPermaLink="true">https://hsnlabs.ai/blog/post/the-operational-ontology/</guid>
-      
-      <enclosure url="https://hsnlabs.ai/blog/assets/images/posts/the-operational-ontology/cover.webp" type="image/webp" length="None" />
       
     </item>
     

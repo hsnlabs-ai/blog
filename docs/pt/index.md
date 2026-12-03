@@ -18,6 +18,18 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
 ---
 
 <div class="blog-list" id="component-blog-list" data-posts-per-page="10">
+  <article class="blog-row blog-post-item" data-page="1" data-category="Agentic AI" data-tags="always-on-agents,event-driven,architecture,production,guardrails">
+    <a class="blog-row-card-link" href="/blog/pt/post/agentes-always-on-arquitetura-orientada-eventos/">
+      <div class="blog-row-thumb">
+        <img src="../assets/images/posts/always-on-agents-event-driven-architecture/cover.webp" alt="Arquitetura Agêntica Always-On: Agentes 24h Sem Desperdício de Tokens" loading="lazy">
+      </div>
+      <div class="blog-row-body">
+        <h2 class="blog-row-title">Arquitetura Agêntica Always-On: Agentes 24h Sem Desperdício de Tokens</h2>
+        <p class="blog-row-meta">2026-12-03 &bull; Agentic AI</p>
+        <p class="blog-row-description">Como agentes de IA operam 24h sem desperdício de tokens: event inbox, timers duráveis, memória persistente, proxy zero-trust e governança de saída.</p>
+      </div>
+    </a>
+  </article>
   <article class="blog-row blog-post-item" data-page="1" data-category="Future of Work" data-tags="future-of-work,gtm,b2b,economics">
     <a class="blog-row-card-link" href="/blog/pt/post/gtm-e-menos-sobre-funil-e-mais-sobre-gravidade-do-mercado/">
       <div class="blog-row-thumb">
@@ -126,7 +138,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="1" data-category="Agentic AI" data-tags="databricks,langgraph,architecture,data-contracts,production">
+  <article class="blog-row blog-post-item" data-page="2" data-category="Agentic AI" data-tags="databricks,langgraph,architecture,data-contracts,production" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/arquitetura-agentes-databricks-lakehouse-unity-catalog-langgraph/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/databricks-lakehouse-unity-catalog-langgraph-agent-architecture/cover.webp" alt="Databricks Lakehouse e LangGraph: Conectando Unity Catalog e Mosaic AI a Máquinas de Estado Operacionais" loading="lazy">
@@ -246,7 +258,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="2" data-category="Agentic AI" data-tags="ontology,knowledge-graph,architecture" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="3" data-category="Agentic AI" data-tags="ontology,knowledge-graph,architecture" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/ontologia-vs-grafo-conhecimento/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/ontology-vs-knowledge-graph/cover.webp" alt="Ontologia vs Grafo de Conhecimento: Diferenças Centrais, Arquitetura e Aplicações Enterprise" loading="lazy">
@@ -366,7 +378,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="3" data-category="Future of Work" data-tags="insurance,healthcare,underwriting" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="4" data-category="Future of Work" data-tags="insurance,healthcare,underwriting" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/arbitragem-protocolo-sinistros-subscricao/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/protocol-arbitrage-claims-underwriting/cover.webp" alt="Arbitragem de Protocolo: Liquidação Multimodal Autônoma em Seguros e Saúde" loading="lazy">
@@ -486,7 +498,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="4" data-category="Agentic AI" data-tags="architecture,legacy-core,mainframe" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="5" data-category="Agentic AI" data-tags="architecture,legacy-core,mainframe" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/sistemas-legados-motor-execucao/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/legacy-core-backing-engine/cover.webp" alt="Sistemas Transacionais Legados Não Vão Morrer: Eles São o Motor" loading="lazy">
@@ -548,7 +560,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
   </article>
   <div id="blog-pagination" class="blog-pagination" data-total-pages="5" data-page-size="10">
     <div class="pagination-info">
-      <span id="pagination-status">Mostrando 1–10 de 44 posts</span>
+      <span id="pagination-status">Mostrando 1–10 de 45 posts</span>
     </div>
     <nav class="pagination-controls" aria-label="Paginação do Blog">
       <button class="pagination-btn pagination-nav" id="pagination-prev" disabled aria-label="Página anterior">

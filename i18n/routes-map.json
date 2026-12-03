@@ -111,6 +111,17 @@
   ],
   "blog_posts": [
     {
+      "slug_en": "always-on-agents-event-driven-architecture",
+      "slug_pt": "agentes-always-on-arquitetura-orientada-eventos",
+      "title_en": "Always-On Agentic Architecture: 24/7 AI Agents Without Token Waste",
+      "title_pt": "Arquitetura Agêntica Always-On: Agentes 24h Sem Desperdício de Tokens",
+      "category_en": "Agentic AI",
+      "category_pt": "Agentic AI",
+      "target_keyword_pt": "arquitetura agentica always-on agentes ia 24h",
+      "en_path": "/blog/post/always-on-agents-event-driven-architecture/",
+      "pt_path": "/blog/pt/post/agentes-always-on-arquitetura-orientada-eventos/"
+    },
+    {
       "slug_en": "databricks-lakehouse-unity-catalog-langgraph-agent-architecture",
       "slug_pt": "arquitetura-agentes-databricks-lakehouse-unity-catalog-langgraph",
       "title_en": "Databricks Lakehouse and LangGraph: Binding Unity Catalog and Mosaic AI to Operational State Machines",

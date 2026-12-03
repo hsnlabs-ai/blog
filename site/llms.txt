@@ -47,6 +47,8 @@ Anchoring agentic workflows to validated state machines across legacy ERPs to re
 Technical posts, case studies, and post-mortems on enterprise agent architectures and runtime observability.
 - RSS Feed EN: https://hsnlabs.ai/blog/feed_rss_created.xml
 - JSON Feed EN: https://hsnlabs.ai/blog/feed_json_created.json
+- Always-On Agentic Architecture: 24/7 AI Agents Without Token Waste: https://hsnlabs.ai/blog/post/always-on-agents-event-driven-architecture/
+  How 24/7 AI agents operate without burning token budgets: event inbox, durable timers, persistent memory, zero-trust proxy, and outbox governance.
 - GTM Is Less About the Funnel and More About Market Gravity: https://hsnlabs.ai/blog/post/gtm-less-funnel-more-market-gravity/
   Why pushing strangers through fixed funnel conversion assumptions breaks across micro-niches, and how to build compounding market gravity in B2B.
 - Lu do Magalu on WhatsApp: From Scope Drift to Identity Locks in Production: https://hsnlabs.ai/blog/post/lu-magalu-whatsapp-ai-agent-case-study/
@@ -145,6 +147,8 @@ Technical posts, case studies, and post-mortems on enterprise agent architecture
 - Blog hsnlabs em Português: https://hsnlabs.ai/blog/pt/
 - Feed RSS em Português: https://hsnlabs.ai/blog/feed_rss_pt.xml
 - Feed JSON em Português: https://hsnlabs.ai/blog/feed_json_pt.json
+- Arquitetura Agêntica Always-On: Agentes 24h Sem Desperdício de Tokens: https://hsnlabs.ai/blog/pt/post/agentes-always-on-arquitetura-orientada-eventos/
+  Como agentes de IA operam 24h sem desperdício de tokens: event inbox, timers duráveis, memória persistente, proxy zero-trust e governança de saída.
 - GTM é menos sobre funil e mais sobre gravidade do mercado: https://hsnlabs.ai/blog/pt/post/gtm-e-menos-sobre-funil-e-mais-sobre-gravidade-do-mercado/
   Por que empurrar desconhecidos por taxas fixas de funil falha em micro nichos e como construir gravidade do mercado em B2B.
 - Lu do Magalu no WhatsApp: do desvio de escopo à trava de identidade em produção: https://hsnlabs.ai/blog/pt/post/estudo-caso-lu-magalu-whatsapp-agentes-ia/
