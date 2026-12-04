@@ -18,6 +18,18 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
 ---
 
 <div class="blog-list" id="component-blog-list" data-posts-per-page="10">
+  <article class="blog-row blog-post-item" data-page="1" data-category="Future of Work" data-tags="future-of-work,ai-governance,cpf,gov-br,accountability">
+    <a class="blog-row-card-link" href="/blog/pt/post/de-usuario-a-gerente-de-agentes-assinatura-no-cpf/">
+      <div class="blog-row-thumb">
+        <img src="../assets/images/posts/from-ai-user-to-agent-manager-cpf-accountability/cover.webp" alt="De usuário a gerente de agentes: todo agente vai ter um CPF assinando por ele" loading="lazy">
+      </div>
+      <div class="blog-row-body">
+        <h2 class="blog-row-title">De usuário a gerente de agentes: todo agente vai ter um CPF assinando por ele</h2>
+        <p class="blog-row-meta">2026-12-04 &bull; O Futuro do Trabalho</p>
+        <p class="blog-row-description">Como o profissional de escritório passa de usuário de chat a gerente de agentes às 9h, assumindo risco, bônus e assinatura no CPF com infraestrutura Gov.br.</p>
+      </div>
+    </a>
+  </article>
   <article class="blog-row blog-post-item" data-page="1" data-category="Agentic AI" data-tags="always-on-agents,event-driven,architecture,production,guardrails">
     <a class="blog-row-card-link" href="/blog/pt/post/agentes-always-on-arquitetura-orientada-eventos/">
       <div class="blog-row-thumb">
@@ -30,6 +42,18 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
+  <article class="blog-row blog-post-item" data-page="1" data-category="Future of Work" data-tags="future-of-work,regulated-professions,ai-governance,compliance,cpf">
+    <a class="blog-row-card-link" href="/blog/pt/post/agentes-profissoes-reguladas-oab-cfm-crea-lastro-cpf/">
+      <div class="blog-row-thumb">
+        <img src="../assets/images/posts/regulated-professions-ai-agents-council-accountability/cover.webp" alt="Agentes em profissões reguladas: por que OAB, CFM e Crea exigem lastro no CPF" loading="lazy">
+      </div>
+      <div class="blog-row-body">
+        <h2 class="blog-row-title">Agentes em profissões reguladas: por que OAB, CFM e Crea exigem lastro no CPF</h2>
+        <p class="blog-row-meta">2026-12-01 &bull; O Futuro do Trabalho</p>
+        <p class="blog-row-description">Como normas da OAB e do CFM e propostas no Confea em 2026 barram a automação sem dono e exigem supervisão com registro profissional e CPF.</p>
+      </div>
+    </a>
+  </article>
   <article class="blog-row blog-post-item" data-page="1" data-category="Future of Work" data-tags="future-of-work,gtm,b2b,economics">
     <a class="blog-row-card-link" href="/blog/pt/post/gtm-e-menos-sobre-funil-e-mais-sobre-gravidade-do-mercado/">
       <div class="blog-row-thumb">
@@ -39,6 +63,30 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
         <h2 class="blog-row-title">GTM é menos sobre funil e mais sobre gravidade do mercado</h2>
         <p class="blog-row-meta">2026-11-30 &bull; O Futuro do Trabalho</p>
         <p class="blog-row-description">Por que empurrar desconhecidos por taxas fixas de funil falha em micro nichos e como construir gravidade do mercado em B2B.</p>
+      </div>
+    </a>
+  </article>
+  <article class="blog-row blog-post-item" data-page="1" data-category="Future of Work" data-tags="future-of-work,saas,economics,ai-agents,pricing">
+    <a class="blog-row-card-link" href="/blog/pt/post/fim-licenciamento-por-usuario-saas-2027/">
+      <div class="blog-row-thumb">
+        <img src="../assets/images/posts/end-of-saas-per-seat-pricing-2027/cover.webp" alt="O fim da cobrança por usuário no SaaS: quando a IA assume a interface em 2027" loading="lazy">
+      </div>
+      <div class="blog-row-body">
+        <h2 class="blog-row-title">O fim da cobrança por usuário no SaaS: quando a IA assume a interface em 2027</h2>
+        <p class="blog-row-meta">2026-11-25 &bull; O Futuro do Trabalho</p>
+        <p class="blog-row-description">A partir de 2027, agentes de IA vão operar softwares corporativos no lugar de humanos, quebrando a licença por usuário e o modelo atual de SaaS.</p>
+      </div>
+    </a>
+  </article>
+  <article class="blog-row blog-post-item" data-page="1" data-category="Future of Work" data-tags="future-of-work,economics,ai-agents,hybrid-workforce,labor-transition">
+    <a class="blog-row-card-link" href="/blog/pt/post/fim-do-trabalho-estavel-transicao-fluxos-agenticos/">
+      <div class="blog-row-thumb">
+        <img src="../assets/images/posts/end-of-stable-work-hybrid-agentic-workforce/cover.webp" alt="O fim do trabalho estável: da reação contra a IA aos fluxos agênticos" loading="lazy">
+      </div>
+      <div class="blog-row-body">
+        <h2 class="blog-row-title">O fim do trabalho estável: da reação contra a IA aos fluxos agênticos</h2>
+        <p class="blog-row-meta">2026-11-20 &bull; O Futuro do Trabalho</p>
+        <p class="blog-row-description">Por que o emprego de escritório baseado em cliques repetitivos acabou e como transformar o medo da automação em participação na economia agêntica.</p>
       </div>
     </a>
   </article>
@@ -90,7 +138,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="1" data-category="Agentic AI" data-tags="ai-agents,langchain,langgraph,enterprise,architecture">
+  <article class="blog-row blog-post-item" data-page="2" data-category="Agentic AI" data-tags="ai-agents,langchain,langgraph,enterprise,architecture" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/o-que-sao-agentes-de-ia-producao/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/what-are-ai-agents-enterprise-production/cover.webp" alt="O que são agentes de IA na prática corporativa além de chatbots" loading="lazy">
@@ -102,7 +150,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="1" data-category="Agentic AI" data-tags="langchain,langgraph,deep-agents,architecture,comparison">
+  <article class="blog-row blog-post-item" data-page="2" data-category="Agentic AI" data-tags="langchain,langgraph,deep-agents,architecture,comparison" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/langchain-vs-langgraph-vs-deep-agents/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/langchain-vs-langgraph-vs-deep-agents/cover.webp" alt="LangChain vs LangGraph vs Deep Agents: quando usar cada um em produção" loading="lazy">
@@ -114,7 +162,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="1" data-category="Why Agents Fail" data-tags="agent-harness,deep-agents,langgraph,architecture,production">
+  <article class="blog-row blog-post-item" data-page="2" data-category="Why Agents Fail" data-tags="agent-harness,deep-agents,langgraph,architecture,production" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/o-que-e-agent-harness-producao/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/what-is-agent-harness-production/cover.webp" alt="A Anatomia do Agent Harness em 2026" loading="lazy">
@@ -126,7 +174,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="1" data-category="Future of Work" data-tags="future-of-work,economics,c-suite,ai-agents">
+  <article class="blog-row blog-post-item" data-page="2" data-category="Future of Work" data-tags="future-of-work,economics,c-suite,ai-agents" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/o-fenomeno-high-ic/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/the-high-ic-phenomenon/cover.webp" alt="O Fenômeno High IC: Produtividade e Equipes Enxutas" loading="lazy">
@@ -210,7 +258,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="2" data-category="Agentic AI" data-tags="ontology,foundation,enterprise" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="3" data-category="Agentic AI" data-tags="ontology,foundation,enterprise" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/a-ontologia-operacional/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/the-operational-ontology/cover.webp" alt="A Ontologia Operacional: Como Empresas Conectam Dados, Regras de Negócio e Ações Autônomas" loading="lazy">
@@ -222,7 +270,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="2" data-category="Agentic AI" data-tags="ontology,architecture,enterprise" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="3" data-category="Agentic AI" data-tags="ontology,architecture,enterprise" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/como-construir-ontologia-enterprise-do-zero/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/how-to-build-an-enterprise-ontology-from-scratch/cover.webp" alt="Como Construir uma Ontologia Enterprise do Zero: Blueprint Arquitetural Completo" loading="lazy">
@@ -234,7 +282,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="2" data-category="Future of Work" data-tags="economics,ebitda,bpo" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="3" data-category="Future of Work" data-tags="economics,ebitda,bpo" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/matriz-substituicao-bpo/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/bpo-replacement-matrix/cover.webp" alt="A Matriz de Substituição de BPO: Métricas Operacionais e Financeiras" loading="lazy">
@@ -246,7 +294,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="2" data-category="Why Agents Fail" data-tags="ontology,definitive-guide,engineering" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="3" data-category="Why Agents Fail" data-tags="ontology,definitive-guide,engineering" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/o-que-e-uma-ontologia-para-agentes-ia/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/what-is-an-ontology-for-ai-agents/cover.webp" alt="O Que É uma Ontologia para Agentes de IA? O Guia Definitivo para Engenharia Corporativa" loading="lazy">
@@ -330,7 +378,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="3" data-category="Future of Work" data-tags="bpo,collections,contracts,fsm" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="4" data-category="Future of Work" data-tags="bpo,collections,contracts,fsm" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/negociacoes-autonomas-cobranca-contratos/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/autonomous-negotiations-collections-contracts/cover.webp" alt="Operações em Alta Velocidade: Negociação Autônoma, Cobrança e Execução Contratual" loading="lazy">
@@ -342,7 +390,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="3" data-category="Agentic AI" data-tags="palantir,ontology,enterprise" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="4" data-category="Agentic AI" data-tags="palantir,ontology,enterprise" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/palantir-aip-bootcamp-ontologia-operacional/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/palantir-aip-bootcamp-operational-ontology/cover.webp" alt="A Arquitetura do Palantir AIP: Por Que Agentes Corporativos Falham sem uma Ontologia Operacional" loading="lazy">
@@ -354,7 +402,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="3" data-category="Future of Work" data-tags="economics,bpo,hr-tech" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="4" data-category="Future of Work" data-tags="economics,bpo,hr-tech" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/guarda-do-balanco-extincao-bpo/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/balance-sheet-guard-bpo-extinction/cover.webp" alt="O Que Aprendi Construindo HR Tech Sobre a Morte do BPO" loading="lazy">
@@ -366,7 +414,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="3" data-category="Future of Work" data-tags="palantir,tco,pricing" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="4" data-category="Future of Work" data-tags="palantir,tco,pricing" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/preco-palantir-tco-alternativas-abertas/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/palantir-pricing-tco-and-open-alternatives/cover.webp" alt="O TCO Real da Palantir: A Barreira dos Milhões de Dólares e Alternativas Abertas Modernas" loading="lazy">
@@ -450,7 +498,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="4" data-category="Agentic AI" data-tags="case-studies,latam-airlines,production" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="5" data-category="Agentic AI" data-tags="case-studies,latam-airlines,production" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/estudo-caso-latam-airlines/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/latam-airlines-case-study/cover.webp" alt="LATAM Airlines: Agentes em Produção com Margem de 3 Por Cento" loading="lazy">
@@ -462,7 +510,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="4" data-category="Why Agents Fail" data-tags="architecture,llm-judge,audit" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="5" data-category="Why Agents Fail" data-tags="architecture,llm-judge,audit" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/falacia-llm-como-juiz/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/llm-as-judge-fallacy/cover.webp" alt="Por Que LLM Como Juiz Falha no Setor Bancário" loading="lazy">
@@ -474,7 +522,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="4" data-category="Agentic AI" data-tags="case-studies,production,api-loops" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="5" data-category="Agentic AI" data-tags="case-studies,production,api-loops" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/agentes-ilimitados-maquinas-estados-finitos/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/unconstrained-agents-finite-state-machines/cover.webp" alt="Estudo de Caso: 42 Chamadas em Loop às 2 da Manhã" loading="lazy">
@@ -486,7 +534,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="4" data-category="Why Agents Fail" data-tags="architecture,rag,erp" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="5" data-category="Why Agents Fail" data-tags="architecture,rag,erp" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/por-que-rag-falha-em-erp/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/why-rag-breaks-on-erp/cover.webp" alt="Por Que RAG Tradicional Falha em ERPs Financeiros" loading="lazy">
@@ -560,7 +608,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
   </article>
   <div id="blog-pagination" class="blog-pagination" data-total-pages="5" data-page-size="10">
     <div class="pagination-info">
-      <span id="pagination-status">Mostrando 1–10 de 45 posts</span>
+      <span id="pagination-status">Mostrando 1–10 de 49 posts</span>
     </div>
     <nav class="pagination-controls" aria-label="Paginação do Blog">
       <button class="pagination-btn pagination-nav" id="pagination-prev" disabled aria-label="Página anterior">

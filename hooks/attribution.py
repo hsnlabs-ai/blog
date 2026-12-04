@@ -50,6 +50,10 @@ CANVAS_BANNER_EN_SLUGS = {
     "context-engineering-enterprise-agents",
     "loop-engineering-controlling-agent-costs",
     "langsmith-evals-production-agents",
+    "end-of-stable-work-hybrid-agentic-workforce",
+    "end-of-saas-per-seat-pricing-2027",
+    "regulated-professions-ai-agents-council-accountability",
+    "from-ai-user-to-agent-manager-cpf-accountability",
 }
 CANVAS_BANNER_PT_SLUGS = {
     EN_TO_PT_MAP[s] for s in CANVAS_BANNER_EN_SLUGS if s in EN_TO_PT_MAP

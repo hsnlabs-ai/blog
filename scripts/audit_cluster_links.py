@@ -44,7 +44,11 @@ CLUSTERS = {
             "protocol-arbitrage-claims-underwriting",
             "cost-legacy-it",
             "autonomous-negotiations-collections-contracts",
-            "manifesto"
+            "manifesto",
+            "end-of-stable-work-hybrid-agentic-workforce",
+            "end-of-saas-per-seat-pricing-2027",
+            "regulated-professions-ai-agents-council-accountability",
+            "from-ai-user-to-agent-manager-cpf-accountability"
         ]
     }
 }

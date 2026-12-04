@@ -59,4 +59,8 @@ Substituir contratos terceirizados por forças de trabalho digitais autônomas e
 - <a href="/blog/pt/post/custo-ia-ilimitada-ti-legada/">O Custo de IA Sem Limites na TI Legada</a>
 - <a href="/blog/pt/post/negociacoes-autonomas-cobranca-contratos/">Operacoes em Alta Velocidade: Negociacao Autonoma, Cobranca e Contratos</a>
 - <a href="/blog/pt/post/manifesto/">Por Que Criei a hsnlabs</a>
+- <a href="/blog/pt/post/de-usuario-a-gerente-de-agentes-assinatura-no-cpf/">De usuário a gerente de agentes: todo agente vai ter um CPF assinando por ele</a>
+- <a href="/blog/pt/post/agentes-profissoes-reguladas-oab-cfm-crea-lastro-cpf/">Agentes em profissões reguladas: por que OAB, CFM e Crea exigem lastro no CPF</a>
+- <a href="/blog/pt/post/fim-licenciamento-por-usuario-saas-2027/">O fim da cobrança por usuário no SaaS: quando a IA assume a interface em 2027</a>
+- <a href="/blog/pt/post/fim-do-trabalho-estavel-transicao-fluxos-agenticos/">O fim do trabalho estável: da reação contra a IA aos fluxos agênticos</a>
 - <a href="https://hsnlabs.ai/bootcamp/">Conhecer o Agentic Bootcamp™ da hsnlabs</a>

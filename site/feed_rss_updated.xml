@@ -13,8 +13,8 @@
     <language>en</language>
 
     
-    <pubDate>Thu, 03 Dec 2026 19:25:26 -0000</pubDate>
-    <lastBuildDate>Thu, 03 Dec 2026 19:25:26 -0000</lastBuildDate>
+    <pubDate>Fri, 04 Dec 2026 14:15:05 -0000</pubDate>
+    <lastBuildDate>Fri, 04 Dec 2026 14:15:05 -0000</lastBuildDate>
     <ttl>1440</ttl>
 
     
@@ -30,6 +30,41 @@
     
 
     
+    
+    <item>
+      <title>From AI User to Agent Manager: Every Agent Needs a Human Signing Off</title>
+      
+      
+        
+      <author>Hugo S. Nascimento</author>
+        
+      
+      
+      
+        
+      <category>Future of Work</category>
+        
+      <category>accountability</category>
+        
+      <category>agent-governance</category>
+        
+      <category>ai-agents</category>
+        
+      <category>enterprise-ai</category>
+        
+      <category>future-of-work</category>
+        
+      
+      <description>How white-collar teams shift from ad-hoc chat users to 9 AM agent managers owning business thresholds, verifiable sign-off, and shared upside.</description>
+      <link>https://hsnlabs.ai/blog/post/from-ai-user-to-agent-manager-cpf-accountability/</link>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <source url="https://hsnlabs.ai/blog/feed_rss_updated.xml">Hugo Nascimento · Enterprise Agent Architecture</source>
+      
+      <guid isPermaLink="true">https://hsnlabs.ai/blog/post/from-ai-user-to-agent-manager-cpf-accountability/</guid>
+      
+      <enclosure url="https://hsnlabs.ai/blog/assets/images/posts/from-ai-user-to-agent-manager-cpf-accountability/cover.webp" type="image/webp" length="None" />
+      
+    </item>
     
     <item>
       <title>Always-On Agentic Architecture: 24/7 AI Agents Without Token Waste</title>
@@ -67,7 +102,42 @@
     </item>
     
     <item>
-      <title>GTM Is Less About the Funnel and More About Market Gravity</title>
+      <title>AI in Regulated Professions: Why Licensing Boards Demand Named Liability</title>
+      
+      
+        
+      <author>Hugo S. Nascimento</author>
+        
+      
+      
+      
+        
+      <category>Future of Work</category>
+        
+      <category>ai-governance</category>
+        
+      <category>ai-insurance</category>
+        
+      <category>future-of-work</category>
+        
+      <category>legal-liability</category>
+        
+      <category>regulated-professions</category>
+        
+      
+      <description>Why 2026 licensing board rules and ISO CG 40 47 exclusions force enterprises to bind AI preparation to named, licensed human sign-off.</description>
+      <link>https://hsnlabs.ai/blog/post/regulated-professions-ai-agents-council-accountability/</link>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <source url="https://hsnlabs.ai/blog/feed_rss_updated.xml">Hugo Nascimento · Enterprise Agent Architecture</source>
+      
+      <guid isPermaLink="true">https://hsnlabs.ai/blog/post/regulated-professions-ai-agents-council-accountability/</guid>
+      
+      <enclosure url="https://hsnlabs.ai/blog/assets/images/posts/regulated-professions-ai-agents-council-accountability/cover.webp" type="image/webp" length="None" />
+      
+    </item>
+    
+    <item>
+      <title>Go-to-Market: Less Funnel, More Market Gravity</title>
       
       
         
@@ -88,7 +158,7 @@
       <category>gtm</category>
         
       
-      <description>Why pushing strangers through fixed funnel conversion assumptions breaks across micro-niches, and how to build compounding market gravity in B2B.</description>
+      <description>Why linear B2B funnels break across micro-niches, and how compounding market gravity outperforms cold outbound volume.</description>
       <link>https://hsnlabs.ai/blog/post/gtm-less-funnel-more-market-gravity/</link>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
       <source url="https://hsnlabs.ai/blog/feed_rss_updated.xml">Hugo Nascimento · Enterprise Agent Architecture</source>
@@ -96,6 +166,76 @@
       <guid isPermaLink="true">https://hsnlabs.ai/blog/post/gtm-less-funnel-more-market-gravity/</guid>
       
       <enclosure url="https://hsnlabs.ai/blog/assets/images/posts/gtm-less-funnel-more-market-gravity/cover.webp" type="image/webp" length="None" />
+      
+    </item>
+    
+    <item>
+      <title>The End of Per-Seat SaaS: When Agents Take Over the Interface in 2027</title>
+      
+      
+        
+      <author>Hugo S. Nascimento</author>
+        
+      
+      
+      
+        
+      <category>Future of Work</category>
+        
+      <category>ai-agents</category>
+        
+      <category>enterprise-ai</category>
+        
+      <category>future-of-work</category>
+        
+      <category>saas-pricing</category>
+        
+      <category>unit-economics</category>
+        
+      
+      <description>Why per-seat SaaS pricing breaks in 2027 as AI agents bypass UI forms via MCP and named human sign-off becomes the scarce billing unit.</description>
+      <link>https://hsnlabs.ai/blog/post/end-of-saas-per-seat-pricing-2027/</link>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+      <source url="https://hsnlabs.ai/blog/feed_rss_updated.xml">Hugo Nascimento · Enterprise Agent Architecture</source>
+      
+      <guid isPermaLink="true">https://hsnlabs.ai/blog/post/end-of-saas-per-seat-pricing-2027/</guid>
+      
+      <enclosure url="https://hsnlabs.ai/blog/assets/images/posts/end-of-saas-per-seat-pricing-2027/cover.webp" type="image/webp" length="None" />
+      
+    </item>
+    
+    <item>
+      <title>The End of Stable Work: Turning AI Pushback into Accountable Workflows</title>
+      
+      
+        
+      <author>Hugo S. Nascimento</author>
+        
+      
+      
+      
+        
+      <category>Future of Work</category>
+        
+      <category>accountability</category>
+        
+      <category>ai-adoption</category>
+        
+      <category>enterprise-ai</category>
+        
+      <category>future-of-work</category>
+        
+      <category>workforce-transition</category>
+        
+      
+      <description>Why static office jobs are ending and how leaders turn AI pushback into accountable workflows backed by named sign-off and shared upside.</description>
+      <link>https://hsnlabs.ai/blog/post/end-of-stable-work-hybrid-agentic-workforce/</link>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+      <source url="https://hsnlabs.ai/blog/feed_rss_updated.xml">Hugo Nascimento · Enterprise Agent Architecture</source>
+      
+      <guid isPermaLink="true">https://hsnlabs.ai/blog/post/end-of-stable-work-hybrid-agentic-workforce/</guid>
+      
+      <enclosure url="https://hsnlabs.ai/blog/assets/images/posts/end-of-stable-work-hybrid-agentic-workforce/cover.webp" type="image/webp" length="None" />
       
     </item>
     
@@ -580,142 +720,6 @@
       <guid isPermaLink="true">https://hsnlabs.ai/blog/post/cleveland-clinic-case-study-operational-agents/</guid>
       
       <enclosure url="https://hsnlabs.ai/blog/assets/images/posts/cleveland-clinic-case-study-operational-agents/cover.webp" type="image/webp" length="None" />
-      
-    </item>
-    
-    <item>
-      <title>The BPO Replacement Matrix: Operational and Financial Impact of Production Agents</title>
-      
-      
-        
-      <author>Hugo S. Nascimento</author>
-        
-      
-      
-      
-        
-      <category>Future of Work</category>
-        
-      <category>bpo</category>
-        
-      <category>ebitda</category>
-        
-      <category>economics</category>
-        
-      
-      <description>Quantitative framework analyzing unit economics, operational metrics, and margin impact of replacing legacy BPO contracts with autonomous software agents.</description>
-      <link>https://hsnlabs.ai/blog/post/bpo-replacement-matrix/</link>
-      <pubDate>Sun, 27 Sep 2026 00:00:00 +0000</pubDate>
-      <source url="https://hsnlabs.ai/blog/feed_rss_updated.xml">Hugo Nascimento · Enterprise Agent Architecture</source>
-      
-      <guid isPermaLink="true">https://hsnlabs.ai/blog/post/bpo-replacement-matrix/</guid>
-      
-      <enclosure url="https://hsnlabs.ai/blog/assets/images/posts/bpo-replacement-matrix/cover.webp" type="image/webp" length="None" />
-      
-    </item>
-    
-    <item>
-      <title>How to Build an Enterprise Ontology from Scratch: The Complete Architectural Blueprint</title>
-      
-      
-        
-      <author>Hugo S. Nascimento</author>
-        
-      
-      
-      
-        
-      <category>Agentic AI</category>
-        
-      <category>architecture</category>
-        
-      <category>enterprise</category>
-        
-      <category>mcp</category>
-        
-      <category>ontology</category>
-        
-      <category>python</category>
-        
-      
-      <description>The complete step-by-step engineering blueprint to build and deploy an operational business ontology for autonomous AI agents in enterprise production.</description>
-      <link>https://hsnlabs.ai/blog/post/how-to-build-an-enterprise-ontology-from-scratch/</link>
-      <pubDate>Sun, 27 Sep 2026 00:00:00 +0000</pubDate>
-      <source url="https://hsnlabs.ai/blog/feed_rss_updated.xml">Hugo Nascimento · Enterprise Agent Architecture</source>
-      
-      <guid isPermaLink="true">https://hsnlabs.ai/blog/post/how-to-build-an-enterprise-ontology-from-scratch/</guid>
-      
-      <enclosure url="https://hsnlabs.ai/blog/assets/images/posts/how-to-build-an-enterprise-ontology-from-scratch/cover.webp" type="image/webp" length="None" />
-      
-    </item>
-    
-    <item>
-      <title>Ontology vs. Database Schema: Why Relational Tables and Vector Stores Fall Short for AI</title>
-      
-      
-        
-      <author>Hugo S. Nascimento</author>
-        
-      
-      
-      
-        
-      <category>Why Agents Fail</category>
-        
-      <category>ai-failures</category>
-        
-      <category>database</category>
-        
-      <category>ontology</category>
-        
-      <category>sql</category>
-        
-      <category>vector-database</category>
-        
-      
-      <description>Why raw SQL schemas and vector stores fail autonomous AI agents: the limits of text-to-SQL, semantic ambiguity, and how ontologies provide deterministic operational boundaries.</description>
-      <link>https://hsnlabs.ai/blog/post/ontology-vs-database-schema/</link>
-      <pubDate>Sun, 27 Sep 2026 00:00:00 +0000</pubDate>
-      <source url="https://hsnlabs.ai/blog/feed_rss_updated.xml">Hugo Nascimento · Enterprise Agent Architecture</source>
-      
-      <guid isPermaLink="true">https://hsnlabs.ai/blog/post/ontology-vs-database-schema/</guid>
-      
-      <enclosure url="https://hsnlabs.ai/blog/assets/images/posts/ontology-vs-database-schema/cover.webp" type="image/webp" length="None" />
-      
-    </item>
-    
-    <item>
-      <title>Ontology vs. Knowledge Graph: Key Differences, Architecture, and Enterprise Applications</title>
-      
-      
-        
-      <author>Hugo S. Nascimento</author>
-        
-      
-      
-      
-        
-      <category>Agentic AI</category>
-        
-      <category>architecture</category>
-        
-      <category>data-engineering</category>
-        
-      <category>enterprise</category>
-        
-      <category>knowledge-graph</category>
-        
-      <category>ontology</category>
-        
-      
-      <description>The architectural distinction between ontologies and knowledge graphs in enterprise AI systems: schemas versus instances, preventing graph drift, and building hybrid neuro-symbolic stacks.</description>
-      <link>https://hsnlabs.ai/blog/post/ontology-vs-knowledge-graph/</link>
-      <pubDate>Sun, 27 Sep 2026 00:00:00 +0000</pubDate>
-      <source url="https://hsnlabs.ai/blog/feed_rss_updated.xml">Hugo Nascimento · Enterprise Agent Architecture</source>
-      
-      <guid isPermaLink="true">https://hsnlabs.ai/blog/post/ontology-vs-knowledge-graph/</guid>
-      
-      <enclosure url="https://hsnlabs.ai/blog/assets/images/posts/ontology-vs-knowledge-graph/cover.webp" type="image/webp" length="None" />
       
     </item>
     

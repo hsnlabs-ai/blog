@@ -47,10 +47,18 @@ Anchoring agentic workflows to validated state machines across legacy ERPs to re
 Technical posts, case studies, and post-mortems on enterprise agent architectures and runtime observability.
 - RSS Feed EN: https://hsnlabs.ai/blog/feed_rss_created.xml
 - JSON Feed EN: https://hsnlabs.ai/blog/feed_json_created.json
+- From AI User to Agent Manager: Every Agent Needs a Human Signing Off: https://hsnlabs.ai/blog/post/from-ai-user-to-agent-manager-cpf-accountability/
+  How white-collar professionals shift from chat users to 9 AM agent managers owning decentralized governance, upside, and verifiable sign-off.
 - Always-On Agentic Architecture: 24/7 AI Agents Without Token Waste: https://hsnlabs.ai/blog/post/always-on-agents-event-driven-architecture/
   How 24/7 AI agents operate without burning token budgets: event inbox, durable timers, persistent memory, zero-trust proxy, and outbox governance.
-- GTM Is Less About the Funnel and More About Market Gravity: https://hsnlabs.ai/blog/post/gtm-less-funnel-more-market-gravity/
+- AI in Regulated Professions: Why Licensing Boards Demand Named Liability: https://hsnlabs.ai/blog/post/regulated-professions-ai-agents-council-accountability/
+  Why 2026 rules from legal and medical boards plus engineering proposals block unowned AI automation and require oversight tied to a licensed human.
+- Go-to-Market: Less Funnel, More Market Gravity: https://hsnlabs.ai/blog/post/gtm-less-funnel-more-market-gravity/
   Why pushing strangers through fixed funnel conversion assumptions breaks across micro-niches, and how to build compounding market gravity in B2B.
+- The End of Per-Seat SaaS: When Agents Take Over the Interface in 2027: https://hsnlabs.ai/blog/post/end-of-saas-per-seat-pricing-2027/
+  Starting in 2027, AI agents will operate enterprise software interfaces directly, breaking per-seat SaaS pricing and creating agentic seats.
+- The End of Stable Work: Turning AI Pushback into Accountable Workflows: https://hsnlabs.ai/blog/post/end-of-stable-work-hybrid-agentic-workforce/
+  Why repetitive white-collar work is ending and how enterprises can channel automation pushback into accountable hybrid human-agent operations.
 - Lu do Magalu on WhatsApp: From Scope Drift to Identity Locks in Production: https://hsnlabs.ai/blog/post/lu-magalu-whatsapp-ai-agent-case-study/
   Case study examining how Magalu turned a public WhatsApp AI agent scope leak into a fast identity-layer defense, and the four pillars for enterprise agent governance.
 - LangSmith and Production Evals: Measuring Agents Before Failures Hit Users: https://hsnlabs.ai/blog/post/langsmith-evals-production-agents/
@@ -147,10 +155,18 @@ Technical posts, case studies, and post-mortems on enterprise agent architecture
 - Blog hsnlabs em Português: https://hsnlabs.ai/blog/pt/
 - Feed RSS em Português: https://hsnlabs.ai/blog/feed_rss_pt.xml
 - Feed JSON em Português: https://hsnlabs.ai/blog/feed_json_pt.json
+- De usuário a gerente de agentes: todo agente vai ter um CPF assinando por ele: https://hsnlabs.ai/blog/pt/post/de-usuario-a-gerente-de-agentes-assinatura-no-cpf/
+  Como o profissional de escritório passa de usuário de chat a gerente de agentes às 9h, assumindo risco, bônus e assinatura no CPF com infraestrutura Gov.br.
 - Arquitetura Agêntica Always-On: Agentes 24h Sem Desperdício de Tokens: https://hsnlabs.ai/blog/pt/post/agentes-always-on-arquitetura-orientada-eventos/
   Como agentes de IA operam 24h sem desperdício de tokens: event inbox, timers duráveis, memória persistente, proxy zero-trust e governança de saída.
+- Agentes em profissões reguladas: por que OAB, CFM e Crea exigem lastro no CPF: https://hsnlabs.ai/blog/pt/post/agentes-profissoes-reguladas-oab-cfm-crea-lastro-cpf/
+  Como normas da OAB e do CFM e propostas no Confea em 2026 barram a automação sem dono e exigem supervisão com registro profissional e CPF.
 - GTM é menos sobre funil e mais sobre gravidade do mercado: https://hsnlabs.ai/blog/pt/post/gtm-e-menos-sobre-funil-e-mais-sobre-gravidade-do-mercado/
   Por que empurrar desconhecidos por taxas fixas de funil falha em micro nichos e como construir gravidade do mercado em B2B.
+- O fim da cobrança por usuário no SaaS: quando a IA assume a interface em 2027: https://hsnlabs.ai/blog/pt/post/fim-licenciamento-por-usuario-saas-2027/
+  A partir de 2027, agentes de IA vão operar softwares corporativos no lugar de humanos, quebrando a licença por usuário e o modelo atual de SaaS.
+- O fim do trabalho estável: da reação contra a IA aos fluxos agênticos: https://hsnlabs.ai/blog/pt/post/fim-do-trabalho-estavel-transicao-fluxos-agenticos/
+  Por que o emprego de escritório baseado em cliques repetitivos acabou e como transformar o medo da automação em participação na economia agêntica.
 - Lu do Magalu no WhatsApp: do desvio de escopo à trava de identidade em produção: https://hsnlabs.ai/blog/pt/post/estudo-caso-lu-magalu-whatsapp-agentes-ia/
   Estudo de caso sobre o incidente da Lu do Magalu no WhatsApp, a resposta rápida com trava de CPF na camada de identidade e os quatro pilares para sustentar agentes em escala.
 - LangSmith e evals em produção: como medir agentes antes do erro: https://hsnlabs.ai/blog/pt/post/langsmith-evals-producao-agentes/
@@ -197,7 +213,7 @@ Technical posts, case studies, and post-mortems on enterprise agent architecture
   Implementação prática em Python utilizando Pydantic e servidores Model Context Protocol para criar ontologias executáveis para agentes.
 - Por Que Apresentações de Big 4 Falham em Projetos de Agentes: https://hsnlabs.ai/blog/pt/post/sprint-arquitetura-cinco-dias/
   Por que decks genéricos de estratégia de consultorias tradicionais falham em entregar software agêntico em ambientes corporativos complexos.
-- De 1915 a Era da IA: Kafka, Utilitarismo e o Valor de Quem Trabalha: https://hsnlabs.ai/blog/pt/post/kafka-metamorfose-ia-futuro-do-trabalho/
+- From 1915 to the AI Era: Kafka, Utilitarianism, and Human Worth at Work: https://hsnlabs.ai/blog/pt/post/kafka-metamorfose-ia-futuro-do-trabalho/
   Reflexão filosófica e econômica sobre a mercantilização do trabalho humano a luz da obra A Metamorfose e o avanço da automação por IA.
 - Operações em Alta Velocidade: Negociação Autônoma, Cobrança e Execução Contratual: https://hsnlabs.ai/blog/pt/post/negociacoes-autonomas-cobranca-contratos/
   Como agentes operacionais com ontologia e máquinas de estados finitos automatizam negociação de cobrança e aditamentos contratuais sem erro.

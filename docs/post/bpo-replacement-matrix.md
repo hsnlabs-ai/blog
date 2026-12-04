@@ -50,7 +50,7 @@ Replacing third-party outsourcing contracts with autonomous digital workforces r
 3. **Continuous Ground Truth Testing:** Every automated pipeline is evaluated continuously against historic regression test suites.
 
 ## Related Field Notes and Technical Spokes
-- <a href="../kafka-metamorfose-ia-futuro-do-trabalho/">De 1915 a Era da IA: Kafka, utilitarismo e o valor do trabalho</a>
+- <a href="../kafka-metamorfose-ia-futuro-do-trabalho/">From 1915 to the AI Era: Kafka, Utilitarianism, and Human Worth at Work</a>
 - <a href="../collapse-of-legacy-rpa/">The RPA Market Is Collapsing</a>
 - <a href="../balance-sheet-guard-bpo-extinction/">What I Learned Building HR Tech About Dying BPO Contracts</a>
 - <a href="../death-of-tier-1-erp-helpdesk/">The Death of Tier-1 Support: Why ERP Consultancies Lose Billable Hours</a>
@@ -61,4 +61,8 @@ Replacing third-party outsourcing contracts with autonomous digital workforces r
 - <a href="../cost-legacy-it/">The Cost of Unbounded AI in Legacy IT</a>
 - <a href="../autonomous-negotiations-collections-contracts/">High-Velocity Operations: Autonomous Negotiation, Collections, and Contract Execution</a>
 - <a href="../manifesto/">Why I Built hsnlabs</a>
+- <a href="../from-ai-user-to-agent-manager-cpf-accountability/">From AI User to Agent Manager: Every Agent Will Have a Human Signing Off</a>
+- <a href="../regulated-professions-ai-agents-council-accountability/">Agents in Regulated Professions: Why Law, Medicine, and Engineering Demand Named Liability</a>
+- <a href="../end-of-saas-per-seat-pricing-2027/">The End of Per-Seat SaaS Pricing: When AI Agents Take Over the Interface in 2027</a>
+- <a href="../end-of-stable-work-hybrid-agentic-workforce/">The End of Stable Work: Channeling AI Pushback into Agentic Workflows</a>
 - <a href="https://hsnlabs.ai/bootcamp/">Explore the hsnlabs Agentic Bootcamp™</a>

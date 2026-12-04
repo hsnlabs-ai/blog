@@ -295,7 +295,7 @@
     {
       "slug_en": "kafka-metamorfose-ia-futuro-do-trabalho",
       "slug_pt": "kafka-metamorfose-ia-futuro-do-trabalho",
-      "title_en": "De 1915 a Era da IA: Kafka, utilitarismo e o valor do trabalho",
+      "title_en": "From 1915 to the AI Era: Kafka, Utilitarianism, and Human Worth at Work",
       "title_pt": "De 1915 a Era da IA: Kafka, utilitarismo e o valor do trabalho",
       "category_en": "Future of Work",
       "category_pt": "O Futuro do Trabalho",
@@ -592,13 +592,57 @@
     {
       "slug_en": "gtm-less-funnel-more-market-gravity",
       "slug_pt": "gtm-e-menos-sobre-funil-e-mais-sobre-gravidade-do-mercado",
-      "title_en": "GTM Is Less About the Funnel and More About Market Gravity",
+      "title_en": "Go-to-Market: Less Funnel, More Market Gravity",
       "title_pt": "GTM é menos sobre funil e mais sobre gravidade do mercado",
       "category_en": "Future of Work",
       "category_pt": "Future of Work",
       "target_keyword_pt": "gravidade do mercado gtm funil b2b",
       "en_path": "/blog/post/gtm-less-funnel-more-market-gravity/",
       "pt_path": "/blog/pt/post/gtm-e-menos-sobre-funil-e-mais-sobre-gravidade-do-mercado/"
+    },
+    {
+      "slug_en": "end-of-stable-work-hybrid-agentic-workforce",
+      "slug_pt": "fim-do-trabalho-estavel-transicao-fluxos-agenticos",
+      "title_en": "The End of Stable Work: Turning AI Pushback into Accountable Workflows",
+      "title_pt": "O fim do trabalho estável: da reação contra a IA aos fluxos agênticos",
+      "category_en": "Future of Work",
+      "category_pt": "O Futuro do Trabalho",
+      "target_keyword_pt": "fim do trabalho estavel fluxos agenticos",
+      "en_path": "/blog/post/end-of-stable-work-hybrid-agentic-workforce/",
+      "pt_path": "/blog/pt/post/fim-do-trabalho-estavel-transicao-fluxos-agenticos/"
+    },
+    {
+      "slug_en": "end-of-saas-per-seat-pricing-2027",
+      "slug_pt": "fim-licenciamento-por-usuario-saas-2027",
+      "title_en": "The End of Per-Seat SaaS: When Agents Take Over the Interface in 2027",
+      "title_pt": "O fim da cobrança por usuário no SaaS: quando a IA assume a interface em 2027",
+      "category_en": "Future of Work",
+      "category_pt": "O Futuro do Trabalho",
+      "target_keyword_pt": "fim cobranca por usuario saas agentes ia 2027",
+      "en_path": "/blog/post/end-of-saas-per-seat-pricing-2027/",
+      "pt_path": "/blog/pt/post/fim-licenciamento-por-usuario-saas-2027/"
+    },
+    {
+      "slug_en": "regulated-professions-ai-agents-council-accountability",
+      "slug_pt": "agentes-profissoes-reguladas-oab-cfm-crea-lastro-cpf",
+      "title_en": "AI in Regulated Professions: Why Licensing Boards Demand Named Liability",
+      "title_pt": "Agentes em profissões reguladas: por que OAB, CFM e Crea exigem lastro no CPF",
+      "category_en": "Future of Work",
+      "category_pt": "O Futuro do Trabalho",
+      "target_keyword_pt": "agentes ia profissoes reguladas oab cfm crea cpf",
+      "en_path": "/blog/post/regulated-professions-ai-agents-council-accountability/",
+      "pt_path": "/blog/pt/post/agentes-profissoes-reguladas-oab-cfm-crea-lastro-cpf/"
+    },
+    {
+      "slug_en": "from-ai-user-to-agent-manager-cpf-accountability",
+      "slug_pt": "de-usuario-a-gerente-de-agentes-assinatura-no-cpf",
+      "title_en": "From AI User to Agent Manager: Every Agent Needs a Human Signing Off",
+      "title_pt": "De usuário a gerente de agentes: todo agente vai ter um CPF assinando por ele",
+      "category_en": "Future of Work",
+      "category_pt": "O Futuro do Trabalho",
+      "target_keyword_pt": "gerente de agentes assinatura cpf gov br fluxos ia",
+      "en_path": "/blog/post/from-ai-user-to-agent-manager-cpf-accountability/",
+      "pt_path": "/blog/pt/post/de-usuario-a-gerente-de-agentes-assinatura-no-cpf/"
     }
   ]
 }

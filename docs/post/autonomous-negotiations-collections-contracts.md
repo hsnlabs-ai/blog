@@ -63,5 +63,5 @@ By replacing manual human queues with autonomous negotiation pipelines, enterpri
 ## Strategic Resources and Related Essays
 - <a href="../bpo-replacement-matrix/">The BPO Replacement Matrix: Operational and Financial Metrics</a>
 - <a href="../manifesto/">Why I Built hsnlabs</a>
-- <a href="../kafka-metamorfose-ia-futuro-do-trabalho/">De 1915 a Era da IA: Kafka, utilitarismo e o valor do trabalho</a>
+- <a href="../kafka-metamorfose-ia-futuro-do-trabalho/">From 1915 to the AI Era: Kafka, Utilitarianism, and Human Worth at Work</a>
 - <a href="https://hsnlabs.ai/bootcamp/">Explore the hsnlabs Agentic Bootcamp™</a>

@@ -13,6 +13,28 @@
     "language": "en",
     "items": [
         {
+            "id": "https://hsnlabs.ai/blog/post/from-ai-user-to-agent-manager-cpf-accountability/",
+            "url": "https://hsnlabs.ai/blog/post/from-ai-user-to-agent-manager-cpf-accountability/",
+            "title": "From AI User to Agent Manager: Every Agent Needs a Human Signing Off",
+            "content_html": "How white-collar teams shift from ad-hoc chat users to 9 AM agent managers owning business thresholds, verifiable sign-off, and shared upside.",
+            "image": "https://hsnlabs.ai/blog/assets/images/posts/from-ai-user-to-agent-manager-cpf-accountability/cover.webp",
+            "date_modified": "2026-12-04T00:00:00+00:00",
+            "date_published": "2026-12-04T00:00:00+00:00",
+            "authors": [
+                {
+                    "name": "Hugo S. Nascimento"
+                }
+            ],
+            "tags": [
+                "Future of Work",
+                "accountability",
+                "agent-governance",
+                "ai-agents",
+                "enterprise-ai",
+                "future-of-work"
+            ]
+        },
+        {
             "id": "https://hsnlabs.ai/blog/post/always-on-agents-event-driven-architecture/",
             "url": "https://hsnlabs.ai/blog/post/always-on-agents-event-driven-architecture/",
             "title": "Always-On Agentic Architecture: 24/7 AI Agents Without Token Waste",
@@ -35,10 +57,32 @@
             ]
         },
         {
+            "id": "https://hsnlabs.ai/blog/post/regulated-professions-ai-agents-council-accountability/",
+            "url": "https://hsnlabs.ai/blog/post/regulated-professions-ai-agents-council-accountability/",
+            "title": "AI in Regulated Professions: Why Licensing Boards Demand Named Liability",
+            "content_html": "Why 2026 licensing board rules and ISO CG 40 47 exclusions force enterprises to bind AI preparation to named, licensed human sign-off.",
+            "image": "https://hsnlabs.ai/blog/assets/images/posts/regulated-professions-ai-agents-council-accountability/cover.webp",
+            "date_modified": "2026-12-01T00:00:00+00:00",
+            "date_published": "2026-12-01T00:00:00+00:00",
+            "authors": [
+                {
+                    "name": "Hugo S. Nascimento"
+                }
+            ],
+            "tags": [
+                "Future of Work",
+                "ai-governance",
+                "ai-insurance",
+                "future-of-work",
+                "legal-liability",
+                "regulated-professions"
+            ]
+        },
+        {
             "id": "https://hsnlabs.ai/blog/post/gtm-less-funnel-more-market-gravity/",
             "url": "https://hsnlabs.ai/blog/post/gtm-less-funnel-more-market-gravity/",
-            "title": "GTM Is Less About the Funnel and More About Market Gravity",
-            "content_html": "Why pushing strangers through fixed funnel conversion assumptions breaks across micro-niches, and how to build compounding market gravity in B2B.",
+            "title": "Go-to-Market: Less Funnel, More Market Gravity",
+            "content_html": "Why linear B2B funnels break across micro-niches, and how compounding market gravity outperforms cold outbound volume.",
             "image": "https://hsnlabs.ai/blog/assets/images/posts/gtm-less-funnel-more-market-gravity/cover.webp",
             "date_modified": "2026-11-30T00:00:00+00:00",
             "date_published": "2026-11-30T00:00:00+00:00",
@@ -53,6 +97,50 @@
                 "economics",
                 "future-of-work",
                 "gtm"
+            ]
+        },
+        {
+            "id": "https://hsnlabs.ai/blog/post/end-of-saas-per-seat-pricing-2027/",
+            "url": "https://hsnlabs.ai/blog/post/end-of-saas-per-seat-pricing-2027/",
+            "title": "The End of Per-Seat SaaS: When Agents Take Over the Interface in 2027",
+            "content_html": "Why per-seat SaaS pricing breaks in 2027 as AI agents bypass UI forms via MCP and named human sign-off becomes the scarce billing unit.",
+            "image": "https://hsnlabs.ai/blog/assets/images/posts/end-of-saas-per-seat-pricing-2027/cover.webp",
+            "date_modified": "2026-11-25T00:00:00+00:00",
+            "date_published": "2026-11-25T00:00:00+00:00",
+            "authors": [
+                {
+                    "name": "Hugo S. Nascimento"
+                }
+            ],
+            "tags": [
+                "Future of Work",
+                "ai-agents",
+                "enterprise-ai",
+                "future-of-work",
+                "saas-pricing",
+                "unit-economics"
+            ]
+        },
+        {
+            "id": "https://hsnlabs.ai/blog/post/end-of-stable-work-hybrid-agentic-workforce/",
+            "url": "https://hsnlabs.ai/blog/post/end-of-stable-work-hybrid-agentic-workforce/",
+            "title": "The End of Stable Work: Turning AI Pushback into Accountable Workflows",
+            "content_html": "Why static office jobs are ending and how leaders turn AI pushback into accountable workflows backed by named sign-off and shared upside.",
+            "image": "https://hsnlabs.ai/blog/assets/images/posts/end-of-stable-work-hybrid-agentic-workforce/cover.webp",
+            "date_modified": "2026-11-20T00:00:00+00:00",
+            "date_published": "2026-11-20T00:00:00+00:00",
+            "authors": [
+                {
+                    "name": "Hugo S. Nascimento"
+                }
+            ],
+            "tags": [
+                "Future of Work",
+                "accountability",
+                "ai-adoption",
+                "enterprise-ai",
+                "future-of-work",
+                "workforce-transition"
             ]
         },
         {
@@ -358,92 +446,6 @@
                 "case-studies",
                 "production",
                 "roi"
-            ]
-        },
-        {
-            "id": "https://hsnlabs.ai/blog/post/bpo-replacement-matrix/",
-            "url": "https://hsnlabs.ai/blog/post/bpo-replacement-matrix/",
-            "title": "The BPO Replacement Matrix: Operational and Financial Impact of Production Agents",
-            "content_html": "Quantitative framework analyzing unit economics, operational metrics, and margin impact of replacing legacy BPO contracts with autonomous software agents.",
-            "image": "https://hsnlabs.ai/blog/assets/images/posts/bpo-replacement-matrix/cover.webp",
-            "date_modified": "2026-09-27T00:00:00+00:00",
-            "date_published": "2026-09-27T00:00:00+00:00",
-            "authors": [
-                {
-                    "name": "Hugo S. Nascimento"
-                }
-            ],
-            "tags": [
-                "Future of Work",
-                "bpo",
-                "ebitda",
-                "economics"
-            ]
-        },
-        {
-            "id": "https://hsnlabs.ai/blog/post/how-to-build-an-enterprise-ontology-from-scratch/",
-            "url": "https://hsnlabs.ai/blog/post/how-to-build-an-enterprise-ontology-from-scratch/",
-            "title": "How to Build an Enterprise Ontology from Scratch: The Complete Architectural Blueprint",
-            "content_html": "The complete step-by-step engineering blueprint to build and deploy an operational business ontology for autonomous AI agents in enterprise production.",
-            "image": "https://hsnlabs.ai/blog/assets/images/posts/how-to-build-an-enterprise-ontology-from-scratch/cover.webp",
-            "date_modified": "2026-09-27T00:00:00+00:00",
-            "date_published": "2026-09-27T00:00:00+00:00",
-            "authors": [
-                {
-                    "name": "Hugo S. Nascimento"
-                }
-            ],
-            "tags": [
-                "Agentic AI",
-                "architecture",
-                "enterprise",
-                "mcp",
-                "ontology",
-                "python"
-            ]
-        },
-        {
-            "id": "https://hsnlabs.ai/blog/post/ontology-vs-database-schema/",
-            "url": "https://hsnlabs.ai/blog/post/ontology-vs-database-schema/",
-            "title": "Ontology vs. Database Schema: Why Relational Tables and Vector Stores Fall Short for AI",
-            "content_html": "Why raw SQL schemas and vector stores fail autonomous AI agents: the limits of text-to-SQL, semantic ambiguity, and how ontologies provide deterministic operational boundaries.",
-            "image": "https://hsnlabs.ai/blog/assets/images/posts/ontology-vs-database-schema/cover.webp",
-            "date_modified": "2026-09-27T00:00:00+00:00",
-            "date_published": "2026-09-27T00:00:00+00:00",
-            "authors": [
-                {
-                    "name": "Hugo S. Nascimento"
-                }
-            ],
-            "tags": [
-                "Why Agents Fail",
-                "ai-failures",
-                "database",
-                "ontology",
-                "sql",
-                "vector-database"
-            ]
-        },
-        {
-            "id": "https://hsnlabs.ai/blog/post/ontology-vs-knowledge-graph/",
-            "url": "https://hsnlabs.ai/blog/post/ontology-vs-knowledge-graph/",
-            "title": "Ontology vs. Knowledge Graph: Key Differences, Architecture, and Enterprise Applications",
-            "content_html": "The architectural distinction between ontologies and knowledge graphs in enterprise AI systems: schemas versus instances, preventing graph drift, and building hybrid neuro-symbolic stacks.",
-            "image": "https://hsnlabs.ai/blog/assets/images/posts/ontology-vs-knowledge-graph/cover.webp",
-            "date_modified": "2026-09-27T00:00:00+00:00",
-            "date_published": "2026-09-27T00:00:00+00:00",
-            "authors": [
-                {
-                    "name": "Hugo S. Nascimento"
-                }
-            ],
-            "tags": [
-                "Agentic AI",
-                "architecture",
-                "data-engineering",
-                "enterprise",
-                "knowledge-graph",
-                "ontology"
             ]
         }
     ]
