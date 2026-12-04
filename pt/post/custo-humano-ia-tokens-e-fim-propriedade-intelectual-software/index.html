@@ -1,0 +1,928 @@
+
+
+<!doctype html>
+<html lang="pt-BR" data-bs-theme="">
+
+<head>
+    <title>Custo humano da IA, tokens a 2% e o fim da propriedade intelectual em software - Hugo S. Nascimento</title>
+
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="icon" type="image/x-icon" href="../../../assets/brand/favicons/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="../../../assets/brand/favicons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../../../assets/brand/favicons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../../../assets/brand/favicons/favicon-16x16.png">
+    <meta name="theme-color" content="#52B4FD"><link rel="canonical" href="https://hsnlabs.ai/blog/pt/post/custo-humano-ia-tokens-e-fim-propriedade-intelectual-software/">
+    <meta name="title" content="Custo humano da IA, tokens a 2% e o fim da propriedade intelectual em software">
+    <meta name="description" content="Quando tokens custam 2% do projeto e código CRUD vira commodity, 94% da conta da IA fica no fator humano e o fosso migra para a ontologia operacional.">
+
+    <!-- OpenGraph Metadata -->
+    <meta property="og:site_name" content="hsnlabs">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Custo humano da IA, tokens a 2% e o fim da propriedade intelectual em software">
+    <meta property="og:description" content="Quando tokens custam 2% do projeto e código CRUD vira commodity, 94% da conta da IA fica no fator humano e o fosso migra para a ontologia operacional.">
+    <meta property="og:url" content="https://hsnlabs.ai/blog/pt/post/custo-humano-ia-tokens-e-fim-propriedade-intelectual-software/">
+    <meta property="og:image" content="https://hsnlabs.ai/blog/assets/images/posts/why-tokens-cost-two-percent-and-software-ip-collapses/cover.webp">
+    <meta property="og:image:secure_url" content="https://hsnlabs.ai/blog/assets/images/posts/why-tokens-cost-two-percent-and-software-ip-collapses/cover.webp">
+    <meta property="og:image:alt" content="Custo humano da IA, tokens a 2% e o fim da propriedade intelectual em software"><meta property="og:image:type" content="image/webp"><!-- Twitter Card Metadata -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@hsnlabs">
+    <meta name="twitter:creator" content="@hugo_nasc">
+    <meta name="twitter:title" content="Custo humano da IA, tokens a 2% e o fim da propriedade intelectual em software">
+    <meta name="twitter:description" content="Quando tokens custam 2% do projeto e código CRUD vira commodity, 94% da conta da IA fica no fator humano e o fosso migra para a ontologia operacional.">
+    <meta name="twitter:image" content="https://hsnlabs.ai/blog/assets/images/posts/why-tokens-cost-two-percent-and-software-ip-collapses/cover.webp"><meta name="author" content="Hugo S. Nascimento"><meta name="date" content="2026-11-22">
+      <meta property="article:published_time" content="2026-11-22"><meta property="article:section" content="Why Agents Fail">
+
+    <script>var base_url = '../../..';</script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <link rel="stylesheet" href="../../../assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../../../assets/css/root.min.css">
+    <link rel="stylesheet" href="../../../assets/css/main.min.css">
+    <link rel="stylesheet" href="../../../assets/css/media.min.css">
+    <link rel="stylesheet" href="../../../assets/css/mkdocstrings.min.css">
+    <link href="../../../stylesheets/extra.css" rel="stylesheet">
+    <link href="../../../assets/css/pagination.css" rel="stylesheet">
+    
+
+
+<!-- Feeds and Crawlers -->
+
+<link rel="alternate" type="application/rss+xml" title="RSS Feed PT-BR - Hugo S. Nascimento" href="../../../feed_rss_pt.xml">
+<link rel="alternate" type="application/json" title="JSON Feed PT-BR - Hugo S. Nascimento" href="../../../feed_json_pt.json">
+
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+
+<!-- Search Engine Verification -->
+<meta name="msvalidate.01" content="fb6d944d28fc4484bd669f6d9c4d3292">
+<meta name="google-site-verification" content="G-GMK24ECXMF">
+
+<!-- GEO and Local SEO -->
+<meta name="geo.region" content="BR-SP">
+<meta name="geo.placename" content="São Paulo">
+<meta name="geo.position" content="-23.561684;-46.655981">
+<meta name="ICBM" content="-23.561684, -46.655981">
+
+<!-- Typography: Plus Jakarta Sans, Inter & JetBrains Mono -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+
+<!-- Google Analytics (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-GMK24ECXMF"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-GMK24ECXMF');
+</script>
+
+<!-- Structured Data -->
+
+</head>
+
+<body>
+    <!-- FIXED / STICKY HEADER -->
+    <header class="header-nav" id="component-header">
+        <div class="container header-container">
+            <!-- block header -->
+<div class="blog-header-inner">
+  <div class="blog-header-brand-group">
+    
+    <a href="https://hsnlabs.ai/" class="blog-brand-link" title="hsnlabs">
+      <img src="../../../assets/brand/lockups/hsnlabs-lockup-horizontal-light.png" alt="hsnlabs" class="blog-brand-logo">
+    </a>
+    <span class="blog-brand-sep" aria-hidden="true">/</span>
+    <a href="../../" class="blog-badge-link" title="hsnlabs Blog">
+      <span class="blog-badge-text">Blog</span>
+    </a>
+    
+  </div>
+
+  <nav class="blog-header-menu" aria-label="Main Navigation">
+    
+    <a href="../../" class="blog-nav-link ">Posts</a>
+    <a href="https://hsnlabs.ai/bootcamp/" class="blog-nav-link">Agentic Bootcamp™</a>
+    <a href="https://hsnlabs.ai/advisory/" class="blog-nav-link">Advisory</a>
+    
+  </nav>
+
+  <div class="blog-header-actions">
+    <button class="blog-action-icon blog-search-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#collapseExample" aria-expanded="false" aria-controls="collapseExample" title="Buscar posts" aria-label="Buscar posts">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="11" cy="11" r="8"></circle>
+        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+      </svg>
+    </button>
+    
+    <a href="../../../feed_rss_created.xml" class="blog-action-icon blog-rss-link" title="RSS Feed 2.0" target="_blank" rel="noopener" aria-label="RSS Feed">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M6.18 15.64a2.18 2.18 0 0 1 2.18 2.18C8.36 19 7.38 20 6.18 20C5 20 4 19 4 17.82a2.18 2.18 0 0 1 2.18-2.18M4 4.44A15.56 15.56 0 0 1 19.56 20h-2.83A12.73 12.73 0 0 0 4 7.27V4.44m0 5.66a9.9 9.9 0 0 1 9.9 9.9h-2.83A7.07 7.07 0 0 0 4 12.93v-2.83z"/>
+      </svg>
+    </a>
+
+    <a href="https://github.com/hsnlabs-ai" class="header-github-link" target="_blank" rel="noopener" title="View GitHub">
+      <svg viewBox="0 0 24 24"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.462-1.11-1.462-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.831.092-.646.35-1.086.636-1.336-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0112 6.836c.85.004 1.705.114 2.504.336 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.578.688.48C19.138 20.161 22 16.416 22 12c0-5.523-4.477-10-10-10z"/></svg>
+      <span>hsnlabs</span>
+    </a>
+
+    
+    <div class="lang-switch">
+      <a href="../../../post/why-tokens-cost-two-percent-and-software-ip-collapses/" class="lang-item">EN</a>
+      <span class="lang-sep">·</span>
+      <span class="lang-item active">PT</span>
+    </div>
+    <a href="https://hsnlabs.ai/bootcamp/" class="btn btn-primary blog-header-cta">Conhecer o Agentic Bootcamp™</a>
+    
+  </div>
+</div>
+<!-- endblock -->
+        </div>
+    </header>
+
+    <div class="blog-body-wrapper">
+        <main class="blog-main-content">
+            <div class="container search-container-wrap"><!-- block search -->
+<div class="collapse" id="collapseExample">
+    <div role="search" class="search-box">
+        <form id="rtd-search-form" class="wy-form" action="../../../search.html" method="get">
+            <input type="text" name="q" class="search-query"
+            placeholder="Search docs" title="Type search term here" />
+        </form>
+    </div>
+</div>
+<!-- endblock -->
+            </div>
+
+            
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-3 d-none d-md-block" id="component-sidebar">
+                        <!-- block sidebar -->
+<div class="navbar-expand-md" role="complementary">
+    
+    
+</div>
+
+<!-- block blog_sidebar -->
+
+
+
+<div class="blog-sidebar" id="component-blog-sidebar">
+
+    <div class="blog-sidebar-widget" style="background: #FFFFFF; border: 1.25px solid #14181F; border-radius: 10px; padding: 18px 16px; margin-bottom: 24px; position: relative; overflow: hidden;">
+        <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 12px;">
+            <div class="founder-callout-avatar" data-initial-index="0" style="width: 44px; height: 44px; border: 1.25px solid #14181F; border-radius: 6px; flex-shrink: 0; overflow: hidden; background: #F8F9F6;">
+                <img src="https://hsnlabs.ai/assets/images/author/pool/hugo_01.jpg" alt="Hugo S. Nascimento" width="44" height="44" style="display: block; width: 100%; height: 100%; object-fit: cover;" />
+            </div>
+            <div>
+                <div style="font-size: 0.72rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted);">Liderança Técnica</div>
+                <div style="font-size: 0.88rem; font-weight: 600; color: var(--ink); line-height: 1.2;">Compartilhe com Hugo, CPTO</div>
+            </div>
+        </div>
+        <a href="https://hsnlabs.ai/#contact" class="blog-sidebar-cta-outline" style="display: block; text-align: center; background: #FFFFFF; color: #14181F; border: 1.25px solid #14181F; border-radius: 8px; padding: 7px 12px; font-size: 0.8rem; font-weight: 600; text-decoration: none; transition: background-color 0.15s ease; white-space: nowrap;">
+            Iniciar Conversa
+        </a>
+    </div>
+
+    
+    <div class="blog-sidebar-widget">
+        <h3 class="blog-sidebar-widget-title">Posts Recentes</h3>
+        <ul class="blog-sidebar-list">
+            
+            
+            <li>
+                <a href="../de-usuario-a-gerente-de-agentes-assinatura-no-cpf/">De usuário a gerente de agentes: todo agente vai ter um CPF assinando por ele</a>
+                
+                <div class="blog-sidebar-post-meta">
+                    <span class="blog-sidebar-date" data-date="2026-12-04">postado hoje</span>
+                </div>
+                
+            </li>
+            
+            <li>
+                <a href="../agentes-always-on-arquitetura-orientada-eventos/">Arquitetura Agêntica Always-On: Agentes 24h Sem Desperdício de Tokens</a>
+                
+                <div class="blog-sidebar-post-meta">
+                    <span class="blog-sidebar-date" data-date="2026-12-03">há 1 dia</span>
+                </div>
+                
+            </li>
+            
+            <li>
+                <a href="../agents-vs-criptografia-pos-quantica-auditoria-cbom/">Agents vs. criptografia pós-quântica: auditoria de código legado com CBOM</a>
+                
+                <div class="blog-sidebar-post-meta">
+                    <span class="blog-sidebar-date" data-date="2026-12-02">há 2 dias</span>
+                </div>
+                
+            </li>
+            
+            <li>
+                <a href="../agentes-profissoes-reguladas-oab-cfm-crea-lastro-cpf/">Agentes em profissões reguladas: por que OAB, CFM e Crea exigem lastro no CPF</a>
+                
+                <div class="blog-sidebar-post-meta">
+                    <span class="blog-sidebar-date" data-date="2026-12-01">há 3 dias</span>
+                </div>
+                
+            </li>
+            
+            <li>
+                <a href="../gtm-e-menos-sobre-funil-e-mais-sobre-gravidade-do-mercado/">GTM é menos sobre funil e mais sobre gravidade do mercado</a>
+                
+                <div class="blog-sidebar-post-meta">
+                    <span class="blog-sidebar-date" data-date="2026-11-30">há 4 dias</span>
+                </div>
+                
+            </li>
+            
+        </ul>
+    </div>
+    
+
+    
+    <div class="blog-sidebar-widget">
+        <h3 class="blog-sidebar-widget-title">Categorias</h3>
+        <ul class="blog-sidebar-list">
+            
+                
+                <li><a href="../../?cat=Agentic%20AI">Agentic AI</a></li>
+                
+                <li><a href="../../?cat=Why%20Agents%20Fail">Por Que Agentes Falham</a></li>
+                
+                <li><a href="../../?cat=Future%20of%20Work">O Futuro do Trabalho</a></li>
+                
+            
+        </ul>
+    </div>
+    
+
+    
+    <div class="blog-sidebar-widget">
+        <h3 class="blog-sidebar-widget-title">Tags</h3>
+        <div class="blog-sidebar-tags">
+            
+                
+                <a class="blog-sidebar-tag" href="../../?tag=future-of-work">future-of-work</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=ai-agents">ai-agents</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=agent-governance">agent-governance</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=accountability">accountability</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=enterprise-ai">enterprise-ai</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=always-on-agents">always-on-agents</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=event-driven">event-driven</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=architecture">architecture</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=production">production</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=guardrails">guardrails</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=agentic-ai">agentic-ai</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=post-quantum-cryptography">post-quantum-cryptography</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=cbom">cbom</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=code-auditing">code-auditing</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=regulated-professions">regulated-professions</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=ai-governance">ai-governance</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=legal-liability">legal-liability</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=ai-insurance">ai-insurance</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=gtm">gtm</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=b2b">b2b</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=economics">economics</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=why-agents-fail">why-agents-fail</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=agentic-commerce">agentic-commerce</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=mcp">mcp</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=browser-agents">browser-agents</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=saas-pricing">saas-pricing</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=unit-economics">unit-economics</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=ai-tco">ai-tco</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=software-ip">software-ip</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=ontology">ontology</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=workforce-transition">workforce-transition</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=ai-adoption">ai-adoption</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=case-studies">case-studies</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=langsmith">langsmith</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=evaluation">evaluation</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=deep-agents">deep-agents</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=observability">observability</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=loop-engineering">loop-engineering</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=langgraph">langgraph</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=context-engineering">context-engineering</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=agent-memory">agent-memory</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=rag">rag</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=langchain">langchain</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=enterprise">enterprise</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=comparison">comparison</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=agent-harness">agent-harness</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=c-suite">c-suite</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=databricks">databricks</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=data-contracts">data-contracts</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=snowflake">snowflake</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=canvas">canvas</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=enterprise-agents">enterprise-agents</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=methodology">methodology</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=crm">crm</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=model-context-protocol">model-context-protocol</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=saas">saas</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=bpo">bpo</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=roi">roi</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=ebitda">ebitda</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=python">python</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=database">database</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=sql">sql</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=vector-database">vector-database</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=ai-failures">ai-failures</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=knowledge-graph">knowledge-graph</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=data-engineering">data-engineering</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=operational-ontology">operational-ontology</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=deterministic-ai">deterministic-ai</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=margins">margins</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=consulting">consulting</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=sprint">sprint</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=ai-philosophy">ai-philosophy</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=leadership">leadership</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=human-agency">human-agency</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=culture">culture</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=collections">collections</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=hr-tech">hr-tech</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=insurance">insurance</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=arbitrage">arbitrage</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=erp-support">erp-support</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=helpdesk">helpdesk</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=rpa">rpa</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=automation">automation</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=poc">poc</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=latam-airlines">latam-airlines</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=llm-judge">llm-judge</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=audit">audit</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=api-loops">api-loops</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=erp">erp</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=legacy-core">legacy-core</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=mainframe">mainframe</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=schema-drift">schema-drift</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=state-machines">state-machines</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=legacy-it">legacy-it</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=reliability">reliability</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=hsnlabs">hsnlabs</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=manifesto">manifesto</a>
+                
+            
+        </div>
+    </div>
+    
+
+</div>
+
+<!-- endblock -->
+
+<!-- endblock -->
+                    </div>
+                    <div class="col-md-9 col-12" id="component-content">
+                        <!-- block content -->
+<section class="container post" id="component-content">
+    <article>
+        
+        <nav class="article-breadcrumb-nav" aria-label="Breadcrumb">
+            
+            <a href="../../" class="article-breadcrumb-back">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="19" y1="12" x2="5" y2="12"></line>
+                    <polyline points="12 19 5 12 12 5"></polyline>
+                </svg>
+                Todos os Posts
+            </a>
+            
+            
+            <span class="article-breadcrumb-sep">/</span>
+            
+                
+                <span class="article-breadcrumb-category">Por Que Agentes Falham</span>
+                
+            
+            
+        </nav>
+
+        <header>
+            
+                <h1 class=" title" id="component-title">Custo humano da IA, tokens a 2% e o fim da propriedade intelectual em software</h1>
+            
+        </header>
+        
+        
+        
+        <p class="page-dates">
+            
+                Publicado em 2026-11-22
+            
+        </p>
+        
+        <hr class="page-dates-divider">
+        
+        
+        
+
+        
+        <figure class="article-hero-figure">
+            <img src="../../../assets/images/posts/why-tokens-cost-two-percent-and-software-ip-collapses/cover.webp" alt="Custo humano da IA, tokens a 2% e o fim da propriedade intelectual em software" loading="eager" />
+        </figure>
+        
+
+        <div class="article-content-body">
+            <p><em>Tempo de leitura: 7 minutos. Autor: Hugo S. Nascimento.</em></p>
+<!-- more -->
+
+<p><em>Contexto: Ao longo dos últimos anos desenhando arquiteturas na Eva People e auditando sistemas corporativos na hsnlabs, vi dois debates opostos cegarem diretorias ao mesmo tempo. De um lado, executivos acham que a inteligência artificial vai zerar qualquer orçamento de tecnologia porque o token custa frações de centavo. De outro, fornecedores de software tradicional ainda acreditam que formulários e telas fechadas protegem suas margens. A conta real em produção desmonta as duas ilusões.</em></p>
+<blockquote>
+<p><strong>Resumo executivo:</strong> Agentes de código derrubaram o valor defensável do software CRUD de prateleira e aceleraram uma forte liquidação no mercado de SaaS, mas o sonho de automatizar empresas pagando apenas centavos de API também é falso. Dados reais de produção no Brasil mostram que tokens consomem cerca de 2% do orçamento no primeiro ano, enquanto integração, dados, capacitação e supervisão humana somam 94% do custo total. Quando o código e a inferência caminham para zero, a propriedade intelectual defensável migra para a ontologia operacional do negócio, a integração com o legado e a supervisão humana contínua.</p>
+</blockquote>
+<hr />
+<h2 id="o-dia-em-que-o-codigo-fechado-virou-commodity">O dia em que o código fechado virou commodity</h2>
+<p>Durante duas décadas, a propriedade intelectual de uma empresa de software B2B morava em três ativos simples: código proprietário difícil de reescrever, telas cheias de regras de validação e uma base de usuários acostumada à interface.</p>
+<p>Em 2026, esse muro ruiu em semanas. Entre 12 de janeiro e 23 de fevereiro, o índice S&amp;P Software and Services perdeu 25% de seu valor, e uma única sessão eliminou mais de US$ 285 bilhões em valor de mercado logo após a Anthropic publicar 11 plugins abertos do Claude Cowork voltados para fluxos jurídicos, financeiros e comerciais <a href="https://www.deeplearning.ai/the-batch/claude-cowork-plugins-trigger-a-saas-stock-selloff-but-partnerships-lead-to-slight-rebound">[11]</a>. O movimento ficou conhecido como SaaSpocalypse e evaporou quase um trilhão de dólares em ações de tecnologia porque agentes autônomos de código inverteram a conta corporativa de comprar ou construir <a href="https://techcrunch.com/2026/03/01/saas-in-saas-out-heres-whats-driving-the-saaspocalypse">[10]</a>.</p>
+<p>Não foi apenas pânico de bolsa. Em dezembro de 2025, Lee Robinson documentou como a Cursor substituiu o Sanity CMS pago do site oficial cursor.com por código próprio, arquivos Markdown e versionamento em Git <a href="https://www.leerob.com/agents">[12]</a>. A migração, antes orçada em duas semanas de trabalho com uma agência externa, foi concluída em três dias gastando apenas US$ 260 em tokens, cortou uma fatura de US$ 56.848 anuais em tráfego de rede e dobrou a velocidade de publicação <a href="https://www.leerob.com/agents">[12]</a>.</p>
+<p>Esse diagnóstico já circulava antes mesmo da queda das ações. Em dezembro de 2024, no podcast BG2, Satya Nadella, CEO da Microsoft, afirmou que as aplicações de negócio tradicionais tendem a colapsar porque são, em essência, bancos de dados CRUD acoplados a regras de negócio que migram diretamente para a camada de agentes <a href="https://www.bishoprockcap.com/assets/library/bill-gurley/December%202024%20Satya%20Nadella%20%20BG2%20w%20Bill%20Gurley%20&%20Brad%20Gerstner%20%28transcript%29">[8]</a>. Na mesma direção, Julien Bek publicou pela Sequoia Capital em março de 2026 a análise <em>Services: The New Software</em>, defendendo que autopilotos vendem trabalho executado em vez de ferramentas de produtividade e disputam orçamentos de serviços seis vezes maiores que o mercado clássico de software <a href="https://www.sequoiacap.com/article/services-the-new-software">[9]</a>. Como analisamos em <a href="/blog/pt/post/comprar-ou-construir-crm-vendas-b2b/">comprar ou construir CRM de vendas B2B</a> e em <a href="/blog/pt/post/fim-licenciamento-por-usuario-saas-2027/">o fim da cobrança por usuário no SaaS</a>, o código de interface deixou de ser barreira de entrada.</p>
+<hr />
+<h2 id="a-falacia-do-token-a-centavos-e-a-nuance-da-klarna">A falácia do token a centavos e a nuance da Klarna</h2>
+<p>Quem olha só para essa metade da história erra a conta. Como o preço da inferência despenca em ritmo exponencial, diretores financeiros passam a tratar projetos de agentes como despesa irrelevante de computação.</p>
+<p>A deflação de modelos é real e bem medida. A Andreessen Horowitz batizou o fenômeno de LLMflation ao registrar uma queda anual de dez vezes no custo de inferência, com a capacidade equivalente ao GPT-3 recuando mil vezes em três anos, de US$ 60 para US$ 0,06 por milhão de tokens <a href="https://a16z.com/llmflation-llm-inference-cost">[7]</a>. Em setembro de 2026, a Epoch AI confirmou que o preço para atingir o mesmo desempenho cai cerca de 47% por trimestre desde 2023 e que o custo por questão no exame científico GPQA Diamond despencou 725 vezes em menos de 18 meses, de US$ 0,30 no modelo o3 para US$ 0,0004 no GPT-5.6 Luna <a href="https://epoch.ai/publications/the-plunging-price-of-thought">[6]</a>.</p>
+<p>Mesmo assim, a ideia de que uma empresa grande substitui toda a sua pilha de software por prompts gratuitos é falsa. O exemplo da Klarna virou folclore de LinkedIn como prova de morte instantânea de todo aplicativo corporativo, mas uma apuração da CX Today mostrou o quadro completo: embora a fintech tenha encerrado contratos com Salesforce e Workday combinando consolidação interna e inteligência artificial, ela trocou a Workday pela plataforma Deel, manteve o Slack operando e compôs novos aplicativos enxutos ao lado de ferramentas internas <a href="https://www.cxtoday.com/crm/klarna-didnt-replace-salesforce-it-replaced-them-with-alternative-saas-apps">[13]</a>.</p>
+<p>O software fechado barato de copiar perdeu margem, mas a complexidade operacional da empresa não desapareceu. Ela apenas mudou de linha no orçamento.</p>
+<hr />
+<h2 id="o-orcamento-real-de-2026-2-em-tokens-contra-94-no-fator-humano">O orçamento real de 2026: 2% em tokens contra 94% no fator humano</h2>
+<p>Quando abrimos o Custo Total de Propriedade, a ideia de IA a preço de banana não fecha na contabilidade real no Brasil.</p>
+<p>O relatório de setembro de 2026 da Waxi Brasil abriu a composição financeira completa de um agente de atendimento integrado ao CRM operando 3.000 conversas por mês <a href="https://www.waxi.com.br/relatorio-custos-ia">[1]</a>. A conta do primeiro ano soma R$ 115.200, mas a distribuição desse dinheiro surpreende quem só lê tabelas de preços de APIs:</p>
+<ul>
+<li>Tokens de modelo de IA: apenas 2% do orçamento, equivalentes a R$ 2.400 ao ano <a href="https://www.waxi.com.br/relatorio-custos-ia">[1]</a>.</li>
+<li>Infraestrutura e hospedagem: apenas 4% da conta, ou R$ 4.800 ao ano <a href="https://www.waxi.com.br/relatorio-custos-ia">[1]</a>.</li>
+<li>Integração com sistemas e fluxos: 26% do investimento total <a href="https://www.waxi.com.br/relatorio-custos-ia">[1]</a>.</li>
+<li>Tratamento de dados e adequação à LGPD: 16% do orçamento <a href="https://www.waxi.com.br/relatorio-custos-ia">[1]</a>.</li>
+<li>Capacitação das equipes e adoção: 10% dos recursos <a href="https://www.waxi.com.br/relatorio-custos-ia">[1]</a>.</li>
+<li>Operação humana contínua e supervisão: 42% de todo o gasto do primeiro ano <a href="https://www.waxi.com.br/relatorio-custos-ia">[1]</a>.</li>
+</ul>
+<p>Somando integração, dados, capacitação e operação humana contínua, 94% do custo total não têm relação com o preço do token. Nos cenários mais leves mapeados pela Waxi, a fatia do modelo encolhe ainda mais, caindo para 0,1% em um agente de atendimento com 1.000 conversas mensais e para 0,8% em fluxos de pré-vendas SDR <a href="https://www.waxi.com.br/relatorio-custos-ia">[1]</a>.</p>
+<p>Os dados do guia de implementação da mesma consultoria confirmam que o gargalo está na operação e na integração, não na nuvem <a href="https://www.waxi.com.br/blog/quanto-custa-implementar-ia-empresa">[2]</a>. No mercado brasileiro em 2026, um diagnóstico sério custa entre R$ 10 mil e R$ 40 mil, o primeiro caso de uso integrado exige entre R$ 30 mil e R$ 120 mil e a operação assistida demanda de R$ 5 mil a R$ 20 mil mensais <a href="https://www.waxi.com.br/blog/quanto-custa-implementar-ia-empresa">[2]</a>. Ao comparar rotas de execução para o mesmo volume de 3.000 conversas por mês, o custo anual vai de R$ 25 mil a R$ 79 mil em ferramentas prontas, de R$ 111 mil a R$ 223 mil com consultoria especializada e salta para a faixa de R$ 700 mil a R$ 1,07 milhão quando a empresa monta uma equipe interna dedicada <a href="https://www.waxi.com.br/blog/quanto-custa-implementar-ia-empresa">[2]</a>.</p>
+<figure class="article-editorial-figure landscape">
+  <img src="../../../assets/diagrams/ai-tco-human-layer-vs-ip-moat-pt.png" alt="Diagrama comparando a estrutura de custos de um agente corporativo onde tokens consomem 2% e a camada humana e de integração consome 94%, deslocando a propriedade intelectual para a ontologia operacional" loading="lazy">
+  <figcaption class="editorial-caption">Decomposição do custo real em produção: quando tokens caem a 2% e código CRUD vira commodity, os 94% humanos definem onde reside a propriedade intelectual defensável.</figcaption>
+</figure>
+
+<p>A tabela abaixo resume essa inversão econômica usando o orçamento de referência da Waxi Brasil e cruza cada linha com o nível de proteção competitiva que ela entrega à empresa <a href="https://www.waxi.com.br/relatorio-custos-ia">[1]</a>.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Camada do projeto</th>
+<th style="text-align: left;">Participação no primeiro ano</th>
+<th style="text-align: left;">Referência no caso base de R$ 115.200</th>
+<th style="text-align: left;">Poder como fosso competitivo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Tokens e modelos de IA</td>
+<td style="text-align: left;">2% no CRM, 0,1% no atendimento leve, 0,8% em SDR</td>
+<td style="text-align: left;">R$ 2.400 ao ano</td>
+<td style="text-align: left;">Nulo, sofre deflação trimestral severa</td>
+</tr>
+<tr>
+<td style="text-align: left;">Infraestrutura de nuvem</td>
+<td style="text-align: left;">4% do orçamento total</td>
+<td style="text-align: left;">R$ 4.800 ao ano</td>
+<td style="text-align: left;">Baixo, facilmente replicado por rivais</td>
+</tr>
+<tr>
+<td style="text-align: left;">Integração ao legado</td>
+<td style="text-align: left;">26% do projeto</td>
+<td style="text-align: left;">Conectores de CRM, ERP e regras vivas</td>
+<td style="text-align: left;">Alto, exige domínio dos fluxos reais</td>
+</tr>
+<tr>
+<td style="text-align: left;">Dados e conformidade LGPD</td>
+<td style="text-align: left;">16% do projeto</td>
+<td style="text-align: left;">Limpeza de base, trilhas e permissões</td>
+<td style="text-align: left;">Alto, transforma lixo relacional em ontologia</td>
+</tr>
+<tr>
+<td style="text-align: left;">Capacitação de equipes</td>
+<td style="text-align: left;">10% do projeto</td>
+<td style="text-align: left;">Treinamento e redesenho da rotina</td>
+<td style="text-align: left;">Médio para alto, destrava uso recorrente</td>
+</tr>
+<tr>
+<td style="text-align: left;">Operação humana contínua</td>
+<td style="text-align: left;">42% do projeto</td>
+<td style="text-align: left;">Curadoria, revisão de exceções e auditoria</td>
+<td style="text-align: left;">Crítico, sustenta qualidade na produção</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<blockquote>
+<p><strong>[Agentes] x [a Gente]</strong> — Fora do hype, discutimos como Agentic AI multiplica e alavanca a capacidade laboral humana. Análises quinzenais publicadas na newsletter de Hugo S. Nascimento no LinkedIn com mais de 1.600 assinantes. <a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7397999984089935872">Acompanhar no LinkedIn ↗</a></p>
+</blockquote>
+<h2 id="por-que-95-dos-pilotos-nao-chegam-na-dre">Por que 95% dos pilotos não chegam na DRE</h2>
+<p>Essa proporção de 94% contra 2% explica por que tantos projetos morrem no <a href="/blog/pt/post/cemiterio-de-pocs/">Cemitério de PoCs</a>.</p>
+<p>Empresas aprovam protótipos medindo apenas a assinatura de um modelo de linguagem e ignoram o custo de engenharia de dados, segurança e operação contínua. Quando a conta real aparece na segunda-feira, o projeto trava. Um levantamento da S&amp;P Global Market Intelligence com mais de mil empresas da América do Norte e da Europa mostrou que a fatia de companhias abandonando a maioria de suas iniciativas de IA saltou de 17% em 2024 para 42% em 2025, com 46% das provas de conceito descartadas antes de entrar em produção por conta de custos imprevistos, privacidade de dados e riscos de segurança <a href="https://www.cybersecuritydive.com/news/AI-project-fail-data-SPGlobal/742768">[3]</a>.</p>
+<p>O estudo <em>The GenAI Divide</em>, conduzido pela iniciativa MIT NANDA após analisar 300 implantações públicas e entrevistar 150 executivos e 350 profissionais, chegou ao número mais duro do mercado: 95% dos pilotos corporativos de IA generativa não geram impacto mensurável no resultado financeiro da DRE <a href="https://www.fortune.com/2025/08/18/mit-report-95-percent-generative-ai-pilots-at-companies-failing-cfo">[4]</a>. A causa raiz não é a inteligência do modelo, e sim a falha de integração aos fluxos reais de trabalho, tanto que projetos conduzidos por parcerias especializadas alcançam cerca de 67% de taxa de sucesso, contra um terço disso nas construções internas isoladas <a href="https://www.fortune.com/2025/08/18/mit-report-95-percent-generative-ai-pilots-at-companies-failing-cfo">[4]</a>.</p>
+<p>Os dados globais do Boston Consulting Group reforçam o mesmo ponto. A pesquisa AI Radar com mais de 1.800 executivos mostrou que apenas um quarto das organizações extrai valor real de suas iniciativas <a href="https://www.bcg.com/publications/2025/closing-the-ai-impact-gap">[5]</a>. O grupo que captura retorno 2,1 vezes maior que a concorrência segue a regra 10-20-70: aloca 10% do esforço em algoritmos, 20% em dados e tecnologia e 70% em pessoas, processos e transformação cultural, concentrando apostas em uma média enxuta de 3,5 casos de uso prioritários <a href="https://www.bcg.com/publications/2025/closing-the-ai-impact-gap">[5]</a>.</p>
+<hr />
+<h2 id="onde-mora-a-nova-propriedade-intelectual-defensavel">Onde mora a nova propriedade intelectual defensável</h2>
+<p>Juntando esses dois lados, a estratégia para quem compra ou constrói software fica direta.</p>
+<p>Se um agente de código clona uma tela SaaS em três dias por US$ 260 <a href="https://www.leerob.com/agents">[12]</a> e o custo da inferência cai pela metade a cada trimestre <a href="https://epoch.ai/publications/the-plunging-price-of-thought">[6]</a>, esconder lógica simples atrás de licenças por usuário não protege nenhuma empresa. Ao mesmo tempo, o fato de o token custar 2% do projeto não torna a implantação barata nem automática <a href="https://www.waxi.com.br/relatorio-custos-ia">[1]</a>. Pelo contrário, o dinheiro e o fosso competitivo migraram exatamente para a camada de 94% que um concorrente não consegue copiar com um prompt de fim de semana.</p>
+<p>Na prática de engenharia na hsnlabs, essa proteção competitiva se apoia em três frentes:</p>
+<ol>
+<li><strong>Ontologia operacional do negócio:</strong> mapear entidades reais, invariantes contábeis, exceções fiscais, regras de alçada e significados semânticos da operação em contratos explícitos, como detalhamos em <a href="/blog/pt/post/o-que-e-uma-ontologia-para-agentes-ia/">o que é uma ontologia para agentes de IA</a>. Sem ontologia, modelos chutam chaves estrangeiras e corrompem dados de clientes.</li>
+<li><strong>Integração profunda no legado:</strong> acoplar agentes por meio de APIs tipadas, servidores MCP e máquinas de estado determinísticas a sistemas transacionais antigos como ERPs e CRMs, superando as limitações apontadas em <a href="/blog/pt/post/por-que-rag-falha-em-erp/">por que RAG tradicional falha em ERPs financeiros</a> e atendendo às exigências de auditoria e LGPD.</li>
+<li><strong>Supervisão humana contínua:</strong> manter operadores treinados no papel de gerentes de agentes, responsáveis por revisar exceções de risco, calibrar avaliações de qualidade e sustentar os 42% de operação assistida que seguram a qualidade na DRE.</li>
+</ol>
+<pre class="mermaid"><code>flowchart LR
+    A["Código CRUD e Inferência&lt;br&gt;Tendência a Commodity"] --&gt; B["Tokens a 2% e Infra a 4%&lt;br&gt;Barreira Técnica Zerada"]
+    C["Ontologia Operacional&lt;br&gt;Regras e Semântica do Negócio"] --&gt; D["94% do Custo Real&lt;br&gt;Integração, LGPD e Supervisão"]
+    E["Legado ERP e CRM&lt;br&gt;Dados Sujos e Exceções"] --&gt; D
+    D --&gt; F["Fosso Competitivo Defensável&lt;br&gt;Execução Auditada na DRE"]
+    B -.-&gt; F</code></pre>
+<p>Para quem lidera uma empresa tradicional, a lição de orçamento é direta: pare de negociar projetos de IA olhando para o centavo do token e exija escopo fechado para os 94% de integração, saneamento de dados e operação assistida antes de assinar qualquer prova de conceito. Para quem constrói produtos de software, aceite que formulários e APIs genéricas perderam valor e construa sua defesa na ontologia viva do cliente, onde as regras reais da operação transformam modelos baratos em entrega auditável.</p>
+<hr />
+<h2 id="referencias">Referências</h2>
+<ol>
+<li><a href="https://www.waxi.com.br/relatorio-custos-ia">Quanto custa colocar agentes de IA em operação: Relatório Waxi, Edição Setembro de 2026</a>, Daniel Silvestre, Waxi Brasil, setembro de 2026.</li>
+<li><a href="https://www.waxi.com.br/blog/quanto-custa-implementar-ia-empresa">Quanto custa implementar IA na empresa em 2026?</a>, Waxi Brasil, novembro de 2026.</li>
+<li><a href="https://www.cybersecuritydive.com/news/AI-project-fail-data-SPGlobal/742768">AI project failure rates are on the rise: report, S&amp;P Global Market Intelligence 2025 Survey</a>, Lindsey Wilkinson, Cybersecurity Dive, março de 2025.</li>
+<li><a href="https://www.fortune.com/2025/08/18/mit-report-95-percent-generative-ai-pilots-at-companies-failing-cfo">MIT report: 95% of generative AI pilots at companies are failing, MIT NANDA The GenAI Divide</a>, Sheryl Estrada, Fortune, agosto de 2025.</li>
+<li><a href="https://www.bcg.com/publications/2025/closing-the-ai-impact-gap">From Potential to Profit: Closing the AI Impact Gap, BCG 10-20-70 Rule</a>, Boston Consulting Group, 2025.</li>
+<li><a href="https://epoch.ai/publications/the-plunging-price-of-thought">The plunging price of thought</a>, Luke Emberson e David Roodman, Epoch AI, setembro de 2026.</li>
+<li><a href="https://a16z.com/llmflation-llm-inference-cost">Welcome to LLMflation: LLM inference cost is going down fast</a>, Guido Appenzeller, Andreessen Horowitz, novembro de 2024.</li>
+<li><a href="https://www.bishoprockcap.com/assets/library/bill-gurley/December%202024%20Satya%20Nadella%20%20BG2%20w%20Bill%20Gurley%20&%20Brad%20Gerstner%20%28transcript%29">Satya Nadella on Business Applications &amp; CRUD Databases, BG2 Podcast Transcript</a>, Bill Gurley e Brad Gerstner, dezembro de 2024.</li>
+<li><a href="https://www.sequoiacap.com/article/services-the-new-software">Services: The New Software</a>, Julien Bek, Sequoia Capital, março de 2026.</li>
+<li><a href="https://techcrunch.com/2026/03/01/saas-in-saas-out-heres-whats-driving-the-saaspocalypse">SaaS in, SaaS out: Here's what's driving the SaaSpocalypse</a>, TechCrunch, março de 2026.</li>
+<li><a href="https://www.deeplearning.ai/the-batch/claude-cowork-plugins-trigger-a-saas-stock-selloff-but-partnerships-lead-to-slight-rebound">Claude Cowork Plugins Trigger a SaaS Stock Selloff, but Partnerships Lead to Slight Rebound</a>, DeepLearning.AI The Batch, fevereiro de 2026.</li>
+<li><a href="https://www.leerob.com/agents">Coding Agents &amp; Complexity Budgets: Cursor Replacing Headless CMS in 3 Days</a>, Lee Robinson, dezembro de 2025.</li>
+<li><a href="https://www.cxtoday.com/crm/klarna-didnt-replace-salesforce-it-replaced-them-with-alternative-saas-apps">Klarna Didn't Replace Salesforce &amp; Workday with AI; It Replaced Them with Alternative SaaS Apps</a>, CX Today, 2024.</li>
+</ol>
+<hr />
+
+<aside class="hsn-canvas-banner" aria-label="The Agentic Canvas">
+  <div class="hsn-canvas-banner-copy">
+    <h3 class="hsn-canvas-banner-title">Mapeie seu próximo agente antes da primeira linha de código</h3>
+    <p class="hsn-canvas-banner-desc">Estruture ontologia operacional, limites de autonomia e retorno na DRE em dez blocos no The Agentic Canvas™ direto no navegador.</p>
+    <a href="https://hsnlabs.ai/canvas/" class="hsn-canvas-banner-cta" data-canvas-cta="banner_modelo_1" data-article-slug="custo-humano-ia-tokens-e-fim-propriedade-intelectual-software" data-page-lang="pt-BR">Abrir The Agentic Canvas™ →</a>
+  </div>
+  <div class="hsn-canvas-banner-thumb">
+    <img src="../../../assets/diagrams/canvas_processos_thumb.png" alt="The Agentic Canvas" loading="lazy">
+  </div>
+</aside>
+<h2 id="artigos-relacionados">Artigos relacionados</h2>
+<ul>
+<li><a href="/blog/pt/post/o-que-e-uma-ontologia-para-agentes-ia/">O Que É uma Ontologia para Agentes de IA? O Guia Definitivo</a></li>
+<li><a href="/blog/pt/post/cemiterio-de-pocs/">Por Que Agentes Falham: O Cemitério de PoCs</a></li>
+<li><a href="/blog/pt/post/comprar-ou-construir-crm-vendas-b2b/">CRM de Vendas B2B: Comprar Salesforce, Adaptar Twenty ou Construir com Agentes</a></li>
+<li><a href="/blog/pt/post/fim-licenciamento-por-usuario-saas-2027/">O fim da cobrança por usuário no SaaS: quando a IA assume a interface em 2027</a></li>
+<li><a href="/blog/pt/post/por-que-rag-falha-em-erp/">Por Que RAG Tradicional Falha em ERPs Financeiros</a></li>
+</ul>
+<hr />
+<p><em>Artigo publicado originalmente em <a href="https://hsnlabs.ai/blog/pt/post/custo-humano-ia-tokens-e-fim-propriedade-intelectual-software/">hsnlabs</a>. Autor: <a href="https://hsnlabs.ai">Hugo S. Nascimento</a>.</em></p>
+<link rel="alternate" hreflang="en" href="https://hsnlabs.ai/blog/post/why-tokens-cost-two-percent-and-software-ip-collapses/">
+<link rel="alternate" hreflang="x-default" href="https://hsnlabs.ai/blog/post/why-tokens-cost-two-percent-and-software-ip-collapses/">
+<link rel="alternate" hreflang="pt-BR" href="https://hsnlabs.ai/blog/pt/post/custo-humano-ia-tokens-e-fim-propriedade-intelectual-software/">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Custo humano da IA, tokens a 2% e o fim da propriedade intelectual em software",
+  "url": "https://hsnlabs.ai/blog/pt/post/custo-humano-ia-tokens-e-fim-propriedade-intelectual-software/",
+  "description": "Quando tokens custam 2% do projeto e código CRUD vira commodity, 94% da conta da IA fica no fator humano e o fosso migra para a ontologia operacional.",
+  "inLanguage": "pt-BR",
+  "image": [
+    "https://hsnlabs.ai/blog/assets/images/posts/why-tokens-cost-two-percent-and-software-ip-collapses/cover.webp"
+  ],
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://hsnlabs.ai/blog/pt/post/custo-humano-ia-tokens-e-fim-propriedade-intelectual-software/"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "Hugo S. Nascimento",
+    "url": "https://hsnlabs.ai",
+    "jobTitle": "Founder & CPTO"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "hsnlabs",
+    "url": "https://hsnlabs.ai",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://hsnlabs.ai/assets/brand/lockups/hsnlabs-lockup-horizontal-light.png"
+    }
+  },
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-22",
+  "articleSection": "Why Agents Fail",
+  "keywords": "why-agents-fail, tco-ia, propriedade-intelectual, ontologia, enterprise-ai"
+}
+</script>
+
+        </div>
+
+        
+        <!-- Founder Callout Component -->
+        <div class="founder-callout-card">
+            <div style="display: flex; align-items: center; gap: 14px; flex-shrink: 0;">
+                <div class="founder-callout-avatar" data-initial-index="0">
+                    <img src="https://hsnlabs.ai/assets/images/author/pool/hugo_01.jpg" alt="Hugo S. Nascimento" width="52" height="52" class="founder-avatar-img" />
+                </div>
+                <div>
+                    
+                    <div class="founder-callout-label">Tem um projeto em mente?</div>
+                    <div class="founder-callout-name">Compartilhe com Hugo, CPTO</div>
+                    
+                </div>
+            </div>
+
+            <div class="founder-cred-group">
+                
+                <a href="https://hsnlabs.ai/langchain/" class="founder-cred-item" title="LangChain & LangGraph Production">
+                    <img src="https://hsnlabs.ai/assets/brand/langchain/lc-lockup-black.svg" alt="LangChain" class="founder-cred-logo">
+                    <span class="founder-cred-sub">Especialista <span class="founder-cred-arrow">↗</span></span>
+                </a>
+                <a href="https://hsnlabs.ai/snowflake/" class="founder-cred-item" title="Snowflake AI Data Cloud Partner">
+                    <img src="https://hsnlabs.ai/assets/brand/snowflake/snowflake-lockup-blue.svg" alt="Snowflake" class="founder-cred-logo">
+                    <span class="founder-cred-sub">Parceiro <span class="founder-cred-arrow">↗</span></span>
+                </a>
+                <a href="https://hsnlabs.ai/databricks/" class="founder-cred-item" title="Databricks Lakehouse &amp; Mosaic AI Partner">
+                    <img src="https://hsnlabs.ai/assets/brand/databricks/databricks-lockup-color.svg" alt="Databricks" class="founder-cred-logo">
+                    <span class="founder-cred-sub">Parceiro <span class="founder-cred-arrow">↗</span></span>
+                </a>
+                
+            </div>
+
+            
+            <a href="https://hsnlabs.ai/#contact" class="founder-callout-btn" style="white-space: nowrap; flex-shrink: 0;">
+                Iniciar Conversa
+            </a>
+            
+        </div>
+
+        <div class="article-footer-nav">
+            
+            <a href="../../" class="btn btn-outline article-nav-return-btn">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="19" y1="12" x2="5" y2="12"></line>
+                    <polyline points="12 19 5 12 12 5"></polyline>
+                </svg>
+                Voltar para Todos os Posts
+            </a>
+            <a href="https://hsnlabs.ai/bootcamp/" class="btn btn-primary article-nav-cta-btn">
+                Conhecer o Agentic Bootcamp™ →
+            </a>
+            
+        </div>
+        
+    </article>
+
+    
+</section>
+<!-- endblock -->
+                    </div>
+                </div>
+            </div>
+            
+        </main>
+
+        
+        <!-- block preview -->
+<!-- endblock -->
+        
+
+        
+        <!-- block footer -->
+<footer class="site-footer" id="component-footer">
+  <div class="container footer-container">
+    
+    <!-- Editorial & SEO Sitemap Grid -->
+    <div class="footer-seo-grid">
+      
+      
+      <!-- Brand & Positioning Column (PT) -->
+      <div class="footer-seo-col brand-col">
+        <a href="https://hsnlabs.ai/" class="footer-brand-link" title="hsnlabs">
+          <img src="../../../assets/brand/lockups/hsnlabs-lockup-horizontal-light.png" alt="hsnlabs" class="footer-brand-logo">
+        </a>
+        <p class="footer-brand-tagline">
+          A hsnlabs acelera empresas de rápido crescimento na adoção de Agentic AI sem amadorismo, lançando agentes em produção desde 2023.
+        </p>
+        <p class="footer-brand-meta">
+          Boutique de Adoção de Agentic AI<br>
+          São Paulo, Brasil · Rua Pais Leme, 215, Pinheiros<br>
+          <a href="mailto:hugo@hsnlabs.ai" class="footer-link-subtle">hugo@hsnlabs.ai</a>
+        </p>
+        <div class="footer-badges-row">
+          <a href="../../../feed_rss_created.xml" class="footer-rss-chip" target="_blank" rel="noopener">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" style="display:inline-block;vertical-align:-1px;margin-right:4px;"><path d="M6.18 15.64a2.18 2.18 0 0 1 2.18 2.18C8.36 19 7.38 20 6.18 20C5 20 4 19 4 17.82a2.18 2.18 0 0 1 2.18-2.18M4 4.44A15.56 15.56 0 0 1 19.56 20h-2.83A12.73 12.73 0 0 0 4 7.27V4.44m0 5.66a9.9 9.9 0 0 1 9.9 9.9h-2.83A7.07 7.07 0 0 0 4 12.93V10.1z"/></svg>RSS Feed 2.0
+          </a>
+          <a href="../../../llms.txt" class="footer-llms-chip">llms.txt para LLMs e Agentes</a>
+        </div>
+      </div>
+
+      <!-- Pillar 1: Why Agents Fail (PT) -->
+      <div class="footer-seo-col">
+        <div class="footer-col-header">Por Que Agentes Falham</div>
+        <ul class="footer-link-list">
+          <li><a href="../o-que-e-uma-ontologia-para-agentes-ia/">O Que É uma Ontologia para Agentes de IA</a></li>
+          <li><a href="../cemiterio-de-pocs/">O Cemitério de PoCs Enterprise</a></li>
+          <li><a href="../deriva-de-integracao/">Deriva de Integração em Produção</a></li>
+          <li><a href="../por-que-rag-falha-em-erp/">Por Que RAG Falha em ERPs Financeiros</a></li>
+          <li><a href="../falacia-llm-como-juiz/">A Falácia do LLM como Juiz no Setor Bancário</a></li>
+        </ul>
+      </div>
+
+      <!-- Pillar 2: Agentic AI (PT) -->
+      <div class="footer-seo-col">
+        <div class="footer-col-header">Agentic AI</div>
+        <ul class="footer-link-list">
+          <li><a href="../como-construir-ontologia-enterprise-do-zero/">Como Construir uma Ontologia Enterprise do Zero</a></li>
+          <li><a href="../isolamento-perimetro-mcp-contratos-dados/">Isolamento de Perímetro e MCP</a></li>
+          <li><a href="../sistemas-legados-motor-execucao/">Sistemas Legados como Motor de Execução</a></li>
+          <li><a href="../estudo-caso-latam-airlines/">LATAM Airlines: Motor de Margem a 3%</a></li>
+          <li><a href="../agentes-ilimitados-maquinas-estados-finitos/">Máquinas de Estados vs Loops de API</a></li>
+          <li><a href="../arquitetura-agentes-databricks-lakehouse-unity-catalog-langgraph/">Databricks Lakehouse e LangGraph</a></li>
+          <li><a href="https://hsnlabs.ai/canvas/" target="_blank" rel="noopener">The Agentic Canvas™ ↗</a></li>
+        </ul>
+      </div>
+
+      <!-- Pillar 3: Future of Work (PT) -->
+      <div class="footer-seo-col">
+        <div class="footer-col-header">Futuro do Trabalho</div>
+        <ul class="footer-link-list">
+          <li><a href="../matriz-substituicao-bpo/">Matriz de Substituição de BPO</a></li>
+          <li><a href="../guarda-do-balanco-extincao-bpo/">Extinção do BPO de Recursos Humanos</a></li>
+          <li><a href="../colapso-rpa-legado/">O Colapso do RPA Legado</a></li>
+          <li><a href="../playbook-c-suite-protecao-margem/">O Playbook de Transicao da Diretoria</a></li>
+          <li><a href="../custo-ia-ilimitada-ti-legada/">O Custo da IA Ilimitada na TI Legada</a></li>
+          <li><a href="../manifesto/">Por Que Construí a hsnlabs</a></li>
+          <li style="margin-top: 14px; padding-top: 10px; border-top: 1px solid var(--hairline);">
+            <div style="font-size: 11px; font-family: var(--font-mono); color: var(--cyan-text); text-transform: uppercase; margin-bottom: 6px;">Newsletter</div>
+            <div style="display: flex; gap: 10px; align-items: center; justify-content: space-between; flex-wrap: wrap;">
+              <div style="display: flex; gap: 10px; align-items: center; min-width: 145px; flex: 1 1 auto;">
+                <img src="../../../assets/brand/newsletter/agentes-x-gente.png" alt="[Agentes] x [a Gente]" style="width: 36px; height: 36px; border: 1.25px solid #14181F; flex-shrink: 0; display: block; border-radius: 6px;">
+                <div style="min-width: 0;">
+                  <div style="font-weight: 600; font-size: 13px; color: var(--ink); line-height: 1.2;">[Agentes] x [a Gente]</div>
+                  <div style="font-size: 10.5px; color: var(--muted); margin-top: 2px;">1.600+ assinantes</div>
+                </div>
+              </div>
+              <a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7397999984089935872" target="_blank" rel="noopener" aria-label="Assinar [Agentes] x [a Gente] no LinkedIn" class="footer-li-btn" style="background: #ffffff; border: 1.25px solid #14181F; color: #14181F; padding: 5px 10px; font-size: 11px; font-weight: 600; border-radius: 8px; text-decoration: none; display: inline-flex; align-items: center; gap: 5px; flex-shrink: 0; transition: background-color 0.15s ease;">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="#0A66C2" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+                <span>LinkedIn</span>
+              </a>
+            </div>
+            <div style="font-size: 10.5px; color: var(--muted); margin-top: 6px; line-height: 1.35;">
+              Fora do hype, discutimos como Agentic AI multiplica e alavanca a capacidade laboral humana.
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      
+
+    </div>
+
+    <!-- Minimalist Bottom Line -->
+    <div class="footer-bottom-bar">
+      <div class="footer-bottom-copy">
+        
+        2026 hsnlabs. Adoção de Agentic AI.
+        
+      </div>
+      <div class="footer-bottom-nav">
+        <a href="https://github.com/hsnlabs-ai" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/company/hsnlabs" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://x.com/hsnlabs" target="_blank" rel="noopener">X</a>
+        <a href="../../../feed_rss_created.xml">RSS Feed</a>
+        <a href="../../../feed_json_created.json">JSON Feed</a>
+        <a href="../../../sitemap.xml">Sitemap</a>
+        
+        <a href="https://hsnlabs.ai/canvas/">The Agentic Canvas™</a>
+        <a href="https://hsnlabs.ai/bootcamp/">Bootcamp</a>
+        <a href="https://hsnlabs.ai/advisory/">Advisory</a>
+        <a href="https://hsnlabs.ai/langchain/">LangChain</a>
+        <a href="https://hsnlabs.ai/snowflake/">Snowflake</a>
+        <a href="https://hsnlabs.ai/databricks/">Databricks</a>
+        <a href="https://hsnlabs.ai/braintrust/">Braintrust</a>
+        <a href="https://hsnlabs.ai/privacy-policy/">Política de Privacidade</a>
+        <a href="https://hsnlabs.ai/modern-slavery-statement/">Conformidade</a>
+        
+      </div>
+    </div>
+
+  </div>
+</footer>
+<!-- endblock -->
+        
+    </div>
+    <script src="../../../assets/js/jquery-3.3.1.slim.min.js"></script>
+    <script src="../../../assets/js/bootstrap.bundle.min.js"></script>
+    <script src="../../../assets/js/main.min.js"></script>
+    <script src="../../../assets/js/pagination.js" defer></script>
+    <script src="../../../assets/js/relative_dates.js" defer></script>
+    <script src="../../../assets/js/mermaid_init.js" defer></script>
+    <script src="../../../assets/js/founder-rotation.js" defer></script>
+    <script src="../../../assets/js/canvas_cta_tracking.js" defer></script>
+    <script src="../../../search/main.js" defer></script>
+
+</body>
+
+</html>

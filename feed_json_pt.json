@@ -53,6 +53,29 @@
       ]
     },
     {
+      "id": "https://hsnlabs.ai/blog/pt/post/agents-vs-criptografia-pos-quantica-auditoria-cbom/",
+      "url": "https://hsnlabs.ai/blog/pt/post/agents-vs-criptografia-pos-quantica-auditoria-cbom/",
+      "title": "Agents vs. criptografia pós-quântica: auditoria de código legado com CBOM",
+      "summary": "Como agentes em modo somente leitura auditam código legado com CycloneDX CBOM para mapear chaves vulneráveis antes dos prazos pós-quânticos.",
+      "image": "https://hsnlabs.ai/blog/assets/images/posts/agents-vs-post-quantum-cryptography-cbom-auditing/cover.webp",
+      "date_published": "2026-12-02T00:00:00+00:00",
+      "language": "pt-BR",
+      "tags": [
+        "Agentic AI",
+        "agentic-ai",
+        "criptografia-pos-quantica",
+        "cbom",
+        "auditoria-codigo",
+        "enterprise-ai"
+      ],
+      "authors": [
+        {
+          "name": "Hugo S. Nascimento",
+          "url": "https://hsnlabs.ai"
+        }
+      ]
+    },
+    {
       "id": "https://hsnlabs.ai/blog/pt/post/agentes-profissoes-reguladas-oab-cfm-crea-lastro-cpf/",
       "url": "https://hsnlabs.ai/blog/pt/post/agentes-profissoes-reguladas-oab-cfm-crea-lastro-cpf/",
       "title": "Agentes em profissões reguladas: por que OAB, CFM e Crea exigem lastro no CPF",
@@ -98,6 +121,29 @@
       ]
     },
     {
+      "id": "https://hsnlabs.ai/blog/pt/post/por-que-agentes-de-compras-travaram-na-black-friday-2026/",
+      "url": "https://hsnlabs.ai/blog/pt/post/por-que-agentes-de-compras-travaram-na-black-friday-2026/",
+      "title": "Por que agentes de compras travaram na Black Friday 2026 e o bloqueio anti-bot",
+      "summary": "Na Black Friday 2026, bloqueios anti-bot e telas web travaram agentes de compras. Veja os dados reais e por que contratos ACP, UCP e MCP resolvem o gargalo.",
+      "image": "https://hsnlabs.ai/blog/assets/images/posts/why-shopping-agents-failed-black-friday-2026/cover.webp",
+      "date_published": "2026-11-28T00:00:00+00:00",
+      "language": "pt-BR",
+      "tags": [
+        "Why Agents Fail",
+        "why-agents-fail",
+        "comercio-agentico",
+        "mcp",
+        "agentes-navegacao",
+        "enterprise-ai"
+      ],
+      "authors": [
+        {
+          "name": "Hugo S. Nascimento",
+          "url": "https://hsnlabs.ai"
+        }
+      ]
+    },
+    {
       "id": "https://hsnlabs.ai/blog/pt/post/fim-licenciamento-por-usuario-saas-2027/",
       "url": "https://hsnlabs.ai/blog/pt/post/fim-licenciamento-por-usuario-saas-2027/",
       "title": "O fim da cobrança por usuário no SaaS: quando a IA assume a interface em 2027",
@@ -112,6 +158,29 @@
         "economics",
         "ai-agents",
         "pricing"
+      ],
+      "authors": [
+        {
+          "name": "Hugo S. Nascimento",
+          "url": "https://hsnlabs.ai"
+        }
+      ]
+    },
+    {
+      "id": "https://hsnlabs.ai/blog/pt/post/custo-humano-ia-tokens-e-fim-propriedade-intelectual-software/",
+      "url": "https://hsnlabs.ai/blog/pt/post/custo-humano-ia-tokens-e-fim-propriedade-intelectual-software/",
+      "title": "Custo humano da IA, tokens a 2% e o fim da propriedade intelectual em software",
+      "summary": "Quando tokens custam 2% do projeto e código CRUD vira commodity, 94% da conta da IA fica no fator humano e o fosso migra para a ontologia operacional.",
+      "image": "https://hsnlabs.ai/blog/assets/images/posts/why-tokens-cost-two-percent-and-software-ip-collapses/cover.webp",
+      "date_published": "2026-11-22T00:00:00+00:00",
+      "language": "pt-BR",
+      "tags": [
+        "Why Agents Fail",
+        "why-agents-fail",
+        "tco-ia",
+        "propriedade-intelectual",
+        "ontologia",
+        "enterprise-ai"
       ],
       "authors": [
         {

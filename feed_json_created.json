@@ -57,6 +57,28 @@
             ]
         },
         {
+            "id": "https://hsnlabs.ai/blog/post/agents-vs-post-quantum-cryptography-cbom-auditing/",
+            "url": "https://hsnlabs.ai/blog/post/agents-vs-post-quantum-cryptography-cbom-auditing/",
+            "title": "Agents vs. Post-Quantum Cryptography: Auditing Legacy Codebases with CBOM",
+            "content_html": "How engineering teams deploy read-only discovery agents, OWASP CycloneDX CBOM, and HITL gates to audit legacy codebases for post-quantum migration.",
+            "image": "https://hsnlabs.ai/blog/assets/images/posts/agents-vs-post-quantum-cryptography-cbom-auditing/cover.webp",
+            "date_modified": "2026-12-02T00:00:00+00:00",
+            "date_published": "2026-12-02T00:00:00+00:00",
+            "authors": [
+                {
+                    "name": "Hugo S. Nascimento"
+                }
+            ],
+            "tags": [
+                "Agentic AI",
+                "agentic-ai",
+                "cbom",
+                "code-auditing",
+                "enterprise-ai",
+                "post-quantum-cryptography"
+            ]
+        },
+        {
             "id": "https://hsnlabs.ai/blog/post/regulated-professions-ai-agents-council-accountability/",
             "url": "https://hsnlabs.ai/blog/post/regulated-professions-ai-agents-council-accountability/",
             "title": "AI in Regulated Professions: Why Licensing Boards Demand Named Liability",
@@ -100,6 +122,28 @@
             ]
         },
         {
+            "id": "https://hsnlabs.ai/blog/post/why-shopping-agents-failed-black-friday-2026/",
+            "url": "https://hsnlabs.ai/blog/post/why-shopping-agents-failed-black-friday-2026/",
+            "title": "Why Shopping Agents Failed Black Friday 2026: 43% Error Rate and Bot Blocks",
+            "content_html": "Black Friday 2026 exposed why browser agents fail\u201449% bot blocks and 42.8% errors\u2014and why production AI needs typed ACP, UCP, and MCP contracts.",
+            "image": "https://hsnlabs.ai/blog/assets/images/posts/why-shopping-agents-failed-black-friday-2026/cover.webp",
+            "date_modified": "2026-11-28T00:00:00+00:00",
+            "date_published": "2026-11-28T00:00:00+00:00",
+            "authors": [
+                {
+                    "name": "Hugo S. Nascimento"
+                }
+            ],
+            "tags": [
+                "Why Agents Fail",
+                "agentic-commerce",
+                "browser-agents",
+                "enterprise-ai",
+                "mcp",
+                "why-agents-fail"
+            ]
+        },
+        {
             "id": "https://hsnlabs.ai/blog/post/end-of-saas-per-seat-pricing-2027/",
             "url": "https://hsnlabs.ai/blog/post/end-of-saas-per-seat-pricing-2027/",
             "title": "The End of Per-Seat SaaS: When Agents Take Over the Interface in 2027",
@@ -119,6 +163,28 @@
                 "future-of-work",
                 "saas-pricing",
                 "unit-economics"
+            ]
+        },
+        {
+            "id": "https://hsnlabs.ai/blog/post/why-tokens-cost-two-percent-and-software-ip-collapses/",
+            "url": "https://hsnlabs.ai/blog/post/why-tokens-cost-two-percent-and-software-ip-collapses/",
+            "title": "Why Tokens Are 2% of AI Cost While Software IP Collapses",
+            "content_html": "Token prices fell 725x, yet 94% of enterprise AI TCO sits in integration, data, and human ops as generic SaaS IP commoditizes.",
+            "image": "https://hsnlabs.ai/blog/assets/images/posts/why-tokens-cost-two-percent-and-software-ip-collapses/cover.webp",
+            "date_modified": "2026-11-22T00:00:00+00:00",
+            "date_published": "2026-11-22T00:00:00+00:00",
+            "authors": [
+                {
+                    "name": "Hugo S. Nascimento"
+                }
+            ],
+            "tags": [
+                "Why Agents Fail",
+                "ai-tco",
+                "enterprise-ai",
+                "ontology",
+                "software-ip",
+                "why-agents-fail"
             ]
         },
         {
@@ -382,70 +448,6 @@
                 "langgraph",
                 "production",
                 "snowflake"
-            ]
-        },
-        {
-            "id": "https://hsnlabs.ai/blog/post/the-agentic-pilot-canvas-v1-4/",
-            "url": "https://hsnlabs.ai/blog/post/the-agentic-pilot-canvas-v1-4/",
-            "title": "The Agentic Canvas\u2122: The Framework for Enterprise AI Systems That Survive Production",
-            "content_html": "10-block architecture framework for scoping and deploying enterprise AI systems before writing production code. Updated in October 2026.",
-            "image": "https://hsnlabs.ai/blog/assets/images/posts/the-agentic-pilot-canvas-v1-4/cover.webp",
-            "date_modified": "2026-10-07T00:00:00+00:00",
-            "date_published": "2026-10-07T00:00:00+00:00",
-            "authors": [
-                {
-                    "name": "Hugo S. Nascimento"
-                }
-            ],
-            "tags": [
-                "Agentic AI",
-                "architecture",
-                "canvas",
-                "enterprise-agents",
-                "methodology"
-            ]
-        },
-        {
-            "id": "https://hsnlabs.ai/blog/post/buy-versus-build-b2b-enterprise-crm/",
-            "url": "https://hsnlabs.ai/blog/post/buy-versus-build-b2b-enterprise-crm/",
-            "title": "Buy versus Build: B2B Enterprise CRM, Twenty, and Agentic Stacks",
-            "content_html": "Technical and financial analysis comparing Salesforce seats, Twenty CRM, and custom agentic stacks for enterprise engineering leaders.",
-            "image": "https://hsnlabs.ai/blog/assets/images/posts/buy-versus-build-b2b-enterprise-crm/cover.webp",
-            "date_modified": "2026-09-28T00:00:00+00:00",
-            "date_published": "2026-09-28T00:00:00+00:00",
-            "authors": [
-                {
-                    "name": "Hugo S. Nascimento"
-                }
-            ],
-            "tags": [
-                "Future of Work",
-                "architecture",
-                "bpo",
-                "crm",
-                "model-context-protocol",
-                "saas"
-            ]
-        },
-        {
-            "id": "https://hsnlabs.ai/blog/post/cleveland-clinic-case-study-operational-agents/",
-            "url": "https://hsnlabs.ai/blog/post/cleveland-clinic-case-study-operational-agents/",
-            "title": "Case Study: How Cleveland Clinic Scaled Patient Flow Across 6,600 Hospital Beds",
-            "content_html": "Detailed case study on how Cleveland Clinic eliminated spreadsheet bottlenecks and cut bed capacity calculation time by 75% using operational ontologies.",
-            "image": "https://hsnlabs.ai/blog/assets/images/posts/cleveland-clinic-case-study-operational-agents/cover.webp",
-            "date_modified": "2026-09-28T00:00:00+00:00",
-            "date_published": "2026-09-28T00:00:00+00:00",
-            "authors": [
-                {
-                    "name": "Hugo S. Nascimento"
-                }
-            ],
-            "tags": [
-                "Agentic AI",
-                "architecture",
-                "case-studies",
-                "production",
-                "roi"
             ]
         }
     ]
