@@ -7,6 +7,29 @@
   "icon": "https://hsnlabs.ai/blog/assets/brand/symbol/symbol-square-pure-cyan.png",
   "items": [
     {
+      "id": "https://hsnlabs.ai/blog/pt/post/de-usuario-a-gerente-de-agentes-assinatura-no-cpf/",
+      "url": "https://hsnlabs.ai/blog/pt/post/de-usuario-a-gerente-de-agentes-assinatura-no-cpf/",
+      "title": "De usuário a gerente de agentes: todo agente vai ter um CPF assinando por ele",
+      "summary": "Como o profissional de escritório passa de usuário de chat a gerente de agentes às 9h, assumindo risco, bônus e assinatura no CPF com infraestrutura Gov.br.",
+      "image": "https://hsnlabs.ai/blog/assets/images/posts/from-ai-user-to-agent-manager-cpf-accountability/cover.webp",
+      "date_published": "2026-12-04T00:00:00+00:00",
+      "language": "pt-BR",
+      "tags": [
+        "Future of Work",
+        "future-of-work",
+        "ai-governance",
+        "cpf",
+        "gov-br",
+        "accountability"
+      ],
+      "authors": [
+        {
+          "name": "Hugo S. Nascimento",
+          "url": "https://hsnlabs.ai"
+        }
+      ]
+    },
+    {
       "id": "https://hsnlabs.ai/blog/pt/post/agentes-always-on-arquitetura-orientada-eventos/",
       "url": "https://hsnlabs.ai/blog/pt/post/agentes-always-on-arquitetura-orientada-eventos/",
       "title": "Arquitetura Agêntica Always-On: Agentes 24h Sem Desperdício de Tokens",
@@ -30,6 +53,29 @@
       ]
     },
     {
+      "id": "https://hsnlabs.ai/blog/pt/post/agentes-profissoes-reguladas-oab-cfm-crea-lastro-cpf/",
+      "url": "https://hsnlabs.ai/blog/pt/post/agentes-profissoes-reguladas-oab-cfm-crea-lastro-cpf/",
+      "title": "Agentes em profissões reguladas: por que OAB, CFM e Crea exigem lastro no CPF",
+      "summary": "Como normas da OAB e do CFM e propostas no Confea em 2026 barram a automação sem dono e exigem supervisão com registro profissional e CPF.",
+      "image": "https://hsnlabs.ai/blog/assets/images/posts/regulated-professions-ai-agents-council-accountability/cover.webp",
+      "date_published": "2026-12-01T00:00:00+00:00",
+      "language": "pt-BR",
+      "tags": [
+        "Future of Work",
+        "future-of-work",
+        "regulated-professions",
+        "ai-governance",
+        "compliance",
+        "cpf"
+      ],
+      "authors": [
+        {
+          "name": "Hugo S. Nascimento",
+          "url": "https://hsnlabs.ai"
+        }
+      ]
+    },
+    {
       "id": "https://hsnlabs.ai/blog/pt/post/gtm-e-menos-sobre-funil-e-mais-sobre-gravidade-do-mercado/",
       "url": "https://hsnlabs.ai/blog/pt/post/gtm-e-menos-sobre-funil-e-mais-sobre-gravidade-do-mercado/",
       "title": "GTM é menos sobre funil e mais sobre gravidade do mercado",
@@ -43,6 +89,52 @@
         "gtm",
         "b2b",
         "economics"
+      ],
+      "authors": [
+        {
+          "name": "Hugo S. Nascimento",
+          "url": "https://hsnlabs.ai"
+        }
+      ]
+    },
+    {
+      "id": "https://hsnlabs.ai/blog/pt/post/fim-licenciamento-por-usuario-saas-2027/",
+      "url": "https://hsnlabs.ai/blog/pt/post/fim-licenciamento-por-usuario-saas-2027/",
+      "title": "O fim da cobrança por usuário no SaaS: quando a IA assume a interface em 2027",
+      "summary": "A partir de 2027, agentes de IA vão operar softwares corporativos no lugar de humanos, quebrando a licença por usuário e o modelo atual de SaaS.",
+      "image": "https://hsnlabs.ai/blog/assets/images/posts/end-of-saas-per-seat-pricing-2027/cover.webp",
+      "date_published": "2026-11-25T00:00:00+00:00",
+      "language": "pt-BR",
+      "tags": [
+        "Future of Work",
+        "future-of-work",
+        "saas",
+        "economics",
+        "ai-agents",
+        "pricing"
+      ],
+      "authors": [
+        {
+          "name": "Hugo S. Nascimento",
+          "url": "https://hsnlabs.ai"
+        }
+      ]
+    },
+    {
+      "id": "https://hsnlabs.ai/blog/pt/post/fim-do-trabalho-estavel-transicao-fluxos-agenticos/",
+      "url": "https://hsnlabs.ai/blog/pt/post/fim-do-trabalho-estavel-transicao-fluxos-agenticos/",
+      "title": "O fim do trabalho estável: da reação contra a IA aos fluxos agênticos",
+      "summary": "Por que o emprego de escritório baseado em cliques repetitivos acabou e como transformar o medo da automação em participação na economia agêntica.",
+      "image": "https://hsnlabs.ai/blog/assets/images/posts/end-of-stable-work-hybrid-agentic-workforce/cover.webp",
+      "date_published": "2026-11-20T00:00:00+00:00",
+      "language": "pt-BR",
+      "tags": [
+        "Future of Work",
+        "future-of-work",
+        "economics",
+        "ai-agents",
+        "hybrid-workforce",
+        "labor-transition"
       ],
       "authors": [
         {

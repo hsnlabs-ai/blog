@@ -13,6 +13,15 @@
       <link>https://hsnlabs.ai/blog/pt/</link>
     </image>
     <item>
+      <title>De usuário a gerente de agentes: todo agente vai ter um CPF assinando por ele</title>
+      <link>https://hsnlabs.ai/blog/pt/post/de-usuario-a-gerente-de-agentes-assinatura-no-cpf/</link>
+      <guid isPermaLink="true">https://hsnlabs.ai/blog/pt/post/de-usuario-a-gerente-de-agentes-assinatura-no-cpf/</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 -0000</pubDate>
+      <description>Como o profissional de escritório passa de usuário de chat a gerente de agentes às 9h, assumindo risco, bônus e assinatura no CPF com infraestrutura Gov.br.</description>
+      <category>Future of Work</category><category>future-of-work</category><category>ai-governance</category><category>cpf</category><category>gov-br</category><category>accountability</category>
+      <enclosure url="https://hsnlabs.ai/blog/assets/images/posts/from-ai-user-to-agent-manager-cpf-accountability/cover.webp" type="image/webp" length="0"/>
+    </item>
+    <item>
       <title>Arquitetura Agêntica Always-On: Agentes 24h Sem Desperdício de Tokens</title>
       <link>https://hsnlabs.ai/blog/pt/post/agentes-always-on-arquitetura-orientada-eventos/</link>
       <guid isPermaLink="true">https://hsnlabs.ai/blog/pt/post/agentes-always-on-arquitetura-orientada-eventos/</guid>
@@ -22,6 +31,15 @@
       <enclosure url="https://hsnlabs.ai/blog/assets/images/posts/always-on-agents-event-driven-architecture/cover.webp" type="image/webp" length="0"/>
     </item>
     <item>
+      <title>Agentes em profissões reguladas: por que OAB, CFM e Crea exigem lastro no CPF</title>
+      <link>https://hsnlabs.ai/blog/pt/post/agentes-profissoes-reguladas-oab-cfm-crea-lastro-cpf/</link>
+      <guid isPermaLink="true">https://hsnlabs.ai/blog/pt/post/agentes-profissoes-reguladas-oab-cfm-crea-lastro-cpf/</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 -0000</pubDate>
+      <description>Como normas da OAB e do CFM e propostas no Confea em 2026 barram a automação sem dono e exigem supervisão com registro profissional e CPF.</description>
+      <category>Future of Work</category><category>future-of-work</category><category>regulated-professions</category><category>ai-governance</category><category>compliance</category><category>cpf</category>
+      <enclosure url="https://hsnlabs.ai/blog/assets/images/posts/regulated-professions-ai-agents-council-accountability/cover.webp" type="image/webp" length="0"/>
+    </item>
+    <item>
       <title>GTM é menos sobre funil e mais sobre gravidade do mercado</title>
       <link>https://hsnlabs.ai/blog/pt/post/gtm-e-menos-sobre-funil-e-mais-sobre-gravidade-do-mercado/</link>
       <guid isPermaLink="true">https://hsnlabs.ai/blog/pt/post/gtm-e-menos-sobre-funil-e-mais-sobre-gravidade-do-mercado/</guid>
@@ -29,6 +47,24 @@
       <description>Por que empurrar desconhecidos por taxas fixas de funil falha em micro nichos e como construir gravidade do mercado em B2B.</description>
       <category>Future of Work</category><category>future-of-work</category><category>gtm</category><category>b2b</category><category>economics</category>
       <enclosure url="https://hsnlabs.ai/blog/assets/images/posts/gtm-less-funnel-more-market-gravity/cover.webp" type="image/webp" length="0"/>
+    </item>
+    <item>
+      <title>O fim da cobrança por usuário no SaaS: quando a IA assume a interface em 2027</title>
+      <link>https://hsnlabs.ai/blog/pt/post/fim-licenciamento-por-usuario-saas-2027/</link>
+      <guid isPermaLink="true">https://hsnlabs.ai/blog/pt/post/fim-licenciamento-por-usuario-saas-2027/</guid>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 -0000</pubDate>
+      <description>A partir de 2027, agentes de IA vão operar softwares corporativos no lugar de humanos, quebrando a licença por usuário e o modelo atual de SaaS.</description>
+      <category>Future of Work</category><category>future-of-work</category><category>saas</category><category>economics</category><category>ai-agents</category><category>pricing</category>
+      <enclosure url="https://hsnlabs.ai/blog/assets/images/posts/end-of-saas-per-seat-pricing-2027/cover.webp" type="image/webp" length="0"/>
+    </item>
+    <item>
+      <title>O fim do trabalho estável: da reação contra a IA aos fluxos agênticos</title>
+      <link>https://hsnlabs.ai/blog/pt/post/fim-do-trabalho-estavel-transicao-fluxos-agenticos/</link>
+      <guid isPermaLink="true">https://hsnlabs.ai/blog/pt/post/fim-do-trabalho-estavel-transicao-fluxos-agenticos/</guid>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 -0000</pubDate>
+      <description>Por que o emprego de escritório baseado em cliques repetitivos acabou e como transformar o medo da automação em participação na economia agêntica.</description>
+      <category>Future of Work</category><category>future-of-work</category><category>economics</category><category>ai-agents</category><category>hybrid-workforce</category><category>labor-transition</category>
+      <enclosure url="https://hsnlabs.ai/blog/assets/images/posts/end-of-stable-work-hybrid-agentic-workforce/cover.webp" type="image/webp" length="0"/>
     </item>
     <item>
       <title>Lu do Magalu no WhatsApp: do desvio de escopo à trava de identidade em produção</title>
