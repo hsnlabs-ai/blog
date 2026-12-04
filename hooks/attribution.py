@@ -54,6 +54,9 @@ CANVAS_BANNER_EN_SLUGS = {
     "end-of-saas-per-seat-pricing-2027",
     "regulated-professions-ai-agents-council-accountability",
     "from-ai-user-to-agent-manager-cpf-accountability",
+    "why-tokens-cost-two-percent-and-software-ip-collapses",
+    "why-shopping-agents-failed-black-friday-2026",
+    "agents-vs-post-quantum-cryptography-cbom-auditing",
 }
 CANVAS_BANNER_PT_SLUGS = {
     EN_TO_PT_MAP[s] for s in CANVAS_BANNER_EN_SLUGS if s in EN_TO_PT_MAP

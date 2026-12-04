@@ -12,7 +12,9 @@ CLUSTERS = {
             "integration-drift",
             "llm-as-judge-fallacy",
             "ontology-vs-database-schema",
-            "palantir-vs-databricks-agent-architecture"
+            "palantir-vs-databricks-agent-architecture",
+            "why-tokens-cost-two-percent-and-software-ip-collapses",
+            "why-shopping-agents-failed-black-friday-2026"
         ]
     },
     "agentic-engineering": {
@@ -28,7 +30,8 @@ CLUSTERS = {
             "chatbot-vs-agent",
             "latam-airlines-case-study",
             "cleveland-clinic-case-study-operational-agents",
-            "unconstrained-agents-finite-state-machines"
+            "unconstrained-agents-finite-state-machines",
+            "agents-vs-post-quantum-cryptography-cbom-auditing"
         ]
     },
     "future-of-work": {

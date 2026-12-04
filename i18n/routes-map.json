@@ -643,6 +643,39 @@
       "target_keyword_pt": "gerente de agentes assinatura cpf gov br fluxos ia",
       "en_path": "/blog/post/from-ai-user-to-agent-manager-cpf-accountability/",
       "pt_path": "/blog/pt/post/de-usuario-a-gerente-de-agentes-assinatura-no-cpf/"
+    },
+    {
+      "slug_en": "why-tokens-cost-two-percent-and-software-ip-collapses",
+      "slug_pt": "custo-humano-ia-tokens-e-fim-propriedade-intelectual-software",
+      "title_en": "Why Tokens Are 2% of AI Cost While Software IP Collapses",
+      "title_pt": "Custo humano da IA, tokens a 2% e o fim da propriedade intelectual em software",
+      "category_en": "Why Agents Fail",
+      "category_pt": "Por Que Agentes Falham",
+      "target_keyword_pt": "custo humano ia tokens propriedade intelectual software",
+      "en_path": "/blog/post/why-tokens-cost-two-percent-and-software-ip-collapses/",
+      "pt_path": "/blog/pt/post/custo-humano-ia-tokens-e-fim-propriedade-intelectual-software/"
+    },
+    {
+      "slug_en": "why-shopping-agents-failed-black-friday-2026",
+      "slug_pt": "por-que-agentes-de-compras-travaram-na-black-friday-2026",
+      "title_en": "Why Shopping Agents Failed Black Friday 2026: 43% Error Rate and Bot Blocks",
+      "title_pt": "Por que agentes de compras travaram na Black Friday 2026 e o bloqueio anti-bot",
+      "category_en": "Why Agents Fail",
+      "category_pt": "Por Que Agentes Falham",
+      "target_keyword_pt": "agentes compras black friday bloqueio anti bot mcp",
+      "en_path": "/blog/post/why-shopping-agents-failed-black-friday-2026/",
+      "pt_path": "/blog/pt/post/por-que-agentes-de-compras-travaram-na-black-friday-2026/"
+    },
+    {
+      "slug_en": "agents-vs-post-quantum-cryptography-cbom-auditing",
+      "slug_pt": "agents-vs-criptografia-pos-quantica-auditoria-cbom",
+      "title_en": "Agents vs. Post-Quantum Cryptography: Auditing Legacy Codebases with CBOM",
+      "title_pt": "Agents vs. criptografia pós-quântica: auditoria de código legado com CBOM",
+      "category_en": "Agentic AI",
+      "category_pt": "IA Agêntica",
+      "target_keyword_pt": "agents criptografia pos quantica auditoria cbom",
+      "en_path": "/blog/post/agents-vs-post-quantum-cryptography-cbom-auditing/",
+      "pt_path": "/blog/pt/post/agents-vs-criptografia-pos-quantica-auditoria-cbom/"
     }
   ]
 }

@@ -119,4 +119,6 @@ Construir ontologias é o investimento definitivo que separa empresas que apenas
 - <a href="/blog/pt/post/falacia-llm-como-juiz/">Por Que LLM Como Juiz Falha no Setor Bancario</a>
 - <a href="/blog/pt/post/ontologia-vs-schema-banco-dados/">Ontologia vs Schema de Banco de Dados: Por Que Tabelas Relacionais Quebram Agentes</a>
 - <a href="/blog/pt/post/palantir-vs-databricks-arquitetura-agentes/">Palantir vs Databricks: Por Que Data Lakes Falham na Orquestracao de Agentes</a>
+- <a href="/blog/pt/post/custo-humano-ia-tokens-e-fim-propriedade-intelectual-software/">Custo humano da IA, tokens a 2% e o fim da propriedade intelectual em software</a>
+- <a href="/blog/pt/post/por-que-agentes-de-compras-travaram-na-black-friday-2026/">Por que agentes de compras travaram na Black Friday 2026 e o bloqueio anti-bot</a>
 - <a href="https://hsnlabs.ai/bootcamp/">Conhecer o Agentic Bootcamp™ da hsnlabs</a>

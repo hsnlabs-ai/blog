@@ -242,4 +242,5 @@ Build the rules. Compile the invariants. Gate the actions. Once the harness exis
 - <a href="../latam-airlines-case-study/">LATAM Airlines: Production Agents in a 3 Percent Margin Business</a>
 - <a href="../cleveland-clinic-case-study-operational-agents/">Case Study: How Cleveland Clinic Scaled Patient Flow with Operational Agents</a>
 - <a href="../unconstrained-agents-finite-state-machines/">Case Study: 42 Calls in a Loop at 2 AM</a>
+- <a href="../agents-vs-post-quantum-cryptography-cbom-auditing/">Agents vs. Post-Quantum Cryptography: Auditing Legacy Codebases with CBOM</a>
 - <a href="https://hsnlabs.ai/bootcamp/">Explore the hsnlabs Agentic Bootcamp™</a>

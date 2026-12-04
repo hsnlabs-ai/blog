@@ -292,4 +292,6 @@ The bridge between probabilistic machine intelligence and deterministic corporat
 - <a href="../llm-as-judge-fallacy/">Why LLM-as-a-Judge Fails in Banking</a>
 - <a href="../ontology-vs-database-schema/">Ontology vs. Database Schema: Why Relational Tables Break Agents</a>
 - <a href="../palantir-vs-databricks-agent-architecture/">Palantir vs Databricks: Why Data Lakes Fail at Agent Orchestration</a>
+- <a href="../why-tokens-cost-two-percent-and-software-ip-collapses/">Why Tokens Are 2% of AI Cost While Software IP Collapses</a>
+- <a href="../why-shopping-agents-failed-black-friday-2026/">Why Shopping Agents Failed Black Friday 2026: 43% Error Rate and Bot Blocks</a>
 - <a href="https://hsnlabs.ai/bootcamp/">Explore the hsnlabs Agentic Bootcamp™</a>
