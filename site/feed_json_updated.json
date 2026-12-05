@@ -13,6 +13,28 @@
     "language": "en",
     "items": [
         {
+            "id": "https://hsnlabs.ai/blog/post/deepseek-harness-and-the-2027-plugin-trap/",
+            "url": "https://hsnlabs.ai/blog/post/deepseek-harness-and-the-2027-plugin-trap/",
+            "title": "DeepSeek Harness and the 2027 Plugin Trap",
+            "content_html": "Why open-source plugin runtimes like DeepSeek Harness accelerate FDE prototypes while exposing enterprises to supply-chain and sandbox risks through 2027.",
+            "image": "https://hsnlabs.ai/blog/assets/images/posts/deepseek-harness-and-the-2027-plugin-trap/cover.webp",
+            "date_modified": "2026-12-05T00:00:00+00:00",
+            "date_published": "2026-12-05T00:00:00+00:00",
+            "authors": [
+                {
+                    "name": "Hugo S. Nascimento"
+                }
+            ],
+            "tags": [
+                "Why Agents Fail",
+                "agent-harness",
+                "ai-governance",
+                "ai-security",
+                "enterprise-ai",
+                "mcp"
+            ]
+        },
+        {
             "id": "https://hsnlabs.ai/blog/post/when-an-ai-agent-fails-who-is-accountable/",
             "url": "https://hsnlabs.ai/blog/post/when-an-ai-agent-fails-who-is-accountable/",
             "title": "AI Agent Accountability: Who Is Accountable When S*** Happens?",
@@ -424,28 +446,6 @@
                 "architecture",
                 "data-contracts",
                 "databricks",
-                "langgraph",
-                "production"
-            ]
-        },
-        {
-            "id": "https://hsnlabs.ai/blog/post/braintrust-evals-cicd-langgraph-agent-architecture/",
-            "url": "https://hsnlabs.ai/blog/post/braintrust-evals-cicd-langgraph-agent-architecture/",
-            "title": "Braintrust Evals & LangGraph: Replacing Vibe Checks with Deterministic CI/CD",
-            "content_html": "Why manual prompt testing fails in enterprise production, and how to wire Braintrust evaluation suites and CI/CD regression gates into LangGraph agents.",
-            "image": "https://hsnlabs.ai/blog/assets/images/posts/braintrust-evals-cicd-langgraph-agent-architecture/cover.webp",
-            "date_modified": "2026-10-17T00:00:00+00:00",
-            "date_published": "2026-10-17T00:00:00+00:00",
-            "authors": [
-                {
-                    "name": "Hugo S. Nascimento"
-                }
-            ],
-            "tags": [
-                "Agentic AI",
-                "architecture",
-                "evaluation",
-                "guardrails",
                 "langgraph",
                 "production"
             ]

@@ -687,6 +687,17 @@
       "target_keyword_pt": "responsabilidade juridica agentes ia cpf alcada",
       "en_path": "/blog/post/when-an-ai-agent-fails-who-is-accountable/",
       "pt_path": "/blog/pt/post/quando-agente-ia-erra-qual-cpf-responde/"
+    },
+    {
+      "slug_en": "deepseek-harness-and-the-2027-plugin-trap",
+      "slug_pt": "deepseek-harness-e-a-armadilha-dos-plugins-em-2027",
+      "title_en": "DeepSeek Harness and the 2027 Plugin Trap",
+      "title_pt": "DeepSeek Harness e a armadilha dos plugins em 2027",
+      "category_en": "Why Agents Fail",
+      "category_pt": "Por Que Agentes Falham",
+      "target_keyword_pt": "deepseek harness armadilha plugins ia 2027",
+      "en_path": "/blog/post/deepseek-harness-and-the-2027-plugin-trap/",
+      "pt_path": "/blog/pt/post/deepseek-harness-e-a-armadilha-dos-plugins-em-2027/"
     }
   ]
 }
