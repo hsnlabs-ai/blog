@@ -9,7 +9,7 @@ description: Posts e notas de campo sobre arquitetura de agentes enterprise, ont
 
 Empresário, consultor e Founder e CPTO na Eva e na hsnlabs. Com dez anos de atuação no mercado B2B, venho lançando agentes de IA em produção desde 2023 e acumulando mais de 1 milhão de interações entre humanos e agentes no dia a dia.
 
-À frente da hsnlabs, acelero empresas de rápido crescimento na adoção e governança de Agentic AI sem amadorismo, conectando dados vivos de sistemas legados, travando fluxos sensíveis fora do modelo e garantindo observabilidade em produção. Começamos pelo Agentic Bootcamp como modelo de trabalho para validar os primeiros agentes em ambiente controlado antes da escala.
+À frente da hsnlabs, acelero empresas de rápido crescimento na adoção de Agentic AI sem amadorismo, conectando dados vivos de sistemas legados, travando fluxos sensíveis fora do modelo e garantindo observabilidade em produção. Começamos pelo Agentic Bootcamp como modelo de trabalho para validar os primeiros agentes em ambiente controlado antes da escala.
 
 Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unipar Carbocloro**, **LWSA**, **Turbi**, **Caju**, **Cast Group** e **Insi**.
 
@@ -18,6 +18,18 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
 ---
 
 <div class="blog-list" id="component-blog-list" data-posts-per-page="10">
+  <article class="blog-row blog-post-item" data-page="1" data-category="Future of Work" data-tags="future-of-work,ai-governance,accountability,liability,cpf">
+    <a class="blog-row-card-link" href="/blog/pt/post/quando-agente-ia-erra-qual-cpf-responde/">
+      <div class="blog-row-thumb">
+        <img src="../assets/images/posts/when-an-ai-agent-fails-who-is-accountable/cover.webp" alt="Quando um agente de IA erra, qual CPF responde?" loading="lazy">
+      </div>
+      <div class="blog-row-body">
+        <h2 class="blog-row-title">Quando um agente de IA erra, qual CPF responde?</h2>
+        <p class="blog-row-meta">2026-12-05 &bull; O Futuro do Trabalho</p>
+        <p class="blog-row-description">Por que contratos padrão de IA deixam a empresa exposta e como alçada viva, trilha auditável e lastro no CPF fecham a lacuna jurídica entre 2026 e 2028.</p>
+      </div>
+    </a>
+  </article>
   <article class="blog-row blog-post-item" data-page="1" data-category="Future of Work" data-tags="future-of-work,ai-governance,cpf,gov-br,accountability">
     <a class="blog-row-card-link" href="/blog/pt/post/de-usuario-a-gerente-de-agentes-assinatura-no-cpf/">
       <div class="blog-row-thumb">
@@ -126,7 +138,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="1" data-category="Why Agents Fail" data-tags="why-agents-fail,case-studies,production,guardrails,ontology">
+  <article class="blog-row blog-post-item" data-page="2" data-category="Why Agents Fail" data-tags="why-agents-fail,case-studies,production,guardrails,ontology" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/estudo-caso-lu-magalu-whatsapp-agentes-ia/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/lu-magalu-whatsapp-ai-agent-case-study/cover.webp" alt="Lu do Magalu no WhatsApp: do desvio de escopo à trava de identidade em produção" loading="lazy">
@@ -246,7 +258,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="2" data-category="Agentic AI" data-tags="snowflake,langgraph,architecture,data-contracts,production" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="3" data-category="Agentic AI" data-tags="snowflake,langgraph,architecture,data-contracts,production" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/arquitetura-agentes-snowflake-ai-data-cloud-langgraph/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/snowflake-ai-data-cloud-langgraph-agent-architecture/cover.webp" alt="Snowflake AI Data Cloud e LangGraph: Conectando Máquinas de Estado aos Dados Corporativos" loading="lazy">
@@ -366,7 +378,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="3" data-category="Agentic AI" data-tags="python,mcp,pydantic" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="4" data-category="Agentic AI" data-tags="python,mcp,pydantic" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/como-construir-ontologia-operacional-python-mcp/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/how-to-build-operational-ontology-python-mcp/cover.webp" alt="Como Construir uma Ontologia Operacional de Negócios em Python com Pydantic e MCP" loading="lazy">
@@ -486,7 +498,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="4" data-category="Future of Work" data-tags="erp,support,consulting" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="5" data-category="Future of Work" data-tags="erp,support,consulting" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/morte-suporte-nivel-1-erp/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/death-of-tier-1-erp-helpdesk/cover.webp" alt="A Morte do Suporte Nível 1: Por Que Consultorias de ERP Não Sustentarão o Modelo de Horas Faturáveis" loading="lazy">
@@ -606,7 +618,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="5" data-category="Agentic AI" data-tags="architecture,guardrails,state-machines" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="6" data-category="Agentic AI" data-tags="architecture,guardrails,state-machines" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/chatbot-vs-agente/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/chatbot-vs-agent/cover.webp" alt="Chatbot vs Agente: Por Que Substituir BPOs Exige Ontologias em Produção" loading="lazy">
@@ -644,7 +656,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
   </article>
   <div id="blog-pagination" class="blog-pagination" data-total-pages="6" data-page-size="10">
     <div class="pagination-info">
-      <span id="pagination-status">Mostrando 1–10 de 52 posts</span>
+      <span id="pagination-status">Mostrando 1–10 de 53 posts</span>
     </div>
     <nav class="pagination-controls" aria-label="Paginação do Blog">
       <button class="pagination-btn pagination-nav" id="pagination-prev" disabled aria-label="Página anterior">

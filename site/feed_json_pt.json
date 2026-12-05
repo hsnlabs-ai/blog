@@ -7,6 +7,29 @@
   "icon": "https://hsnlabs.ai/blog/assets/brand/symbol/symbol-square-pure-cyan.png",
   "items": [
     {
+      "id": "https://hsnlabs.ai/blog/pt/post/quando-agente-ia-erra-qual-cpf-responde/",
+      "url": "https://hsnlabs.ai/blog/pt/post/quando-agente-ia-erra-qual-cpf-responde/",
+      "title": "Quando um agente de IA erra, qual CPF responde?",
+      "summary": "Por que contratos padrão de IA deixam a empresa exposta e como alçada viva, trilha auditável e lastro no CPF fecham a lacuna jurídica entre 2026 e 2028.",
+      "image": "https://hsnlabs.ai/blog/assets/images/posts/when-an-ai-agent-fails-who-is-accountable/cover.webp",
+      "date_published": "2026-12-05T00:00:00+00:00",
+      "language": "pt-BR",
+      "tags": [
+        "Future of Work",
+        "future-of-work",
+        "ai-governance",
+        "accountability",
+        "liability",
+        "cpf"
+      ],
+      "authors": [
+        {
+          "name": "Hugo S. Nascimento",
+          "url": "https://hsnlabs.ai"
+        }
+      ]
+    },
+    {
       "id": "https://hsnlabs.ai/blog/pt/post/de-usuario-a-gerente-de-agentes-assinatura-no-cpf/",
       "url": "https://hsnlabs.ai/blog/pt/post/de-usuario-a-gerente-de-agentes-assinatura-no-cpf/",
       "title": "De usuário a gerente de agentes: todo agente vai ter um CPF assinando por ele",

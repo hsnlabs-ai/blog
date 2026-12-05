@@ -676,6 +676,17 @@
       "target_keyword_pt": "agents criptografia pos quantica auditoria cbom",
       "en_path": "/blog/post/agents-vs-post-quantum-cryptography-cbom-auditing/",
       "pt_path": "/blog/pt/post/agents-vs-criptografia-pos-quantica-auditoria-cbom/"
+    },
+    {
+      "slug_en": "when-an-ai-agent-fails-who-is-accountable",
+      "slug_pt": "quando-agente-ia-erra-qual-cpf-responde",
+      "title_en": "When an AI Agent Fails, Who Is Accountable?",
+      "title_pt": "Quando um agente de IA erra, qual CPF responde?",
+      "category_en": "Future of Work",
+      "category_pt": "O Futuro do Trabalho",
+      "target_keyword_pt": "responsabilidade juridica agentes ia cpf alcada",
+      "en_path": "/blog/post/when-an-ai-agent-fails-who-is-accountable/",
+      "pt_path": "/blog/pt/post/quando-agente-ia-erra-qual-cpf-responde/"
     }
   ]
 }

@@ -65,4 +65,5 @@ Replacing third-party outsourcing contracts with autonomous digital workforces r
 - <a href="../regulated-professions-ai-agents-council-accountability/">Agents in Regulated Professions: Why Law, Medicine, and Engineering Demand Named Liability</a>
 - <a href="../end-of-saas-per-seat-pricing-2027/">The End of Per-Seat SaaS Pricing: When AI Agents Take Over the Interface in 2027</a>
 - <a href="../end-of-stable-work-hybrid-agentic-workforce/">The End of Stable Work: Channeling AI Pushback into Agentic Workflows</a>
+- <a href="../when-an-ai-agent-fails-who-is-accountable/">When an AI Agent Fails, Who Is Accountable?</a>
 - <a href="https://hsnlabs.ai/bootcamp/">Explore the hsnlabs Agentic Bootcamp™</a>

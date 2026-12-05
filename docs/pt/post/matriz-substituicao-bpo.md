@@ -63,4 +63,5 @@ Substituir contratos terceirizados por forças de trabalho digitais autônomas e
 - <a href="/blog/pt/post/agentes-profissoes-reguladas-oab-cfm-crea-lastro-cpf/">Agentes em profissões reguladas: por que OAB, CFM e Crea exigem lastro no CPF</a>
 - <a href="/blog/pt/post/fim-licenciamento-por-usuario-saas-2027/">O fim da cobrança por usuário no SaaS: quando a IA assume a interface em 2027</a>
 - <a href="/blog/pt/post/fim-do-trabalho-estavel-transicao-fluxos-agenticos/">O fim do trabalho estável: da reação contra a IA aos fluxos agênticos</a>
+- <a href="/blog/pt/post/quando-agente-ia-erra-qual-cpf-responde/">Quando um agente de IA erra, qual CPF responde?</a>
 - <a href="https://hsnlabs.ai/bootcamp/">Conhecer o Agentic Bootcamp™ da hsnlabs</a>
