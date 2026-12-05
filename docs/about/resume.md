@@ -7,8 +7,8 @@ Entrepreneur, consultant, and Chief Product & Technology Officer (CPTO). With te
 ## Current Roles
 
 ### hsnlabs — Founder & CPTO
-Agentic AI Adoption Boutique
-Accelerating fast-growing enterprises to adopt Agentic AI without amateurism by integrating live legacy data, enforcing deterministic workflows outside the model, and building production observability through the Agentic Bootcamp working model.
+Agentic AI Adoption & Governance Boutique
+Accelerating fast-growing enterprises in Agentic AI adoption and governance without amateurism by integrating live legacy data, enforcing deterministic workflows outside the model, and building production observability through the Agentic Bootcamp working model.
 Portfolio of delivered engagements includes Deloitte, Santander, Softplan, Unipar Carbocloro, LWSA, Turbi, Caju, Cast Group, and Insi.
 
 ### Eva People — Founder & CPTO

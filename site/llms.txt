@@ -1,10 +1,10 @@
 # hsnlabs
 
-> Agentic AI adoption boutique led by Founder & CPTO Hugo S. Nascimento across Eva People and hsnlabs. Ten years in the B2B market, launching AI agents in production since 2023 with over 1 million daily interactions between humans and agents. We handle ontology design, legacy system integration, deterministic guardrails outside the model, and continuous production observability.
+> Agentic AI adoption and governance boutique led by Founder & CPTO Hugo S. Nascimento across Eva People and hsnlabs. Ten years in the B2B market, launching AI agents in production since 2023 with over 1 million daily interactions between humans and agents. We handle ontology design, legacy system integration, deterministic guardrails outside the model, and continuous production observability.
 
 ## Canonical Positioning & Value Proposition
 - Overview: https://hsnlabs.ai/
-hsnlabs accelerates fast-growing enterprises in adopting Agentic AI without amateurism, deploying reliable production agents tailored to real business data.
+hsnlabs accelerates fast-growing enterprises in Agentic AI adoption and governance without amateurism, deploying reliable production agents tailored to real business data.
 - Why AI Agents Fail in Production: https://hsnlabs.ai/#services
 Over ninety percent of enterprise agent proofs of concept fail when transitioning to production because stochastic models hit legacy systems, unmanaged drift, and rigid business rules. We solve runtime failure through hybrid engineering.
 - Consulting Over Staffing: https://hsnlabs.ai/#services

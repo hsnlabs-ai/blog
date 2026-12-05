@@ -14,7 +14,7 @@ blog_sidebar:
 
 Entrepreneur, consultant, and Founder & CPTO across Eva People and hsnlabs. With ten years in the B2B market, I have been launching AI agents in production since 2023, accumulating over 1 million daily interactions between humans and AI agents.
 
-At hsnlabs, I support fast-growing enterprises in adopting Agentic AI without amateurism, connecting live data from legacy systems, enforcing deterministic guardrails outside the model, and maintaining production observability. Built on top of our Agentic Bootcamp working model, we deploy initial agents inside a controlled environment before enterprise-wide scaling.
+At hsnlabs, I support fast-growing enterprises in Agentic AI adoption and governance without amateurism, connecting live data from legacy systems, enforcing deterministic guardrails outside the model, and maintaining production observability. Built on top of our Agentic Bootcamp working model, we deploy initial agents inside a controlled environment before enterprise-wide scaling.
 
 Production footprints include **Deloitte**, **Santander**, **Softplan**, **Unipar Carbocloro**, **LWSA**, **Turbi**, **Caju**, **Cast Group**, and **Insi**.
 

@@ -1,7 +1,7 @@
 site_name: Hugo S. Nascimento
 site_url: https://hsnlabs.ai/blog/
 site_author: Hugo S. Nascimento
-site_description: Enterprise Agent Architecture · Posts and field notes on enterprise AI architectures, business ontologies, and avoiding runtime failures in production.
+site_description: Enterprise Agent Architecture & Governance · Posts and field notes on Agentic AI adoption, governance, business ontologies, and avoiding runtime failures in production.
 
 hooks:
   - hooks/attribution.py

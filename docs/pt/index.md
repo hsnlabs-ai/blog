@@ -9,7 +9,7 @@ description: Posts e notas de campo sobre arquitetura de agentes enterprise, ont
 
 Empresário, consultor e Founder e CPTO na Eva e na hsnlabs. Com dez anos de atuação no mercado B2B, venho lançando agentes de IA em produção desde 2023 e acumulando mais de 1 milhão de interações entre humanos e agentes no dia a dia.
 
-À frente da hsnlabs, acelero empresas de rápido crescimento na adoção de Agentic AI sem amadorismo, conectando dados vivos de sistemas legados, travando fluxos sensíveis fora do modelo e garantindo observabilidade em produção. Começamos pelo Agentic Bootcamp como modelo de trabalho para validar os primeiros agentes em ambiente controlado antes da escala.
+À frente da hsnlabs, acelero empresas de rápido crescimento na adoção e governança de Agentic AI sem amadorismo, conectando dados vivos de sistemas legados, travando fluxos sensíveis fora do modelo e garantindo observabilidade em produção. Começamos pelo Agentic Bootcamp como modelo de trabalho para validar os primeiros agentes em ambiente controlado antes da escala.
 
 Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unipar Carbocloro**, **LWSA**, **Turbi**, **Caju**, **Cast Group** e **Insi**.
 
