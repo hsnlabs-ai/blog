@@ -7,6 +7,29 @@
   "icon": "https://hsnlabs.ai/blog/assets/brand/symbol/symbol-square-pure-cyan.png",
   "items": [
     {
+      "id": "https://hsnlabs.ai/blog/pt/post/deepseek-harness-e-a-armadilha-dos-plugins-em-2027/",
+      "url": "https://hsnlabs.ai/blog/pt/post/deepseek-harness-e-a-armadilha-dos-plugins-em-2027/",
+      "title": "DeepSeek Harness e a armadilha dos plugins em 2027",
+      "summary": "Por que runtimes open source de plugins como o DeepSeek Harness aceleram protótipos de FDE, mas expõem empresas a riscos de cadeia de suprimento e sandbox até 2027.",
+      "image": "https://hsnlabs.ai/blog/assets/images/posts/deepseek-harness-and-the-2027-plugin-trap/cover.webp",
+      "date_published": "2026-12-05T00:00:00+00:00",
+      "language": "pt-BR",
+      "tags": [
+        "Why Agents Fail",
+        "agent-harness",
+        "ai-governance",
+        "ai-security",
+        "enterprise-ai",
+        "mcp"
+      ],
+      "authors": [
+        {
+          "name": "Hugo S. Nascimento",
+          "url": "https://hsnlabs.ai"
+        }
+      ]
+    },
+    {
       "id": "https://hsnlabs.ai/blog/pt/post/quando-agente-ia-erra-qual-cpf-responde/",
       "url": "https://hsnlabs.ai/blog/pt/post/quando-agente-ia-erra-qual-cpf-responde/",
       "title": "Responsabilidade em Agentes de IA: Quem Responde Quando Dá M****?",

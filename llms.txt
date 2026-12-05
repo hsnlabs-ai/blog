@@ -49,6 +49,8 @@ Technical posts, case studies, and post-mortems on enterprise agent architecture
 - JSON Feed EN: https://hsnlabs.ai/blog/feed_json_created.json
 - AI Agent Accountability: Who Is Accountable When S*** Happens?: https://hsnlabs.ai/blog/post/when-an-ai-agent-fails-who-is-accountable/
   Why standard AI vendor contracts leave deployers exposed, and how live authority, audit trails, and named ownership close the liability gap through 2028.
+- DeepSeek Harness and the 2027 Plugin Trap: https://hsnlabs.ai/blog/post/deepseek-harness-and-the-2027-plugin-trap/
+  Why open-source plugin runtimes like DeepSeek Harness accelerate FDE prototypes while exposing enterprises to supply-chain and sandbox risks through 2027.
 - From AI User to Agent Manager: Every Agent Needs a Human Signing Off: https://hsnlabs.ai/blog/post/from-ai-user-to-agent-manager-cpf-accountability/
   How white-collar teams shift from ad-hoc chat users to 9 AM agent managers owning business thresholds, verifiable sign-off, and shared upside.
 - Always-On Agentic Architecture: 24/7 AI Agents Without Token Waste: https://hsnlabs.ai/blog/post/always-on-agents-event-driven-architecture/
@@ -165,6 +167,8 @@ Technical posts, case studies, and post-mortems on enterprise agent architecture
 - Feed JSON em Português: https://hsnlabs.ai/blog/feed_json_pt.json
 - Responsabilidade em Agentes de IA: Quem Responde Quando Dá M****?: https://hsnlabs.ai/blog/pt/post/quando-agente-ia-erra-qual-cpf-responde/
   Por que contratos padrão de IA deixam a empresa exposta e como alçada viva, trilha auditável e lastro no CPF fecham a lacuna jurídica entre 2026 e 2028.
+- DeepSeek Harness e a armadilha dos plugins em 2027: https://hsnlabs.ai/blog/pt/post/deepseek-harness-e-a-armadilha-dos-plugins-em-2027/
+  Por que runtimes open source de plugins como o DeepSeek Harness aceleram protótipos de FDE, mas expõem empresas a riscos de cadeia de suprimento e sandbox até 2027.
 - De usuário a gerente de agentes: todo agente vai ter um CPF assinando por ele: https://hsnlabs.ai/blog/pt/post/de-usuario-a-gerente-de-agentes-assinatura-no-cpf/
   Como o profissional de escritório passa de usuário de chat a gerente de agentes às 9h, assumindo risco, bônus e assinatura no CPF com infraestrutura Gov.br.
 - Arquitetura Agêntica Always-On: Agentes 24h Sem Desperdício de Tokens: https://hsnlabs.ai/blog/pt/post/agentes-always-on-arquitetura-orientada-eventos/
