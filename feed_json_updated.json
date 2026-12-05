@@ -13,6 +13,28 @@
     "language": "en",
     "items": [
         {
+            "id": "https://hsnlabs.ai/blog/post/when-an-ai-agent-fails-who-is-accountable/",
+            "url": "https://hsnlabs.ai/blog/post/when-an-ai-agent-fails-who-is-accountable/",
+            "title": "When an AI Agent Fails, Who Is Accountable?",
+            "content_html": "Why standard AI vendor contracts leave deployers exposed, and how live authority, audit trails, and named ownership close the liability gap through 2028.",
+            "image": "https://hsnlabs.ai/blog/assets/images/posts/when-an-ai-agent-fails-who-is-accountable/cover.webp",
+            "date_modified": "2026-12-05T00:00:00+00:00",
+            "date_published": "2026-12-05T00:00:00+00:00",
+            "authors": [
+                {
+                    "name": "Hugo S. Nascimento"
+                }
+            ],
+            "tags": [
+                "Future of Work",
+                "accountability",
+                "ai-governance",
+                "enterprise-ai",
+                "future-of-work",
+                "liability"
+            ]
+        },
+        {
             "id": "https://hsnlabs.ai/blog/post/from-ai-user-to-agent-manager-cpf-accountability/",
             "url": "https://hsnlabs.ai/blog/post/from-ai-user-to-agent-manager-cpf-accountability/",
             "title": "From AI User to Agent Manager: Every Agent Needs a Human Signing Off",
@@ -426,28 +448,6 @@
                 "guardrails",
                 "langgraph",
                 "production"
-            ]
-        },
-        {
-            "id": "https://hsnlabs.ai/blog/post/snowflake-ai-data-cloud-langgraph-agent-architecture/",
-            "url": "https://hsnlabs.ai/blog/post/snowflake-ai-data-cloud-langgraph-agent-architecture/",
-            "title": "Snowflake AI Data Cloud & LangGraph: Binding State Machines to Enterprise Data",
-            "content_html": "Why autonomous agents fail when given raw SQL access, and how to bind LangGraph state machines and executable ontologies to the Snowflake AI Data Cloud.",
-            "image": "https://hsnlabs.ai/blog/assets/images/posts/snowflake-ai-data-cloud-langgraph-agent-architecture/cover.webp",
-            "date_modified": "2026-10-16T00:00:00+00:00",
-            "date_published": "2026-10-16T00:00:00+00:00",
-            "authors": [
-                {
-                    "name": "Hugo S. Nascimento"
-                }
-            ],
-            "tags": [
-                "Agentic AI",
-                "architecture",
-                "data-contracts",
-                "langgraph",
-                "production",
-                "snowflake"
             ]
         }
     ]

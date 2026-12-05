@@ -13,8 +13,8 @@
     <language>en</language>
 
     
-    <pubDate>Sat, 05 Dec 2026 09:28:34 -0000</pubDate>
-    <lastBuildDate>Sat, 05 Dec 2026 09:28:34 -0000</lastBuildDate>
+    <pubDate>Sat, 05 Dec 2026 12:32:53 -0000</pubDate>
+    <lastBuildDate>Sat, 05 Dec 2026 12:32:53 -0000</lastBuildDate>
     <ttl>1440</ttl>
 
     
@@ -30,6 +30,41 @@
     
 
     
+    
+    <item>
+      <title>When an AI Agent Fails, Who Is Accountable?</title>
+      
+      
+        
+      <dc:creator>Hugo S. Nascimento</dc:creator>
+        
+      
+      
+      
+        
+      <category>Future of Work</category>
+        
+      <category>accountability</category>
+        
+      <category>ai-governance</category>
+        
+      <category>enterprise-ai</category>
+        
+      <category>future-of-work</category>
+        
+      <category>liability</category>
+        
+      
+      <description>Why standard AI vendor contracts leave deployers exposed, and how live authority, audit trails, and named ownership close the liability gap through 2028.</description>
+      <link>https://hsnlabs.ai/blog/post/when-an-ai-agent-fails-who-is-accountable/</link>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <source url="https://hsnlabs.ai/blog/feed_rss_created.xml">Hugo Nascimento · Enterprise Agent Architecture</source>
+      
+      <guid isPermaLink="true">https://hsnlabs.ai/blog/post/when-an-ai-agent-fails-who-is-accountable/</guid>
+      
+      <enclosure url="https://hsnlabs.ai/blog/assets/images/posts/when-an-ai-agent-fails-who-is-accountable/cover.webp" type="image/webp" length="0" />
+      
+    </item>
     
     <item>
       <title>From AI User to Agent Manager: Every Agent Needs a Human Signing Off</title>
@@ -689,41 +724,6 @@
       <guid isPermaLink="true">https://hsnlabs.ai/blog/post/braintrust-evals-cicd-langgraph-agent-architecture/</guid>
       
       <enclosure url="https://hsnlabs.ai/blog/assets/images/posts/braintrust-evals-cicd-langgraph-agent-architecture/cover.webp" type="image/webp" length="0" />
-      
-    </item>
-    
-    <item>
-      <title>Snowflake AI Data Cloud &amp; LangGraph: Binding State Machines to Enterprise Data</title>
-      
-      
-        
-      <dc:creator>Hugo S. Nascimento</dc:creator>
-        
-      
-      
-      
-        
-      <category>Agentic AI</category>
-        
-      <category>architecture</category>
-        
-      <category>data-contracts</category>
-        
-      <category>langgraph</category>
-        
-      <category>production</category>
-        
-      <category>snowflake</category>
-        
-      
-      <description>Why autonomous agents fail when given raw SQL access, and how to bind LangGraph state machines and executable ontologies to the Snowflake AI Data Cloud.</description>
-      <link>https://hsnlabs.ai/blog/post/snowflake-ai-data-cloud-langgraph-agent-architecture/</link>
-      <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
-      <source url="https://hsnlabs.ai/blog/feed_rss_created.xml">Hugo Nascimento · Enterprise Agent Architecture</source>
-      
-      <guid isPermaLink="true">https://hsnlabs.ai/blog/post/snowflake-ai-data-cloud-langgraph-agent-architecture/</guid>
-      
-      <enclosure url="https://hsnlabs.ai/blog/assets/images/posts/snowflake-ai-data-cloud-langgraph-agent-architecture/cover.webp" type="image/webp" length="0" />
       
     </item>
     
