@@ -47,7 +47,7 @@ Anchoring agentic workflows to validated state machines across legacy ERPs to re
 Technical posts, case studies, and post-mortems on enterprise agent architectures and runtime observability.
 - RSS Feed EN: https://hsnlabs.ai/blog/feed_rss_created.xml
 - JSON Feed EN: https://hsnlabs.ai/blog/feed_json_created.json
-- When an AI Agent Fails, Who Is Accountable?: https://hsnlabs.ai/blog/post/when-an-ai-agent-fails-who-is-accountable/
+- AI Agent Accountability: Who Is Accountable When S*** Happens?: https://hsnlabs.ai/blog/post/when-an-ai-agent-fails-who-is-accountable/
   Why standard AI vendor contracts leave deployers exposed, and how live authority, audit trails, and named ownership close the liability gap through 2028.
 - From AI User to Agent Manager: Every Agent Needs a Human Signing Off: https://hsnlabs.ai/blog/post/from-ai-user-to-agent-manager-cpf-accountability/
   How white-collar teams shift from ad-hoc chat users to 9 AM agent managers owning business thresholds, verifiable sign-off, and shared upside.
@@ -163,7 +163,7 @@ Technical posts, case studies, and post-mortems on enterprise agent architecture
 - Blog hsnlabs em Português: https://hsnlabs.ai/blog/pt/
 - Feed RSS em Português: https://hsnlabs.ai/blog/feed_rss_pt.xml
 - Feed JSON em Português: https://hsnlabs.ai/blog/feed_json_pt.json
-- Quando um agente de IA erra, qual CPF responde?: https://hsnlabs.ai/blog/pt/post/quando-agente-ia-erra-qual-cpf-responde/
+- Responsabilidade em Agentes de IA: Quem Responde Quando Dá M****?: https://hsnlabs.ai/blog/pt/post/quando-agente-ia-erra-qual-cpf-responde/
   Por que contratos padrão de IA deixam a empresa exposta e como alçada viva, trilha auditável e lastro no CPF fecham a lacuna jurídica entre 2026 e 2028.
 - De usuário a gerente de agentes: todo agente vai ter um CPF assinando por ele: https://hsnlabs.ai/blog/pt/post/de-usuario-a-gerente-de-agentes-assinatura-no-cpf/
   Como o profissional de escritório passa de usuário de chat a gerente de agentes às 9h, assumindo risco, bônus e assinatura no CPF com infraestrutura Gov.br.

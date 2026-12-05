@@ -1,5 +1,5 @@
 ---
-title: "When an AI Agent Fails, Who Is Accountable?"
+title: "AI Agent Accountability: Who Is Accountable When S*** Happens?"
 date: "2026-12-05"
 category: Future of Work
 tags:

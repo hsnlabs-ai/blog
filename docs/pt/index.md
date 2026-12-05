@@ -21,10 +21,10 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
   <article class="blog-row blog-post-item" data-page="1" data-category="Future of Work" data-tags="future-of-work,ai-governance,accountability,liability,cpf">
     <a class="blog-row-card-link" href="/blog/pt/post/quando-agente-ia-erra-qual-cpf-responde/">
       <div class="blog-row-thumb">
-        <img src="../assets/images/posts/when-an-ai-agent-fails-who-is-accountable/cover.webp" alt="Quando um agente de IA erra, qual CPF responde?" loading="lazy">
+        <img src="../assets/images/posts/when-an-ai-agent-fails-who-is-accountable/cover.webp" alt="Responsabilidade em Agentes de IA: Quem Responde Quando Dá M****?" loading="lazy">
       </div>
       <div class="blog-row-body">
-        <h2 class="blog-row-title">Quando um agente de IA erra, qual CPF responde?</h2>
+        <h2 class="blog-row-title">Responsabilidade em Agentes de IA: Quem Responde Quando Dá M****?</h2>
         <p class="blog-row-meta">2026-12-05 &bull; O Futuro do Trabalho</p>
         <p class="blog-row-description">Por que contratos padrão de IA deixam a empresa exposta e como alçada viva, trilha auditável e lastro no CPF fecham a lacuna jurídica entre 2026 e 2028.</p>
       </div>

@@ -1,5 +1,5 @@
 ---
-title: "Quando um agente de IA erra, qual CPF responde?"
+title: "Responsabilidade em Agentes de IA: Quem Responde Quando Dá M****?"
 date: "2026-12-05"
 category: Future of Work
 tags:
