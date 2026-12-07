@@ -358,9 +358,11 @@
                 "Agentic AI",
                 "ai-agents",
                 "architecture",
+                "deep-agents",
                 "enterprise",
                 "langchain",
-                "langgraph"
+                "langgraph",
+                "langsmith"
             ]
         },
         {
