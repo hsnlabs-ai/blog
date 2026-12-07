@@ -52,7 +52,8 @@ CLUSTERS = {
             "end-of-saas-per-seat-pricing-2027",
             "regulated-professions-ai-agents-council-accountability",
             "from-ai-user-to-agent-manager-cpf-accountability",
-            "when-an-ai-agent-fails-who-is-accountable"
+            "when-an-ai-agent-fails-who-is-accountable",
+            "silent-saboteurs-agent-harness-ownership"
         ]
     }
 }

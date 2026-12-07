@@ -13,6 +13,30 @@
     "language": "en",
     "items": [
         {
+            "id": "https://hsnlabs.ai/blog/post/silent-saboteurs-agent-harness-ownership/",
+            "url": "https://hsnlabs.ai/blog/post/silent-saboteurs-agent-harness-ownership/",
+            "title": "Silent Saboteurs: Why Agentic Harnesses Fail Without Human Co-Ownership",
+            "content_html": "Why sidelining staff breeds silent sabotage of agentic harnesses, and why every production workflow needs named sign-off and shared area upside.",
+            "image": "https://hsnlabs.ai/blog/assets/images/posts/silent-saboteurs-agent-harness-ownership/cover.webp",
+            "date_modified": "2026-12-07T00:00:00+00:00",
+            "date_published": "2026-12-07T00:00:00+00:00",
+            "authors": [
+                {
+                    "name": "Hugo S. Nascimento"
+                }
+            ],
+            "tags": [
+                "Future of Work",
+                "accountability",
+                "agent-harness",
+                "ai-governance",
+                "enterprise-ai",
+                "future-of-work",
+                "incentives",
+                "workforce-transition"
+            ]
+        },
+        {
             "id": "https://hsnlabs.ai/blog/post/deepseek-harness-and-the-2027-plugin-trap/",
             "url": "https://hsnlabs.ai/blog/post/deepseek-harness-and-the-2027-plugin-trap/",
             "title": "DeepSeek Harness and the 2027 Plugin Trap",
@@ -428,28 +452,6 @@
                 "c-suite",
                 "economics",
                 "future-of-work"
-            ]
-        },
-        {
-            "id": "https://hsnlabs.ai/blog/post/databricks-lakehouse-unity-catalog-langgraph-agent-architecture/",
-            "url": "https://hsnlabs.ai/blog/post/databricks-lakehouse-unity-catalog-langgraph-agent-architecture/",
-            "title": "Databricks Lakehouse & LangGraph: Binding Unity Catalog and Mosaic AI to Operational State Machines",
-            "content_html": "Why autonomous agents fail when given unconstrained SQL over Delta tables, and how to bind LangGraph state machines and executable ontologies to Databricks Unity Catalog and Mosaic AI.",
-            "image": "https://hsnlabs.ai/blog/assets/images/posts/databricks-lakehouse-unity-catalog-langgraph-agent-architecture/cover.webp",
-            "date_modified": "2026-10-19T00:00:00+00:00",
-            "date_published": "2026-10-19T00:00:00+00:00",
-            "authors": [
-                {
-                    "name": "Hugo S. Nascimento"
-                }
-            ],
-            "tags": [
-                "Agentic AI",
-                "architecture",
-                "data-contracts",
-                "databricks",
-                "langgraph",
-                "production"
             ]
         }
     ]

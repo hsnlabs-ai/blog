@@ -66,4 +66,5 @@ Replacing third-party outsourcing contracts with autonomous digital workforces r
 - <a href="../end-of-saas-per-seat-pricing-2027/">The End of Per-Seat SaaS Pricing: When AI Agents Take Over the Interface in 2027</a>
 - <a href="../end-of-stable-work-hybrid-agentic-workforce/">The End of Stable Work: Channeling AI Pushback into Agentic Workflows</a>
 - <a href="../when-an-ai-agent-fails-who-is-accountable/">AI Agent Accountability: Who Is Accountable When S*** Happens?</a>
+- <a href="../silent-saboteurs-agent-harness-ownership/">Silent Saboteurs: Why Agentic Harnesses Fail Without Human Co-Ownership</a>
 - <a href="https://hsnlabs.ai/bootcamp/">Explore the hsnlabs Agentic Bootcamp™</a>

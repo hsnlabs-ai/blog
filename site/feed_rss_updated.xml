@@ -13,8 +13,8 @@
     <language>en</language>
 
     
-    <pubDate>Mon, 07 Dec 2026 11:41:47 -0000</pubDate>
-    <lastBuildDate>Mon, 07 Dec 2026 11:41:47 -0000</lastBuildDate>
+    <pubDate>Mon, 07 Dec 2026 13:55:47 -0000</pubDate>
+    <lastBuildDate>Mon, 07 Dec 2026 13:55:47 -0000</lastBuildDate>
     <ttl>1440</ttl>
 
     
@@ -30,6 +30,45 @@
     
 
     
+    
+    <item>
+      <title>Silent Saboteurs: Why Agentic Harnesses Fail Without Human Co-Ownership</title>
+      
+      
+        
+      <author>Hugo S. Nascimento</author>
+        
+      
+      
+      
+        
+      <category>Future of Work</category>
+        
+      <category>accountability</category>
+        
+      <category>agent-harness</category>
+        
+      <category>ai-governance</category>
+        
+      <category>enterprise-ai</category>
+        
+      <category>future-of-work</category>
+        
+      <category>incentives</category>
+        
+      <category>workforce-transition</category>
+        
+      
+      <description>Why sidelining staff breeds silent sabotage of agentic harnesses, and why every production workflow needs named sign-off and shared area upside.</description>
+      <link>https://hsnlabs.ai/blog/post/silent-saboteurs-agent-harness-ownership/</link>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <source url="https://hsnlabs.ai/blog/feed_rss_updated.xml">Hugo Nascimento · Enterprise Agent Architecture</source>
+      
+      <guid isPermaLink="true">https://hsnlabs.ai/blog/post/silent-saboteurs-agent-harness-ownership/</guid>
+      
+      <enclosure url="https://hsnlabs.ai/blog/assets/images/posts/silent-saboteurs-agent-harness-ownership/cover.webp" type="image/webp" length="None" />
+      
+    </item>
     
     <item>
       <title>DeepSeek Harness and the 2027 Plugin Trap</title>
@@ -693,41 +732,6 @@
       <guid isPermaLink="true">https://hsnlabs.ai/blog/post/the-high-ic-phenomenon/</guid>
       
       <enclosure url="https://hsnlabs.ai/blog/assets/images/posts/the-high-ic-phenomenon/cover.webp" type="image/webp" length="None" />
-      
-    </item>
-    
-    <item>
-      <title>Databricks Lakehouse &amp; LangGraph: Binding Unity Catalog and Mosaic AI to Operational State Machines</title>
-      
-      
-        
-      <author>Hugo S. Nascimento</author>
-        
-      
-      
-      
-        
-      <category>Agentic AI</category>
-        
-      <category>architecture</category>
-        
-      <category>data-contracts</category>
-        
-      <category>databricks</category>
-        
-      <category>langgraph</category>
-        
-      <category>production</category>
-        
-      
-      <description>Why autonomous agents fail when given unconstrained SQL over Delta tables, and how to bind LangGraph state machines and executable ontologies to Databricks Unity Catalog and Mosaic AI.</description>
-      <link>https://hsnlabs.ai/blog/post/databricks-lakehouse-unity-catalog-langgraph-agent-architecture/</link>
-      <pubDate>Mon, 19 Oct 2026 00:00:00 +0000</pubDate>
-      <source url="https://hsnlabs.ai/blog/feed_rss_updated.xml">Hugo Nascimento · Enterprise Agent Architecture</source>
-      
-      <guid isPermaLink="true">https://hsnlabs.ai/blog/post/databricks-lakehouse-unity-catalog-langgraph-agent-architecture/</guid>
-      
-      <enclosure url="https://hsnlabs.ai/blog/assets/images/posts/databricks-lakehouse-unity-catalog-langgraph-agent-architecture/cover.webp" type="image/webp" length="None" />
       
     </item>
     

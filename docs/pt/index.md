@@ -18,6 +18,18 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
 ---
 
 <div class="blog-list" id="component-blog-list" data-posts-per-page="10">
+  <article class="blog-row blog-post-item" data-page="1" data-category="Future of Work" data-tags="future-of-work,agent-harness,ai-governance,accountability,cpf,enterprise-ai,incentives">
+    <a class="blog-row-card-link" href="/blog/pt/post/sabotadores-silenciosos-harness-agentico-lastro-cpf/">
+      <div class="blog-row-thumb">
+        <img src="../assets/images/posts/silent-saboteurs-agent-harness-ownership/cover.webp" alt="Sabotadores silenciosos da IA agêntica: coautoria no harness e ganho no CPF" loading="lazy">
+      </div>
+      <div class="blog-row-body">
+        <h2 class="blog-row-title">Sabotadores silenciosos da IA agêntica: coautoria no harness e ganho no CPF</h2>
+        <p class="blog-row-meta">2026-12-07 &bull; O Futuro do Trabalho</p>
+        <p class="blog-row-description">Funcionários viram sabotadores silenciosos quando ficam fora do harness agêntico. Veja como assinatura no CPF e bônus compartilhado viram o jogo.</p>
+      </div>
+    </a>
+  </article>
   <article class="blog-row blog-post-item" data-page="1" data-category="Why Agents Fail" data-tags="agent-harness,ai-governance,ai-security,enterprise-ai,mcp">
     <a class="blog-row-card-link" href="/blog/pt/post/deepseek-harness-e-a-armadilha-dos-plugins-em-2027/">
       <div class="blog-row-thumb">
@@ -126,7 +138,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="1" data-category="Why Agents Fail" data-tags="why-agents-fail,tco-ia,propriedade-intelectual,ontologia,enterprise-ai">
+  <article class="blog-row blog-post-item" data-page="2" data-category="Why Agents Fail" data-tags="why-agents-fail,tco-ia,propriedade-intelectual,ontologia,enterprise-ai" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/custo-humano-ia-tokens-e-fim-propriedade-intelectual-software/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/why-tokens-cost-two-percent-and-software-ip-collapses/cover.webp" alt="Custo humano da IA, tokens a 2% e o fim da propriedade intelectual em software" loading="lazy">
@@ -246,7 +258,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="2" data-category="Agentic AI" data-tags="databricks,langgraph,architecture,data-contracts,production" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="3" data-category="Agentic AI" data-tags="databricks,langgraph,architecture,data-contracts,production" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/arquitetura-agentes-databricks-lakehouse-unity-catalog-langgraph/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/databricks-lakehouse-unity-catalog-langgraph-agent-architecture/cover.webp" alt="Databricks Lakehouse e LangGraph: Conectando Unity Catalog e Mosaic AI a Máquinas de Estado Operacionais" loading="lazy">
@@ -366,7 +378,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="3" data-category="Agentic AI" data-tags="ontology,knowledge-graph,architecture" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="4" data-category="Agentic AI" data-tags="ontology,knowledge-graph,architecture" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/ontologia-vs-grafo-conhecimento/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/ontology-vs-knowledge-graph/cover.webp" alt="Ontologia vs Grafo de Conhecimento: Diferenças Centrais, Arquitetura e Aplicações Enterprise" loading="lazy">
@@ -486,7 +498,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="4" data-category="Future of Work" data-tags="insurance,healthcare,underwriting" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="5" data-category="Future of Work" data-tags="insurance,healthcare,underwriting" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/arbitragem-protocolo-sinistros-subscricao/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/protocol-arbitrage-claims-underwriting/cover.webp" alt="Arbitragem de Protocolo: Liquidação Multimodal Autônoma em Seguros e Saúde" loading="lazy">
@@ -606,7 +618,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="5" data-category="Agentic AI" data-tags="architecture,legacy-core,mainframe" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="6" data-category="Agentic AI" data-tags="architecture,legacy-core,mainframe" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/sistemas-legados-motor-execucao/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/legacy-core-backing-engine/cover.webp" alt="Sistemas Transacionais Legados Não Vão Morrer: Eles São o Motor" loading="lazy">
@@ -668,7 +680,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
   </article>
   <div id="blog-pagination" class="blog-pagination" data-total-pages="6" data-page-size="10">
     <div class="pagination-info">
-      <span id="pagination-status">Mostrando 1–10 de 54 posts</span>
+      <span id="pagination-status">Mostrando 1–10 de 55 posts</span>
     </div>
     <nav class="pagination-controls" aria-label="Paginação do Blog">
       <button class="pagination-btn pagination-nav" id="pagination-prev" disabled aria-label="Página anterior">
