@@ -135,6 +135,7 @@ Se a sua equipe de tecnologia ainda culpa o modelo de linguagem por falhas inter
 
 ## Referências técnicas e leituras relacionadas
 - <a href="https://hsnlabs.ai/langchain/">Engenharia de produção LangChain e LangGraph da hsnlabs</a>
+- <a href="/blog/pt/post/o-que-sao-agentes-de-ia-producao/">O que é agente de IA e como estruturar em produção</a>
 - <a href="https://www.langchain.com/blog/the-anatomy-of-an-agent-harness">Vivek Trivedy, LangChain Blog: The Anatomy of an Agent Harness</a>
 - <a href="https://blog.langchain.com/improving-deep-agents-with-harness-engineering">LangChain Blog: Improving Deep Agents with harness engineering</a>
 - <a href="https://github.com/langchain-ai/deepagents">Deep Agents no GitHub: biblioteca open-source de harness sobre LangGraph</a>

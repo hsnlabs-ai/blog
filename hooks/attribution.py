@@ -253,7 +253,10 @@ def on_page_content(html, page, config, files):
             schema_data["dateModified"] = str(page.meta.get("updated") or pub_date)
         if page.meta.get("category"):
             schema_data["articleSection"] = str(page.meta["category"])
-        if page.meta.get("tags"):
+        if page.meta.get("keywords"):
+            kw_val = page.meta["keywords"]
+            schema_data["keywords"] = ", ".join(str(t) for t in kw_val) if isinstance(kw_val, list) else str(kw_val)
+        elif page.meta.get("tags"):
             schema_data["keywords"] = ", ".join(str(t) for t in page.meta["tags"])
 
         json_ld = f'\n<script type="application/ld+json">\n{json.dumps(schema_data, ensure_ascii=False, indent=2)}\n</script>\n'

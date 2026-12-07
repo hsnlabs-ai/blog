@@ -49,7 +49,7 @@
         {% if (created or updated) and not (config.theme.components and config.theme.components.page_dates == False) %}
         <p class="page-dates">
             {% if page.file and page.file.src_uri.startswith('pt/') %}
-                {% if created %}Publicado em {{ created }}{% endif %}
+                {% if created %}Publicado em {{ created }}{% endif %}{% if page.meta and page.meta.updated and page.meta.updated != page.meta.date %} · atualizado em {{ page.meta.updated }}{% endif %}
             {% else %}
                 {% if created %}Created on {{ created }}{% endif %}
                 {% if updated and updated != created %} — updated on {{ updated }}{% endif %}

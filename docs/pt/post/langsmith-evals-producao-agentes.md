@@ -147,6 +147,7 @@ Qualquer que seja a ferramenta escolhida, a regra de engenharia não muda: **nun
 ---
 
 ## Recursos estratégicos e leituras relacionadas
+- <a href="/blog/pt/post/o-que-sao-agentes-de-ia-producao/">O que é agente de IA e como estruturar em produção</a>
 - <a href="/blog/pt/post/arquitetura-agentes-braintrust-evals-cicd-langgraph/">Braintrust Evals e LangGraph: Substituindo Testes Manuais por CI/CD Determinístico</a>
 - <a href="/blog/pt/post/cemiterio-de-pocs/">Por Que Agentes Falham: O Cemitério de PoCs</a>
 - <a href="https://www.langchain.com/blog/how-we-build-evals-for-deep-agents">Estudo original da LangChain: How We Build Evals for Deep Agents</a>

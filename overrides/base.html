@@ -96,6 +96,9 @@
       <meta name="date" content="{{ page.meta.date }}">
       <meta property="article:published_time" content="{{ page.meta.date }}">
       {%- endif -%}
+      {%- if page.meta.updated -%}
+      <meta property="article:modified_time" content="{{ page.meta.updated }}">
+      {%- endif -%}
       {%- if page.meta.category -%}
       <meta property="article:section" content="{{ page.meta.category }}">
       {%- endif -%}

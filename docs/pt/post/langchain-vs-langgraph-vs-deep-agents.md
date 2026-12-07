@@ -138,6 +138,7 @@ Para equipes que já operam fluxos em produção no Brasil, o critério de migra
 
 ## Referências técnicas e leituras relacionadas
 - <a href="https://hsnlabs.ai/langchain/">Engenharia de produção LangChain e LangGraph da hsnlabs</a>
+- <a href="/blog/pt/post/o-que-sao-agentes-de-ia-producao/">O que é agente de IA e como estruturar em produção</a>
 - <a href="https://www.langchain.com/blog/deep-agents-vs-langchain-vs-langgraph">LangChain Blog: Deep Agents, LangChain, and LangGraph</a>
 - <a href="https://langchain-ai.github.io/langgraph/">LangGraph Technical Documentation: runtime durável e grafos cíclicos</a>
 - <a href="https://docs.langchain.com/">LangChain Documentation: agentes e middleware</a>

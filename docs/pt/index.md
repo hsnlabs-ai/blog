@@ -198,15 +198,15 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="2" data-category="Agentic AI" data-tags="ai-agents,langchain,langgraph,enterprise,architecture" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="2" data-category="Agentic AI" data-tags="ai-agents,langchain,langgraph,deep-agents,langsmith,enterprise,architecture" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/o-que-sao-agentes-de-ia-producao/">
       <div class="blog-row-thumb">
-        <img src="../assets/images/posts/what-are-ai-agents-enterprise-production/cover.webp" alt="O que são agentes de IA na prática corporativa além de chatbots" loading="lazy">
+        <img src="../assets/images/posts/what-are-ai-agents-enterprise-production/cover.webp" alt="O que é agente de IA e como estruturar em produção" loading="lazy">
       </div>
       <div class="blog-row-body">
-        <h2 class="blog-row-title">O que são agentes de IA na prática corporativa além de chatbots</h2>
+        <h2 class="blog-row-title">O que é agente de IA e como estruturar em produção</h2>
         <p class="blog-row-meta">2026-11-12 &bull; Agentic AI</p>
-        <p class="blog-row-description">Entenda o que são agentes de IA além de chatbots, os seis níveis de autonomia até máquinas de estado em LangGraph e a infraestrutura do LangSmith em produção.</p>
+        <p class="blog-row-description">Entenda o que é agente de IA além de chatbots, os seis níveis de autonomia e como combinar LangGraph, Deep Agents e LangSmith em produção.</p>
       </div>
     </a>
   </article>
