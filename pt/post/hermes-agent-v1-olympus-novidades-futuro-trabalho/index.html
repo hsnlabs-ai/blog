@@ -1,0 +1,925 @@
+
+
+<!doctype html>
+<html lang="pt-BR" data-bs-theme="">
+
+<head>
+    <title>Hermes Agent v1.0.0 Olympus: novidades, do OpenClaw ao futuro do trabalho - Hugo S. Nascimento</title>
+
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="icon" type="image/x-icon" href="../../../assets/brand/favicons/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="../../../assets/brand/favicons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../../../assets/brand/favicons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../../../assets/brand/favicons/favicon-16x16.png">
+    <meta name="theme-color" content="#52B4FD"><link rel="canonical" href="https://hsnlabs.ai/blog/pt/post/hermes-agent-v1-olympus-novidades-futuro-trabalho/">
+    <meta name="title" content="Hermes Agent v1.0.0 Olympus: novidades, do OpenClaw ao futuro do trabalho">
+    <meta name="description" content="Novidades do Hermes Agent v1.0.0 The Olympus Release: novo visual, acesso remoto ao computador, prompt caching, subagentes e impacto no futuro do trabalho.">
+
+    <!-- OpenGraph Metadata -->
+    <meta property="og:site_name" content="hsnlabs">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Hermes Agent v1.0.0 Olympus: novidades, do OpenClaw ao futuro do trabalho">
+    <meta property="og:description" content="Novidades do Hermes Agent v1.0.0 The Olympus Release: novo visual, acesso remoto ao computador, prompt caching, subagentes e impacto no futuro do trabalho.">
+    <meta property="og:url" content="https://hsnlabs.ai/blog/pt/post/hermes-agent-v1-olympus-novidades-futuro-trabalho/">
+    <meta property="og:image" content="https://hsnlabs.ai/blog/assets/images/posts/hermes-agent-v1-olympus-release-openclaw-future-of-work/cover.webp">
+    <meta property="og:image:secure_url" content="https://hsnlabs.ai/blog/assets/images/posts/hermes-agent-v1-olympus-release-openclaw-future-of-work/cover.webp">
+    <meta property="og:image:alt" content="Hermes Agent v1.0.0 Olympus: novidades, do OpenClaw ao futuro do trabalho"><meta property="og:image:type" content="image/webp"><!-- Twitter Card Metadata -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@hsnlabs">
+    <meta name="twitter:creator" content="@hugo_nasc">
+    <meta name="twitter:title" content="Hermes Agent v1.0.0 Olympus: novidades, do OpenClaw ao futuro do trabalho">
+    <meta name="twitter:description" content="Novidades do Hermes Agent v1.0.0 The Olympus Release: novo visual, acesso remoto ao computador, prompt caching, subagentes e impacto no futuro do trabalho.">
+    <meta name="twitter:image" content="https://hsnlabs.ai/blog/assets/images/posts/hermes-agent-v1-olympus-release-openclaw-future-of-work/cover.webp"><meta name="author" content="Hugo S. Nascimento"><meta name="date" content="2026-12-08">
+      <meta property="article:published_time" content="2026-12-08"><meta property="article:section" content="Future of Work">
+
+    <script>var base_url = '../../..';</script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <link rel="stylesheet" href="../../../assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../../../assets/css/root.min.css">
+    <link rel="stylesheet" href="../../../assets/css/main.min.css">
+    <link rel="stylesheet" href="../../../assets/css/media.min.css">
+    <link rel="stylesheet" href="../../../assets/css/mkdocstrings.min.css">
+    <link href="../../../stylesheets/extra.css" rel="stylesheet">
+    <link href="../../../assets/css/pagination.css" rel="stylesheet">
+    
+
+
+<!-- Feeds and Crawlers -->
+
+<link rel="alternate" type="application/rss+xml" title="RSS Feed PT-BR - Hugo S. Nascimento" href="../../../feed_rss_pt.xml">
+<link rel="alternate" type="application/json" title="JSON Feed PT-BR - Hugo S. Nascimento" href="../../../feed_json_pt.json">
+
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+
+<!-- Search Engine Verification -->
+<meta name="msvalidate.01" content="fb6d944d28fc4484bd669f6d9c4d3292">
+<meta name="google-site-verification" content="G-5W07LG1W4K">
+
+<!-- GEO and Local SEO -->
+<meta name="geo.region" content="BR-SP">
+<meta name="geo.placename" content="São Paulo">
+<meta name="geo.position" content="-23.561684;-46.655981">
+<meta name="ICBM" content="-23.561684, -46.655981">
+
+<!-- Typography: Plus Jakarta Sans, Inter & JetBrains Mono -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+
+<!-- Google Analytics (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-5W07LG1W4K"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-5W07LG1W4K');
+</script>
+
+<!-- Structured Data -->
+
+</head>
+
+<body>
+    <!-- FIXED / STICKY HEADER -->
+    <header class="header-nav" id="component-header">
+        <div class="container header-container">
+            <!-- block header -->
+<div class="blog-header-inner">
+  <div class="blog-header-brand-group">
+    
+    <a href="https://hsnlabs.ai/" class="blog-brand-link" title="hsnlabs">
+      <img src="../../../assets/brand/lockups/hsnlabs-lockup-horizontal-light.png" alt="hsnlabs" class="blog-brand-logo">
+    </a>
+    <span class="blog-brand-sep" aria-hidden="true">/</span>
+    <a href="../../" class="blog-badge-link" title="hsnlabs Blog">
+      <span class="blog-badge-text">Blog</span>
+    </a>
+    
+  </div>
+
+  <nav class="blog-header-menu" aria-label="Main Navigation">
+    
+    <a href="../../" class="blog-nav-link ">Posts</a>
+    <a href="https://hsnlabs.ai/bootcamp/" class="blog-nav-link">Agentic Bootcamp™</a>
+    <a href="https://hsnlabs.ai/advisory/" class="blog-nav-link">Advisory</a>
+    
+  </nav>
+
+  <div class="blog-header-actions">
+    <button class="blog-action-icon blog-search-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#collapseExample" aria-expanded="false" aria-controls="collapseExample" title="Buscar posts" aria-label="Buscar posts">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="11" cy="11" r="8"></circle>
+        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+      </svg>
+    </button>
+    
+    <a href="../../../feed_rss_created.xml" class="blog-action-icon blog-rss-link" title="RSS Feed 2.0" target="_blank" rel="noopener" aria-label="RSS Feed">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M6.18 15.64a2.18 2.18 0 0 1 2.18 2.18C8.36 19 7.38 20 6.18 20C5 20 4 19 4 17.82a2.18 2.18 0 0 1 2.18-2.18M4 4.44A15.56 15.56 0 0 1 19.56 20h-2.83A12.73 12.73 0 0 0 4 7.27V4.44m0 5.66a9.9 9.9 0 0 1 9.9 9.9h-2.83A7.07 7.07 0 0 0 4 12.93v-2.83z"/>
+      </svg>
+    </a>
+
+    <a href="https://github.com/hsnlabs-ai" class="header-github-link" target="_blank" rel="noopener" title="View GitHub">
+      <svg viewBox="0 0 24 24"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.462-1.11-1.462-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.831.092-.646.35-1.086.636-1.336-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0112 6.836c.85.004 1.705.114 2.504.336 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.578.688.48C19.138 20.161 22 16.416 22 12c0-5.523-4.477-10-10-10z"/></svg>
+      <span>hsnlabs</span>
+    </a>
+
+    
+    <div class="lang-switch">
+      <a href="../../../post/hermes-agent-v1-olympus-release-openclaw-future-of-work/" class="lang-item">EN</a>
+      <span class="lang-sep">·</span>
+      <span class="lang-item active">PT</span>
+    </div>
+    <a href="https://hsnlabs.ai/bootcamp/" class="btn btn-primary blog-header-cta">Conhecer o Agentic Bootcamp™</a>
+    
+  </div>
+</div>
+<!-- endblock -->
+        </div>
+    </header>
+
+    <div class="blog-body-wrapper">
+        <main class="blog-main-content">
+            <div class="container search-container-wrap"><!-- block search -->
+<div class="collapse" id="collapseExample">
+    <div role="search" class="search-box">
+        <form id="rtd-search-form" class="wy-form" action="../../../search.html" method="get">
+            <input type="text" name="q" class="search-query"
+            placeholder="Search docs" title="Type search term here" />
+        </form>
+    </div>
+</div>
+<!-- endblock -->
+            </div>
+
+            
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-3 d-none d-md-block" id="component-sidebar">
+                        <!-- block sidebar -->
+<div class="navbar-expand-md" role="complementary">
+    
+    
+</div>
+
+<!-- block blog_sidebar -->
+
+
+
+<div class="blog-sidebar" id="component-blog-sidebar">
+
+    <div class="blog-sidebar-widget" style="background: #FFFFFF; border: 1.25px solid #14181F; border-radius: 10px; padding: 18px 16px; margin-bottom: 24px; position: relative; overflow: hidden;">
+        <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 12px;">
+            <div class="founder-callout-avatar" data-initial-index="0" style="width: 44px; height: 44px; border: 1.25px solid #14181F; border-radius: 6px; flex-shrink: 0; overflow: hidden; background: #F8F9F6;">
+                <img src="https://hsnlabs.ai/assets/images/author/pool/hugo_01.jpg" alt="Hugo S. Nascimento" width="44" height="44" style="display: block; width: 100%; height: 100%; object-fit: cover;" />
+            </div>
+            <div>
+                <div style="font-size: 0.72rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted);">Liderança Técnica</div>
+                <div style="font-size: 0.88rem; font-weight: 600; color: var(--ink); line-height: 1.2;">Compartilhe com Hugo, CPTO</div>
+            </div>
+        </div>
+        <a href="https://hsnlabs.ai/#contact" class="blog-sidebar-cta-outline" style="display: block; text-align: center; background: #FFFFFF; color: #14181F; border: 1.25px solid #14181F; border-radius: 8px; padding: 7px 12px; font-size: 0.8rem; font-weight: 600; text-decoration: none; transition: background-color 0.15s ease; white-space: nowrap;">
+            Iniciar Conversa
+        </a>
+    </div>
+
+    
+    <div class="blog-sidebar-widget">
+        <h3 class="blog-sidebar-widget-title">Posts Recentes</h3>
+        <ul class="blog-sidebar-list">
+            
+            
+            <li>
+                <a href="./">Hermes Agent v1.0.0 Olympus: novidades, do OpenClaw ao futuro do trabalho</a>
+                
+                <div class="blog-sidebar-post-meta">
+                    <span class="blog-sidebar-date" data-date="2026-12-08">postado hoje</span>
+                </div>
+                
+            </li>
+            
+            <li>
+                <a href="../sabotadores-silenciosos-harness-agentico-lastro-cpf/">Sabotadores silenciosos da IA agêntica: coautoria no harness e ganho no CPF</a>
+                
+                <div class="blog-sidebar-post-meta">
+                    <span class="blog-sidebar-date" data-date="2026-12-07">há 1 dia</span>
+                </div>
+                
+            </li>
+            
+            <li>
+                <a href="../deepseek-harness-e-a-armadilha-dos-plugins-em-2027/">DeepSeek Harness e a armadilha dos plugins em 2027</a>
+                
+                <div class="blog-sidebar-post-meta">
+                    <span class="blog-sidebar-date" data-date="2026-12-05">há 3 dias</span>
+                </div>
+                
+            </li>
+            
+            <li>
+                <a href="../quando-agente-ia-erra-qual-cpf-responde/">Responsabilidade em Agentes de IA: Quem Responde Quando Dá M****?</a>
+                
+                <div class="blog-sidebar-post-meta">
+                    <span class="blog-sidebar-date" data-date="2026-12-05">há 3 dias</span>
+                </div>
+                
+            </li>
+            
+            <li>
+                <a href="../de-usuario-a-gerente-de-agentes-assinatura-no-cpf/">De usuário a gerente de agentes: todo agente vai ter um CPF assinando por ele</a>
+                
+                <div class="blog-sidebar-post-meta">
+                    <span class="blog-sidebar-date" data-date="2026-12-04">há 4 dias</span>
+                </div>
+                
+            </li>
+            
+        </ul>
+    </div>
+    
+
+    
+    <div class="blog-sidebar-widget">
+        <h3 class="blog-sidebar-widget-title">Categorias</h3>
+        <ul class="blog-sidebar-list">
+            
+                
+                <li><a href="../../?cat=Agentic%20AI">Agentic AI</a></li>
+                
+                <li><a href="../../?cat=Why%20Agents%20Fail">Por Que Agentes Falham</a></li>
+                
+                <li><a href="../../?cat=Future%20of%20Work">O Futuro do Trabalho</a></li>
+                
+            
+        </ul>
+    </div>
+    
+
+    
+    <div class="blog-sidebar-widget">
+        <h3 class="blog-sidebar-widget-title">Tags</h3>
+        <div class="blog-sidebar-tags">
+            
+                
+                <a class="blog-sidebar-tag" href="../../?tag=future-of-work">future-of-work</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=hermes-agent">hermes-agent</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=openclaw">openclaw</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=agent-harness">agent-harness</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=always-on-agents">always-on-agents</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=ai-agents">ai-agents</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=enterprise-ai">enterprise-ai</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=ai-governance">ai-governance</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=accountability">accountability</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=incentives">incentives</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=workforce-transition">workforce-transition</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=ai-security">ai-security</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=mcp">mcp</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=liability">liability</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=agent-governance">agent-governance</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=event-driven">event-driven</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=architecture">architecture</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=production">production</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=guardrails">guardrails</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=agentic-ai">agentic-ai</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=post-quantum-cryptography">post-quantum-cryptography</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=cbom">cbom</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=code-auditing">code-auditing</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=regulated-professions">regulated-professions</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=legal-liability">legal-liability</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=ai-insurance">ai-insurance</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=gtm">gtm</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=b2b">b2b</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=economics">economics</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=why-agents-fail">why-agents-fail</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=agentic-commerce">agentic-commerce</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=browser-agents">browser-agents</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=saas-pricing">saas-pricing</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=unit-economics">unit-economics</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=ai-tco">ai-tco</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=software-ip">software-ip</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=ontology">ontology</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=ai-adoption">ai-adoption</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=case-studies">case-studies</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=langsmith">langsmith</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=evaluation">evaluation</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=deep-agents">deep-agents</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=observability">observability</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=loop-engineering">loop-engineering</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=langgraph">langgraph</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=context-engineering">context-engineering</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=agent-memory">agent-memory</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=rag">rag</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=langchain">langchain</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=enterprise">enterprise</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=comparison">comparison</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=c-suite">c-suite</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=databricks">databricks</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=data-contracts">data-contracts</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=snowflake">snowflake</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=canvas">canvas</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=enterprise-agents">enterprise-agents</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=methodology">methodology</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=crm">crm</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=model-context-protocol">model-context-protocol</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=saas">saas</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=bpo">bpo</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=roi">roi</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=ebitda">ebitda</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=python">python</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=database">database</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=sql">sql</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=vector-database">vector-database</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=ai-failures">ai-failures</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=knowledge-graph">knowledge-graph</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=data-engineering">data-engineering</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=operational-ontology">operational-ontology</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=deterministic-ai">deterministic-ai</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=margins">margins</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=consulting">consulting</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=sprint">sprint</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=ai-philosophy">ai-philosophy</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=leadership">leadership</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=human-agency">human-agency</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=culture">culture</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=collections">collections</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=hr-tech">hr-tech</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=insurance">insurance</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=arbitrage">arbitrage</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=erp-support">erp-support</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=helpdesk">helpdesk</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=rpa">rpa</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=automation">automation</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=poc">poc</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=latam-airlines">latam-airlines</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=llm-judge">llm-judge</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=audit">audit</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=api-loops">api-loops</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=erp">erp</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=legacy-core">legacy-core</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=mainframe">mainframe</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=schema-drift">schema-drift</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=state-machines">state-machines</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=legacy-it">legacy-it</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=reliability">reliability</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=hsnlabs">hsnlabs</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=manifesto">manifesto</a>
+                
+            
+        </div>
+    </div>
+    
+
+</div>
+
+<!-- endblock -->
+
+<!-- endblock -->
+                    </div>
+                    <div class="col-md-9 col-12" id="component-content">
+                        <!-- block content -->
+<section class="container post" id="component-content">
+    <article>
+        
+        <nav class="article-breadcrumb-nav" aria-label="Breadcrumb">
+            
+            <a href="../../" class="article-breadcrumb-back">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="19" y1="12" x2="5" y2="12"></line>
+                    <polyline points="12 19 5 12 12 5"></polyline>
+                </svg>
+                Todos os Posts
+            </a>
+            
+            
+            <span class="article-breadcrumb-sep">/</span>
+            
+                
+                <span class="article-breadcrumb-category">O Futuro do Trabalho</span>
+                
+            
+            
+        </nav>
+
+        <header>
+            
+                <h1 class=" title" id="component-title">Hermes Agent v1.0.0 Olympus: novidades, do OpenClaw ao futuro do trabalho</h1>
+            
+        </header>
+        
+        
+        
+        <p class="page-dates">
+            
+                Publicado em 2026-12-08
+            
+        </p>
+        
+        <hr class="page-dates-divider">
+        
+        
+        
+
+        
+        <figure class="article-hero-figure">
+            <img src="../../../assets/images/posts/hermes-agent-v1-olympus-release-openclaw-future-of-work/cover.webp" alt="Hermes Agent v1.0.0 Olympus: novidades, do OpenClaw ao futuro do trabalho" loading="eager" />
+        </figure>
+        
+
+        <div class="article-content-body">
+            <p><em>Tempo de leitura: 8 minutos. Autor: Hugo S. Nascimento.</em></p>
+<!-- more -->
+
+<p><em>Contexto: Lançado em 8 de dezembro de 2026 pela Nous Research, o Hermes Agent v1.0.0, batizado de The Olympus Release, consolida mais de 22.110 commits, 5.345 pull requests mesclados e 2.300 contribuidores desde a versão 0.23.0. Como early adopter que começou no OpenClaw desde o primeiro dia, analiso aqui o que mudou na versão 1.0.0 e por que a minoria que já opera com agentes pessoais hoje está abrindo uma distância difícil de alcançar no futuro do trabalho.</em></p>
+<p>Eu sou um early adopter teimoso. Comecei a usar o <strong>OpenClaw</strong> logo no começo do projeto, quando quase todo mundo ao redor ainda tratava agentes locais de terminal como curiosidade de fim de semana. Aquilo mudou a minha vida operacional e, sendo bem honesto, hoje eu não vivo mais sem um agente autônomo rodando ao meu lado.</p>
+<p>A minha aposta para o futuro do trabalho é direta: em poucos anos, nenhum profissional de conhecimento vai conseguir trabalhar sem um agente pessoal conectado aos próprios arquivos, mensageiros e sistemas. Hoje, porém, ainda é uma minoria muito pequena dos trabalhadores que usa esse tipo de infraestrutura no dia a dia.</p>
+<p>O lançamento do <strong>Hermes Agent v1.0.0</strong>, conhecido como <strong>The Olympus Release</strong>, em 8 de dezembro de 2026, marca exatamente a transição dessa tecnologia de ferramenta experimental para um ambiente feito para permanecer ligado o tempo inteiro na rotina real de trabalho.</p>
+<hr />
+<h2 id="do-openclaw-ao-hermes">Do OpenClaw ao Hermes</h2>
+<p>Como contei recentemente em um <a href="https://www.linkedin.com/in/hugosoaresnascimento/">post no LinkedIn</a> ao comparar o Hermes Agent da Nous Research com agentes proativos de mercado, a primeira vez que fiquei realmente intrigado com agentes contínuos foi observando o sistema ainda rudimentar de heartbeat do OpenClaw. A ideia de um agente que não espera você abrir uma aba para perguntar algo, mas acorda em ciclos próprios para conferir pendências, já apontava o que viria depois.</p>
+<p>Na prática, quando levei esse aprendizado para os nossos projetos na Eva People e na <a href="https://hsnlabs.ai/">hsnlabs</a>, onde acumulamos mais de um milhão de interações entre humanos e agentes em clientes corporativos como Deloitte, Santander, Softplan e Caju, percebi que o segredo nunca está em deixar um modelo queimando tokens sem parar. No artigo <a href="/blog/pt/post/agentes-always-on-arquitetura-orientada-eventos/">Arquitetura Agêntica Always-On: Agentes 24h Sem Desperdício de Tokens</a>, mostrei como essa ilusão de presença contínua depende de event inbox, timers duráveis, memória persistente e controle de saída.</p>
+<p>É exatamente essa maturidade que o Hermes Agent v1.0.0 traz para a mesa do usuário individual e de times técnicos no desktop, na nuvem e no terminal.</p>
+<hr />
+<h2 id="novo-visual-e-nomes">Novo visual e nomes</h2>
+<p>A manchete visual da versão 1.0.0 é a reformulação completa do <strong>Hermes Desktop</strong> e do <strong>Webapp</strong>, agora ativada por padrão. A interface ganhou uma barra de navegação única com acesso direto a <strong>Chats</strong>, <strong>Agents</strong>, <strong>Connections</strong>, <strong>Hermes Market</strong>, <strong>Library</strong>, <strong>Routines</strong> e <strong>Settings</strong>, além de barra lateral agrupada por máquina, agente e projeto e suporte a visualização dividida em qualquer tela. Quem preferir o layout clássico pode voltar com um clique em <strong>Settings → Appearance</strong>.</p>
+<p>Para quem já usava versões anteriores, a atualização exibe uma tela de boas-vindas chamada <strong>Hermes got a new look</strong> com setas ligando cada termo antigo ao novo destino no workspace. Caso você tenha fechado essa tela e queira reencontrá-la para explorar ou capturar imagens, basta clicar no ícone de sino <strong>Notifications</strong> na barra lateral esquerda e selecionar <strong>Open introduction</strong>.</p>
+<figure class="article-editorial-figure landscape">
+  <img src="../../../assets/images/posts/hermes-agent-v1-olympus-release-openclaw-future-of-work/hermes-v1-got-a-new-look.webp" alt="Tela Hermes got a new look do Hermes Agent v1.0.0 mostrando as cinco mudanças de nome com setas de transição" width="1440" height="980" loading="lazy">
+  <figcaption class="editorial-caption">Tela Hermes got a new look no Hermes Desktop v1.0.0: cada seta mapeia os nomes antigos da arquitetura clássica para os novos destinos do workspace redesenhado.</figcaption>
+</figure>
+
+<p>A tabela abaixo resume as cinco mudanças de nomenclatura trazidas pela atualização:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Nome anterior</th>
+<th style="text-align: left;">Novo nome no v1.0.0</th>
+<th style="text-align: left;">Papel dentro do workspace</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Sessions</strong></td>
+<td style="text-align: left;"><strong>Chats</strong></td>
+<td style="text-align: left;">Conversas organizadas abaixo do agente que as executou</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Profiles</strong></td>
+<td style="text-align: left;"><strong>Agents</strong></td>
+<td style="text-align: left;">Especialistas isolados com memória, regras e ajustes próprios</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Artifacts</strong></td>
+<td style="text-align: left;"><strong>Library</strong></td>
+<td style="text-align: left;">Repositório unificado do que seus agentes produzem</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Cron jobs</strong></td>
+<td style="text-align: left;"><strong>Routines</strong></td>
+<td style="text-align: left;">Tarefas agendadas que entregam resultados na nova Inbox</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Gateways</strong></td>
+<td style="text-align: left;"><strong>Machines</strong></td>
+<td style="text-align: left;">Máquinas locais, servidores SSH ou instâncias na Hermes Cloud</td>
+</tr>
+</tbody>
+</table>
+<p>Para novos usuários ou instalações limpas, o aplicativo abre com a tela <strong>Welcome to Hermes</strong>, que já apresenta o fluxo orientado a delegação de tarefas em <strong>Chats</strong>, <strong>Agents</strong>, <strong>Connections</strong> e <strong>Routines</strong>.</p>
+<figure class="article-editorial-figure landscape">
+  <img src="../../../assets/images/posts/hermes-agent-v1-olympus-release-openclaw-future-of-work/hermes-v1-welcome-screen.webp" alt="Nova tela inicial Welcome to Hermes no Hermes Desktop v1.0.0 com barra lateral unificada" width="1440" height="980" loading="lazy">
+  <figcaption class="editorial-caption">Tela inicial Welcome to Hermes na versão 1.0.0: navegação única entre Chats, Agents, Connections, Hermes Market, Library e Routines.</figcaption>
+</figure>
+
+<p>Vale um aviso prático para o público brasileiro: a interface gráfica do <strong>Hermes Desktop</strong> ainda não possui tradução para português nesta versão, trazendo nove idiomas empacotados como inglês, espanhol e francês, enquanto o catálogo <code>locales</code> da linha de comando já conta com tradução em português.</p>
+<hr />
+<h2 id="principais-novidades-tecnicas">Principais novidades técnicas</h2>
+<p>Mais importante do que o redesenho visual é o que mudou embaixo do capô para transformar o Hermes em um sistema que permanece ativo sem exigir vigilância constante:</p>
+<ol>
+<li><strong>Agente remoto operando seu computador local:</strong> um agente rodando na Hermes Cloud, em um servidor SSH ou em URL remota agora pode rodar comandos no terminal, ler ou editar arquivos e interagir com a tela da máquina onde o Desktop está aberto. O recurso nasce desligado por segurança e é ativado em <strong>Settings → Machines → Your computer</strong> com modo <strong>Ask every time</strong>, que exige aprovação em cartão no chat e remove chaves de API dos comandos enviados.</li>
+<li><strong>Máquinas na nuvem descobertas sozinhas:</strong> ao entrar com a conta Nous, todas as máquinas da <strong>Hermes Cloud</strong> aparecem automaticamente na aba <strong>Machines</strong> sem precisar colar URLs nem tokens, permanecendo em suspensão até serem abertas. Também chegou a migração completa em <strong>Settings → Backup &amp; Transfer</strong> e via <code>hermes cloud transfer</code> no terminal.</li>
+<li><strong>Execução contínua e reinício educado:</strong> novas instalações passam a iniciar o serviço em segundo plano no login do sistema. Canais de mensageria ligam em segundos sem derrubar o gateway, e atualizações aguardam o término das respostas em curso antes de reiniciar, salvo quando o usuário força parada imediata com <code>hermes update --force</code>.</li>
+<li><strong>Prompt caching com ciclo gerenciado:</strong> ativado por padrão em <code>prompt_caching.cache_ttl: auto</code>, o Hermes mede o relógio de expiração do provedor, mantém o cache aquecido apenas enquanto isso custa menos do que reenviar o contexto e compacta chats ociosos antes de o cache vencer. Subagentes irmãos também passam a compartilhar cache em modelos OpenAI e Claude.</li>
+<li><strong>Subagentes resilientes a quedas:</strong> processos paralelos interrompidos por reinício, falha ou limite de uso podem ser retomados exatamente no mesmo diretório e histórico via <code>delegate_task</code> com <code>action="continue"</code> ou de forma automática com <code>delegation.auto_resume: true</code>. O teto fixo de 250 passos foi removido por padrão, e execuções paralelas em Git worktrees mostram a lista de branches e o estado dos pull requests.</li>
+<li><strong>MCP em uma tela e conexões autorrecuperáveis:</strong> os comandos <code>/mcp</code> e <code>hermes mcp</code>, junto com a página <strong>Connections</strong> no Desktop, permitem ligar ou desligar ferramentas individuais ao vivo e autenticar servidores via OAuth para Google, Microsoft Entra e monday.com.</li>
+<li><strong>Grupos multi-máquina e Routine Inbox:</strong> chats em grupo passaram a rodar no gateway, aceitando bots distribuídos em computadores diferentes, exibindo cartões de progresso dos colegas e enviando resultados de rotinas agendadas para uma <strong>Inbox</strong> com contagem de não lidos.</li>
+<li><strong>Trava contra entregas autônomas sem humano:</strong> execuções disparadas sozinhas por rotinas, webhooks ou Kanban bloqueiam automaticamente merges, releases e pushes para <code>main</code> por padrão. No navegador embutido, senhas vêm do cofre do Hermes, Bitwarden ou 1Password, enquanto códigos OTP em Slack ou Discord são digitados em formulário privado invisível para o modelo.</li>
+<li><strong>Novos modelos e núcleo mais leve:</strong> os seletores já trazem <strong>Gemini 4 Neon, Hydrogen e Carbon</strong>, <strong>GPT-6.2 Astra e Sol</strong> com opção de 900K de contexto no Codex e <strong>Claude Mythos 5.2</strong> com <code>/fast</code> e 1M de contexto. Cada chamada envia cerca de 2.600 tokens a menos em definições de ferramentas, edições em Python e TypeScript passam por verificação de tipos em ~20 ms com <code>ty</code> e <code>tsrs</code>, e o catálogo saltou de 1.051 para 2.918 plugins, sendo 20 deles verificados por fabricantes.</li>
+</ol>
+<hr />
+<blockquote>
+<p><strong>[Agentes] x [a Gente]</strong> — Fora do hype, discutimos como Agentic AI multiplica e alavanca a capacidade laboral humana. Análises quinzenais publicadas na newsletter de Hugo S. Nascimento no LinkedIn com mais de 1.600 assinantes. <a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7397999984089935872">Acompanhar no LinkedIn ↗</a></p>
+</blockquote>
+<h2 id="o-que-isso-prova-no-trabalho">O que isso prova no trabalho</h2>
+<p>Nos últimos artigos que publiquei aqui no blog e na newsletter <a href="https://www.linkedin.com/newsletters/agentes-x-a-gente-7397999984089935872">[Agentes] x [a Gente]</a> no LinkedIn, hoje com mais de 1.670 assinantes, venho defendendo três teses sobre como agentes mudam a carreira e a operação corporativa. O lançamento do Hermes Agent v1.0.0 confirma todas elas no código.</p>
+<p>Primeiro, como expliquei no artigo <a href="/blog/pt/post/o-que-e-agent-harness-producao/">A Anatomia do Agent Harness em 2026</a>, também adaptado recentemente para o LinkedIn, <strong>agente é igual a modelo somado ao harness</strong>. O salto do Hermes 1.0 não veio da troca de pesos de um LLM, mas da engenharia ao redor: gerenciamento econômico de prompt cache, compactação antes da perda de contexto, persistência de subagentes em worktrees e isolamento de segredos fora do alcance do modelo.</p>
+<p>Segundo, a explosão para quase três mil plugins e conectores mostra o abismo entre produtividade individual e perímetro corporativo. No meu notebook pessoal, plugins e skills multiplicam velocidade. Já dentro de empresas com ERPs e dados regulados pela LGPD, como alertei em <a href="/blog/pt/post/deepseek-harness-e-a-armadilha-dos-plugins-em-2027/">DeepSeek Harness e a armadilha dos plugins em 2027</a>, importar extensões sem catálogo assinado, AI-BOM e sandbox efêmera cria um risco grave de cadeia de suprimento.</p>
+<pre class="mermaid"><code>flowchart LR
+    A["1. Uso Pessoal Early Adopter&lt;br&gt;OpenClaw Heartbeat e Terminal Local"] --&gt; B["2. Workbench Individual v1.0.0&lt;br&gt;Hermes Desktop, Routines e Cache Auto"]
+    B --&gt; C["3. Escala Corporativa Governada&lt;br&gt;Sandbox Efemera, Alçada e Assinatura no CPF"]</code></pre>
+<p>Terceiro, existe um motivo pelo qual o próprio Hermes 1.0 passou a bloquear pushes para a branch <code>main</code> em turnos sem humano assistindo. Nos artigos <a href="/blog/pt/post/de-usuario-a-gerente-de-agentes-assinatura-no-cpf/">De usuário a gerente de agentes: todo agente vai ter um CPF assinando por ele</a> e <a href="/blog/pt/post/quando-agente-ia-erra-qual-cpf-responde/">Responsabilidade em Agentes de IA: Quem Responde Quando Dá M****?</a>, mostrei que autonomia sem dono identificável gera passivo jurídico. E quando a empresa empurra o harness sem envolver quem opera a área e sem dividir o ganho, como detalhei em <a href="/blog/pt/post/sabotadores-silenciosos-harness-agentico-lastro-cpf/">Sabotadores silenciosos da IA agêntica</a>, o time boicota a adoção.</p>
+<p>Para o profissional individual, o recado é igualmente claro. No texto inaugural <a href="/blog/pt/post/o-fenomeno-high-ic/">O Fenômeno High IC: Produtividade e Equipes Enxutas</a>, mostrei que especialistas capazes de comandar agentes entregam trabalho de ponta a ponta sem depender de camadas burocráticas de alinhamento. Quem domina um ambiente como o OpenClaw ou o Hermes Agent hoje pertence à pequena minoria que já opera nesse novo patamar, muito antes de isso virar requisito básico na maioria das mesas.</p>
+<hr />
+<h2 id="encontro-ao-vivo">Encontro ao vivo</h2>
+<p>Se você quer sair da teoria e ver como essa arquitetura sai do uso pessoal para sistemas reais em produção no Brasil, faço um convite direto. No dia <strong>16 de dezembro de 2026, das 19h00 às 20h30</strong>, vou conduzir o <a href="https://luma.com/b027bwp8?utm_source=blog_hsnlabs&utm_medium=article&utm_campaign=hermes_agent_v1&utm_content=pt_meetup01">AI Agents Hub Brasil | Meetup #01</a> ao vivo, gratuito e focado exclusivamente em quem constrói e decide sobre agentes em produção.</p>
+<p>Vou abrir a noite compartilhando aprendizados práticos colocando agentes no ar desde 2023 com mais de um milhão de interações reais, acompanhado por cases técnicos de campo de Ednaldo Souza, Ygo Leite e Iago Santos, além das cinco apostas de engenharia para 2027 e o caminho para a certificação LCAE da LangChain.</p>
+<p>As vagas são controladas com aprovação no Luma. <a href="https://luma.com/b027bwp8?utm_source=blog_hsnlabs&utm_medium=article&utm_campaign=hermes_agent_v1&utm_content=pt_meetup01">Garanta sua inscrição no Meetup #01</a> e acompanhe também as edições da newsletter <a href="https://www.linkedin.com/newsletters/agentes-x-a-gente-7397999984089935872">[Agentes] x [a Gente]</a> no LinkedIn.</p>
+<hr />
+<h2 id="perguntas-sobre-o-hermes">Perguntas sobre o Hermes</h2>
+<h3 id="o-que-e-o-hermes-agent">O que é o Hermes Agent?</h3>
+<p>O Hermes Agent é um framework open source de agente autônomo desenvolvido pela Nous Research que roda no terminal, em aplicativo desktop nativo, no painel web e integrado a mensageiros como Telegram, Discord, Slack e WhatsApp, suportando mais de vinte provedores de modelos.</p>
+<h3 id="o-que-mudou-no-hermes-agent-v100">O que mudou no Hermes Agent v1.0.0?</h3>
+<p>A versão 1.0.0, chamada The Olympus Release, estreou novo layout padrão no Desktop e Webapp, renomeou cinco áreas centrais como Sessions para Chats e Cron jobs para Routines, liberou acesso autorizado do agente na nuvem ao computador local, ativou cache automático de prompt, trouxe subagentes resilientes a quedas e ampliou o catálogo para 2.918 plugins.</p>
+<h3 id="o-hermes-desktop-tem-portugues">O Hermes Desktop tem português?</h3>
+<p>Não na interface gráfica do aplicativo Desktop nesta versão 1.0.0, que empacota nove idiomas liderados pelo inglês. Já os arquivos de tradução do terminal em <code>locales</code> possuem suporte em português.</p>
+<h3 id="como-atualizar-para-a-versao-100">Como atualizar para a versão 1.0.0?</h3>
+<p>Em instalações gerenciadas via código-fonte, basta executar <code>hermes update</code> no terminal ou usar o controle de atualização no próprio Hermes Desktop. Atenção especial para integrações via webhook, pois o cabeçalho antigo <code>X-Webhook-Signature</code> agora retorna erro 401 e exige migração para <code>X-Webhook-Signature-V2</code> com <code>X-Webhook-Timestamp</code>.</p>
+<hr />
+
+<aside class="hsn-canvas-banner" aria-label="The Agentic Canvas">
+  <div class="hsn-canvas-banner-copy">
+    <h3 class="hsn-canvas-banner-title">Mapeie seu próximo agente antes da primeira linha de código</h3>
+    <p class="hsn-canvas-banner-desc">Estruture ontologia operacional, limites de autonomia e retorno na DRE em dez blocos no The Agentic Canvas™ direto no navegador.</p>
+    <a href="https://hsnlabs.ai/canvas/" class="hsn-canvas-banner-cta" data-canvas-cta="banner_modelo_1" data-article-slug="hermes-agent-v1-olympus-novidades-futuro-trabalho" data-page-lang="pt-BR">Abrir The Agentic Canvas™ →</a>
+  </div>
+  <div class="hsn-canvas-banner-thumb">
+    <img src="../../../assets/diagrams/canvas_processos_thumb.png" alt="The Agentic Canvas" loading="lazy">
+  </div>
+</aside>
+<h2 id="artigos-relacionados">Artigos relacionados</h2>
+<ul>
+<li><a href="/blog/pt/post/agentes-always-on-arquitetura-orientada-eventos/">Arquitetura Agêntica Always-On: Agentes 24h Sem Desperdício de Tokens</a></li>
+<li><a href="/blog/pt/post/o-que-e-agent-harness-producao/">A Anatomia do Agent Harness em 2026</a></li>
+<li><a href="/blog/pt/post/deepseek-harness-e-a-armadilha-dos-plugins-em-2027/">DeepSeek Harness e a armadilha dos plugins em 2027</a></li>
+<li><a href="/blog/pt/post/o-fenomeno-high-ic/">O Fenômeno High IC: Produtividade e Equipes Enxutas</a></li>
+<li><a href="/blog/pt/post/de-usuario-a-gerente-de-agentes-assinatura-no-cpf/">De usuário a gerente de agentes: todo agente vai ter um CPF assinando por ele</a></li>
+<li><a href="/blog/pt/post/sabotadores-silenciosos-harness-agentico-lastro-cpf/">Sabotadores silenciosos da IA agêntica: coautoria no harness e ganho no CPF</a></li>
+<li><a href="/blog/pt/post/matriz-substituicao-bpo/">A Matriz de Substituição de BPO: Métricas Operacionais e Financeiras</a></li>
+</ul>
+<hr />
+<p><em>Artigo publicado originalmente em <a href="https://hsnlabs.ai/blog/pt/post/hermes-agent-v1-olympus-novidades-futuro-trabalho/">hsnlabs</a>. Autor: <a href="https://hsnlabs.ai">Hugo S. Nascimento</a>.</em></p>
+<link rel="alternate" hreflang="en" href="https://hsnlabs.ai/blog/post/hermes-agent-v1-olympus-release-openclaw-future-of-work/">
+<link rel="alternate" hreflang="x-default" href="https://hsnlabs.ai/blog/post/hermes-agent-v1-olympus-release-openclaw-future-of-work/">
+<link rel="alternate" hreflang="pt-BR" href="https://hsnlabs.ai/blog/pt/post/hermes-agent-v1-olympus-novidades-futuro-trabalho/">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Hermes Agent v1.0.0 Olympus: novidades, do OpenClaw ao futuro do trabalho",
+  "url": "https://hsnlabs.ai/blog/pt/post/hermes-agent-v1-olympus-novidades-futuro-trabalho/",
+  "description": "Novidades do Hermes Agent v1.0.0 The Olympus Release: novo visual, acesso remoto ao computador, prompt caching, subagentes e impacto no futuro do trabalho.",
+  "inLanguage": "pt-BR",
+  "image": [
+    "https://hsnlabs.ai/blog/assets/images/posts/hermes-agent-v1-olympus-release-openclaw-future-of-work/cover.webp"
+  ],
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://hsnlabs.ai/blog/pt/post/hermes-agent-v1-olympus-novidades-futuro-trabalho/"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "Hugo S. Nascimento",
+    "url": "https://hsnlabs.ai",
+    "jobTitle": "Founder & CPTO",
+    "sameAs": [
+      "https://www.linkedin.com/in/hugosoaresnascimento/",
+      "https://www.linkedin.com/newsletters/agentes-x-a-gente-7397999984089935872/",
+      "https://github.com/hugonotnice"
+    ]
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "hsnlabs",
+    "url": "https://hsnlabs.ai",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://hsnlabs.ai/assets/brand/lockups/hsnlabs-lockup-horizontal-light.png"
+    }
+  },
+  "datePublished": "2026-12-08",
+  "dateModified": "2026-12-08",
+  "articleSection": "Future of Work",
+  "keywords": "hermes agent, hermes agent v1.0.0, hermes agent olympus release, hermes agent atualizacao novidades, openclaw, hermes desktop, agentes autonomos, futuro do trabalho, hugo s nascimento"
+}
+</script>
+
+        </div>
+
+        
+        <!-- Founder Callout Component -->
+        <div class="founder-callout-card">
+            <div style="display: flex; align-items: center; gap: 14px; flex-shrink: 0;">
+                <div class="founder-callout-avatar" data-initial-index="0">
+                    <img src="https://hsnlabs.ai/assets/images/author/pool/hugo_01.jpg" alt="Hugo S. Nascimento" width="52" height="52" class="founder-avatar-img" />
+                </div>
+                <div>
+                    
+                    <div class="founder-callout-label">Tem um projeto em mente?</div>
+                    <div class="founder-callout-name">Compartilhe com Hugo, CPTO</div>
+                    
+                </div>
+            </div>
+
+            <div class="founder-cred-group">
+                
+                <a href="https://hsnlabs.ai/langchain/" class="founder-cred-item" title="LangChain & LangGraph Production">
+                    <img src="https://hsnlabs.ai/assets/brand/langchain/lc-lockup-black.svg" alt="LangChain" class="founder-cred-logo">
+                    <span class="founder-cred-sub">Especialista <span class="founder-cred-arrow">↗</span></span>
+                </a>
+                <a href="https://hsnlabs.ai/snowflake/" class="founder-cred-item" title="Snowflake AI Data Cloud Partner">
+                    <img src="https://hsnlabs.ai/assets/brand/snowflake/snowflake-lockup-blue.svg" alt="Snowflake" class="founder-cred-logo">
+                    <span class="founder-cred-sub">Parceiro <span class="founder-cred-arrow">↗</span></span>
+                </a>
+                <a href="https://hsnlabs.ai/databricks/" class="founder-cred-item" title="Databricks Lakehouse &amp; Mosaic AI Partner">
+                    <img src="https://hsnlabs.ai/assets/brand/databricks/databricks-lockup-color.svg" alt="Databricks" class="founder-cred-logo">
+                    <span class="founder-cred-sub">Parceiro <span class="founder-cred-arrow">↗</span></span>
+                </a>
+                
+            </div>
+
+            
+            <a href="https://hsnlabs.ai/#contact" class="founder-callout-btn" style="white-space: nowrap; flex-shrink: 0;">
+                Iniciar Conversa
+            </a>
+            
+        </div>
+
+        <div class="article-footer-nav">
+            
+            <a href="../../" class="btn btn-outline article-nav-return-btn">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="19" y1="12" x2="5" y2="12"></line>
+                    <polyline points="12 19 5 12 12 5"></polyline>
+                </svg>
+                Voltar para Todos os Posts
+            </a>
+            <a href="https://hsnlabs.ai/bootcamp/" class="btn btn-primary article-nav-cta-btn">
+                Conhecer o Agentic Bootcamp™ →
+            </a>
+            
+        </div>
+        
+    </article>
+
+    
+</section>
+<!-- endblock -->
+                    </div>
+                </div>
+            </div>
+            
+        </main>
+
+        
+        <!-- block preview -->
+<!-- endblock -->
+        
+
+        
+        <!-- block footer -->
+<footer class="site-footer" id="component-footer">
+  <div class="container footer-container">
+    
+    <!-- Editorial & SEO Sitemap Grid -->
+    <div class="footer-seo-grid">
+      
+      
+      <!-- Brand & Positioning Column (PT) -->
+      <div class="footer-seo-col brand-col">
+        <a href="https://hsnlabs.ai/" class="footer-brand-link" title="hsnlabs">
+          <img src="../../../assets/brand/lockups/hsnlabs-lockup-horizontal-light.png" alt="hsnlabs" class="footer-brand-logo">
+        </a>
+        <p class="footer-brand-tagline">
+          A hsnlabs acelera empresas de rápido crescimento na adoção e governança de Agentic AI sem amadorismo, lançando agentes em produção desde 2023.
+        </p>
+        <p class="footer-brand-meta">
+          Boutique de Adoção e Governança de Agentic AI<br>
+          São Paulo, Brasil · Rua Pais Leme, 215, Pinheiros<br>
+          <a href="mailto:hugo@hsnlabs.ai" class="footer-link-subtle">hugo@hsnlabs.ai</a>
+        </p>
+        <div class="footer-badges-row">
+          <a href="../../../feed_rss_created.xml" class="footer-rss-chip" target="_blank" rel="noopener">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" style="display:inline-block;vertical-align:-1px;margin-right:4px;"><path d="M6.18 15.64a2.18 2.18 0 0 1 2.18 2.18C8.36 19 7.38 20 6.18 20C5 20 4 19 4 17.82a2.18 2.18 0 0 1 2.18-2.18M4 4.44A15.56 15.56 0 0 1 19.56 20h-2.83A12.73 12.73 0 0 0 4 7.27V4.44m0 5.66a9.9 9.9 0 0 1 9.9 9.9h-2.83A7.07 7.07 0 0 0 4 12.93V10.1z"/></svg>RSS Feed 2.0
+          </a>
+          <a href="../../../llms.txt" class="footer-llms-chip">llms.txt para LLMs e Agentes</a>
+        </div>
+      </div>
+
+      <!-- Pillar 1: Why Agents Fail (PT) -->
+      <div class="footer-seo-col">
+        <div class="footer-col-header">Por Que Agentes Falham</div>
+        <ul class="footer-link-list">
+          <li><a href="../o-que-e-uma-ontologia-para-agentes-ia/">O Que É uma Ontologia para Agentes de IA</a></li>
+          <li><a href="../cemiterio-de-pocs/">O Cemitério de PoCs Enterprise</a></li>
+          <li><a href="../deriva-de-integracao/">Deriva de Integração em Produção</a></li>
+          <li><a href="../por-que-rag-falha-em-erp/">Por Que RAG Falha em ERPs Financeiros</a></li>
+          <li><a href="../falacia-llm-como-juiz/">A Falácia do LLM como Juiz no Setor Bancário</a></li>
+        </ul>
+      </div>
+
+      <!-- Pillar 2: Agentic AI (PT) -->
+      <div class="footer-seo-col">
+        <div class="footer-col-header">Agentic AI</div>
+        <ul class="footer-link-list">
+          <li><a href="../como-construir-ontologia-enterprise-do-zero/">Como Construir uma Ontologia Enterprise do Zero</a></li>
+          <li><a href="../isolamento-perimetro-mcp-contratos-dados/">Isolamento de Perímetro e MCP</a></li>
+          <li><a href="../sistemas-legados-motor-execucao/">Sistemas Legados como Motor de Execução</a></li>
+          <li><a href="../estudo-caso-latam-airlines/">LATAM Airlines: Motor de Margem a 3%</a></li>
+          <li><a href="../agentes-ilimitados-maquinas-estados-finitos/">Máquinas de Estados vs Loops de API</a></li>
+          <li><a href="../arquitetura-agentes-databricks-lakehouse-unity-catalog-langgraph/">Databricks Lakehouse e LangGraph</a></li>
+          <li><a href="https://hsnlabs.ai/canvas/" target="_blank" rel="noopener">The Agentic Canvas™ ↗</a></li>
+        </ul>
+      </div>
+
+      <!-- Pillar 3: Future of Work (PT) -->
+      <div class="footer-seo-col">
+        <div class="footer-col-header">Futuro do Trabalho</div>
+        <ul class="footer-link-list">
+          <li><a href="../de-usuario-a-gerente-de-agentes-assinatura-no-cpf/">Gerente de Agentes e Assinatura no CPF</a></li>
+          <li><a href="../agentes-profissoes-reguladas-oab-cfm-crea-lastro-cpf/">Agentes em Profissões Reguladas</a></li>
+          <li><a href="../matriz-substituicao-bpo/">Matriz de Substituição de BPO</a></li>
+          <li><a href="../guarda-do-balanco-extincao-bpo/">Extinção do BPO de Recursos Humanos</a></li>
+          <li><a href="../colapso-rpa-legado/">O Colapso do RPA Legado</a></li>
+          <li><a href="../playbook-c-suite-protecao-margem/">O Playbook de Transição da Diretoria</a></li>
+          <li><a href="../custo-ia-ilimitada-ti-legada/">O Custo da IA Ilimitada na TI Legada</a></li>
+          <li><a href="../manifesto/">Por Que Construí a hsnlabs</a></li>
+          <li style="margin-top: 14px; padding-top: 10px; border-top: 1px solid var(--hairline);">
+            <div style="font-size: 11px; font-family: var(--font-mono); color: var(--cyan-text); text-transform: uppercase; margin-bottom: 6px;">Newsletter</div>
+            <div style="display: flex; gap: 10px; align-items: center; justify-content: space-between; flex-wrap: wrap;">
+              <div style="display: flex; gap: 10px; align-items: center; min-width: 145px; flex: 1 1 auto;">
+                <img src="../../../assets/brand/newsletter/agentes-x-gente.png" alt="[Agentes] x [a Gente]" style="width: 36px; height: 36px; border: 1.25px solid #14181F; flex-shrink: 0; display: block; border-radius: 6px;">
+                <div style="min-width: 0;">
+                  <div style="font-weight: 600; font-size: 13px; color: var(--ink); line-height: 1.2;">[Agentes] x [a Gente]</div>
+                  <div style="font-size: 10.5px; color: var(--muted); margin-top: 2px;">1.600+ assinantes</div>
+                </div>
+              </div>
+              <a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7397999984089935872" target="_blank" rel="noopener" aria-label="Assinar [Agentes] x [a Gente] no LinkedIn" class="footer-li-btn" style="background: #ffffff; border: 1.25px solid #14181F; color: #14181F; padding: 5px 10px; font-size: 11px; font-weight: 600; border-radius: 8px; text-decoration: none; display: inline-flex; align-items: center; gap: 5px; flex-shrink: 0; transition: background-color 0.15s ease;">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="#0A66C2" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+                <span>LinkedIn</span>
+              </a>
+            </div>
+            <div style="font-size: 10.5px; color: var(--muted); margin-top: 6px; line-height: 1.35;">
+              Fora do hype, discutimos como Agentic AI multiplica e alavanca a capacidade laboral humana.
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      
+
+    </div>
+
+    <!-- Minimalist Bottom Line -->
+    <div class="footer-bottom-bar">
+      <div class="footer-bottom-copy">
+        
+        2026 hsnlabs. Adoção e Governança de Agentic AI.
+        
+      </div>
+      <div class="footer-bottom-nav">
+        <a href="https://github.com/hsnlabs-ai" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/company/hsnlabs" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://x.com/hsnlabs" target="_blank" rel="noopener">X</a>
+        <a href="../../../feed_rss_created.xml">RSS Feed</a>
+        <a href="../../../feed_json_created.json">JSON Feed</a>
+        <a href="../../../sitemap.xml">Sitemap</a>
+        
+        <a href="https://hsnlabs.ai/canvas/">The Agentic Canvas™</a>
+        <a href="https://hsnlabs.ai/bootcamp/">Bootcamp</a>
+        <a href="https://hsnlabs.ai/advisory/">Advisory</a>
+        <a href="https://hsnlabs.ai/langchain/">LangChain</a>
+        <a href="https://hsnlabs.ai/snowflake/">Snowflake</a>
+        <a href="https://hsnlabs.ai/databricks/">Databricks</a>
+        <a href="https://hsnlabs.ai/braintrust/">Braintrust</a>
+        <a href="https://hsnlabs.ai/privacy-policy/">Política de Privacidade</a>
+        <a href="https://hsnlabs.ai/modern-slavery-statement/">Conformidade</a>
+        
+      </div>
+    </div>
+
+  </div>
+</footer>
+<!-- endblock -->
+        
+    </div>
+    <script src="../../../assets/js/jquery-3.3.1.slim.min.js"></script>
+    <script src="../../../assets/js/bootstrap.bundle.min.js"></script>
+    <script src="../../../assets/js/main.min.js"></script>
+    <script src="../../../assets/js/pagination.js" defer></script>
+    <script src="../../../assets/js/relative_dates.js" defer></script>
+    <script src="../../../assets/js/mermaid_init.js" defer></script>
+    <script src="../../../assets/js/founder-rotation.js" defer></script>
+    <script src="../../../assets/js/canvas_cta_tracking.js" defer></script>
+    <script src="../../../assets/js/session_attribution.js" defer></script>
+    <script src="../../../search/main.js" defer></script>
+
+</body>
+
+</html>
