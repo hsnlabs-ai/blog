@@ -54,12 +54,7 @@ Na prática, quando levei esse aprendizado para os nossos projetos na Eva People
 
 A manchete visual da versão 1.0.0 é a reformulação completa do **Hermes Desktop** e do **Webapp**, agora ativada por padrão. A interface ganhou uma barra de navegação única com acesso direto a **Chats**, **Agents**, **Connections**, **Hermes Market**, **Library**, **Routines** e **Settings**, além de barra lateral agrupada por máquina, agente e projeto e suporte a visualização dividida em qualquer tela. Quem preferir o layout clássico pode voltar com um clique em **Settings → Appearance**.
 
-Para quem já usava versões anteriores, a atualização exibe uma tela de boas-vindas chamada **Hermes got a new look** com setas ligando cada termo antigo ao novo destino no workspace. Caso você tenha fechado essa tela e queira reencontrá-la para explorar ou capturar imagens, basta clicar no ícone de sino **Notifications** na barra lateral esquerda e selecionar **Open introduction**.
-
-<figure class="article-editorial-figure landscape">
-  <img src="../../../assets/images/posts/hermes-agent-v1-olympus-release-openclaw-future-of-work/hermes-v1-got-a-new-look.webp" alt="Tela Hermes got a new look do Hermes Agent v1.0.0 mostrando as cinco mudanças de nome com setas de transição" width="1440" height="980" loading="lazy">
-  <figcaption class="editorial-caption">Tela Hermes got a new look no Hermes Desktop v1.0.0: cada seta mapeia os nomes antigos da arquitetura clássica para os novos destinos do workspace redesenhado.</figcaption>
-</figure>
+Para quem já usava versões anteriores, a atualização exibe uma tela de boas-vindas chamada **Hermes got a new look**, exibida na capa deste artigo, com setas ligando cada termo antigo ao novo destino no workspace. Caso você tenha fechado essa tela e queira reencontrá-la para explorar ou capturar imagens, basta clicar no ícone de sino **Notifications** na barra lateral esquerda e selecionar **Open introduction**.
 
 A tabela abaixo resume as cinco mudanças de nomenclatura trazidas pela atualização:
 
@@ -74,7 +69,7 @@ A tabela abaixo resume as cinco mudanças de nomenclatura trazidas pela atualiza
 Para novos usuários ou instalações limpas, o aplicativo abre com a tela **Welcome to Hermes**, que já apresenta o fluxo orientado a delegação de tarefas em **Chats**, **Agents**, **Connections** e **Routines**.
 
 <figure class="article-editorial-figure landscape">
-  <img src="../../../assets/images/posts/hermes-agent-v1-olympus-release-openclaw-future-of-work/hermes-v1-welcome-screen.webp" alt="Nova tela inicial Welcome to Hermes no Hermes Desktop v1.0.0 com barra lateral unificada" width="1440" height="980" loading="lazy">
+  <img src="../../../assets/images/posts/hermes-agent-v1-olympus-release-openclaw-future-of-work/hermes-v1-welcome-screen.webp" alt="Nova tela inicial Welcome to Hermes no Hermes Desktop v1.0.0 com barra lateral unificada" width="1440" height="810" loading="lazy">
   <figcaption class="editorial-caption">Tela inicial Welcome to Hermes na versão 1.0.0: navegação única entre Chats, Agents, Connections, Hermes Market, Library e Routines.</figcaption>
 </figure>
 

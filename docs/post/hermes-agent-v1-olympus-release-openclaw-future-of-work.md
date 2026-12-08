@@ -54,12 +54,7 @@ Hermes Agent v1.0.0 packages that exact operational maturity into an open-source
 
 The flagship visual shift in v1.0.0 is a completely redesigned **Hermes Desktop** and **Webapp**, enabled by default. The workspace moves to a unified navigation rail—**Chats**, **Agents**, **Connections**, **Hermes Market**, **Library**, **Routines**, and **Settings**—paired with a sidebar grouped by machine, agent, and project, individual agent overview pages, and split views on any screen. Anyone preferring the classic layout can switch back anytime under **Settings → Appearance**.
 
-For returning users upgrading from earlier versions, Desktop launches an interactive transition screen titled **Hermes got a new look**, displaying directional arrows that map every classic noun to its new home. If you closed that overlay and want to reopen it for reference or screenshots, click the **Notifications** bell icon on the bottom-left navigation rail and select **Open introduction**.
-
-<figure class="article-editorial-figure landscape">
-  <img src="../../assets/images/posts/hermes-agent-v1-olympus-release-openclaw-future-of-work/hermes-v1-got-a-new-look.webp" alt="Hermes got a new look screen in Hermes Agent v1.0.0 mapping classic layout nouns to the redesigned workspace" width="1440" height="980" loading="lazy">
-  <figcaption class="editorial-caption">The Hermes got a new look transition screen in Hermes Desktop v1.0.0, mapping classic layout names to the redesigned workspace via directional arrows.</figcaption>
-</figure>
+For returning users upgrading from earlier versions, Desktop launches an interactive transition screen titled **Hermes got a new look**, shown in the cover image above, displaying directional arrows that map every classic noun to its new home. If you closed that overlay and want to reopen it for reference or screenshots, click the **Notifications** bell icon on the bottom-left navigation rail and select **Open introduction**.
 
 The table below captures the five core renames across the interface:
 
@@ -74,7 +69,7 @@ The table below captures the five core renames across the interface:
 On fresh installs, the workspace opens on **Welcome to Hermes**, framing tasks around **Chats**, **Agents**, **Connections**, and **Routines** from the first prompt.
 
 <figure class="article-editorial-figure landscape">
-  <img src="../../assets/images/posts/hermes-agent-v1-olympus-release-openclaw-future-of-work/hermes-v1-welcome-screen.webp" alt="Welcome to Hermes first-run screen in Hermes Desktop v1.0.0 showing the unified navigation rail" width="1440" height="980" loading="lazy">
+  <img src="../../assets/images/posts/hermes-agent-v1-olympus-release-openclaw-future-of-work/hermes-v1-welcome-screen.webp" alt="Welcome to Hermes first-run screen in Hermes Desktop v1.0.0 showing the unified navigation rail" width="1440" height="810" loading="lazy">
   <figcaption class="editorial-caption">Welcome to Hermes in v1.0.0: unified navigation across Chats, Agents, Connections, Hermes Market, Library, and Routines.</figcaption>
 </figure>
 
