@@ -21,10 +21,10 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
   <article class="blog-row blog-post-item" data-page="1" data-category="Future of Work" data-tags="future-of-work,hermes-agent,openclaw,agent-harness,always-on-agents,ai-agents,enterprise-ai">
     <a class="blog-row-card-link" href="/blog/pt/post/hermes-agent-v1-olympus-novidades-futuro-trabalho/">
       <div class="blog-row-thumb">
-        <img src="../assets/images/posts/hermes-agent-v1-olympus-release-openclaw-future-of-work/cover.webp" alt="Hermes Agent v1.0.0 Olympus: novidades, do OpenClaw ao futuro do trabalho" loading="lazy">
+        <img src="../assets/images/posts/hermes-agent-v1-olympus-release-openclaw-future-of-work/cover.webp" alt="Hermes Agent acaba de lançar versão 1.0 com interface reformulada e novos recursos" loading="lazy">
       </div>
       <div class="blog-row-body">
-        <h2 class="blog-row-title">Hermes Agent v1.0.0 Olympus: novidades, do OpenClaw ao futuro do trabalho</h2>
+        <h2 class="blog-row-title">Hermes Agent acaba de lançar versão 1.0 com interface reformulada e novos recursos</h2>
         <p class="blog-row-meta">2026-12-08 &bull; O Futuro do Trabalho</p>
         <p class="blog-row-description">Novidades do Hermes Agent v1.0.0 The Olympus Release: novo visual, acesso remoto ao computador, prompt caching, subagentes e impacto no futuro do trabalho.</p>
       </div>

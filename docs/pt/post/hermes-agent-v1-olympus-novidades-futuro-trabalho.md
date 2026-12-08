@@ -1,5 +1,5 @@
 ---
-title: "Hermes Agent v1.0.0 Olympus: novidades, do OpenClaw ao futuro do trabalho"
+title: "Hermes Agent acaba de lançar versão 1.0 com interface reformulada e novos recursos"
 date: "2026-12-08"
 category: Future of Work
 tags:

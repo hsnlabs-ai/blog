@@ -47,7 +47,7 @@ Anchoring agentic workflows to validated state machines across legacy ERPs to re
 Technical posts, case studies, and post-mortems on enterprise agent architectures and runtime observability.
 - RSS Feed EN: https://hsnlabs.ai/blog/feed_rss_created.xml
 - JSON Feed EN: https://hsnlabs.ai/blog/feed_json_created.json
-- Hermes Agent v1.0.0 The Olympus Release: What Changed, From OpenClaw to Everyday Work: https://hsnlabs.ai/blog/post/hermes-agent-v1-olympus-release-openclaw-future-of-work/
+- Hermes Agent Launches Version 1.0 With Redesigned Interface and New Features: https://hsnlabs.ai/blog/post/hermes-agent-v1-olympus-release-openclaw-future-of-work/
   Inside Hermes Agent v1.0.0 The Olympus Release: redesigned Desktop, remote computer access, self-managing prompt cache, resilient subagents, and what it means for work.
 - Silent Saboteurs: Why Agentic Harnesses Fail Without Human Co-Ownership: https://hsnlabs.ai/blog/post/silent-saboteurs-agent-harness-ownership/
   Why sidelining staff breeds silent sabotage of agentic harnesses, and why every production workflow needs named sign-off and shared area upside.
@@ -169,7 +169,7 @@ Technical posts, case studies, and post-mortems on enterprise agent architecture
 - Blog hsnlabs em Português: https://hsnlabs.ai/blog/pt/
 - Feed RSS em Português: https://hsnlabs.ai/blog/feed_rss_pt.xml
 - Feed JSON em Português: https://hsnlabs.ai/blog/feed_json_pt.json
-- Hermes Agent v1.0.0 Olympus: novidades, do OpenClaw ao futuro do trabalho: https://hsnlabs.ai/blog/pt/post/hermes-agent-v1-olympus-novidades-futuro-trabalho/
+- Hermes Agent acaba de lançar versão 1.0 com interface reformulada e novos recursos: https://hsnlabs.ai/blog/pt/post/hermes-agent-v1-olympus-novidades-futuro-trabalho/
   Novidades do Hermes Agent v1.0.0 The Olympus Release: novo visual, acesso remoto ao computador, prompt caching, subagentes e impacto no futuro do trabalho.
 - Sabotadores silenciosos da IA agêntica: coautoria no harness e ganho no CPF: https://hsnlabs.ai/blog/pt/post/sabotadores-silenciosos-harness-agentico-lastro-cpf/
   Funcionários viram sabotadores silenciosos quando ficam fora do harness agêntico. Veja como assinatura no CPF e bônus compartilhado viram o jogo.
