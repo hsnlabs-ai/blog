@@ -18,6 +18,18 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
 ---
 
 <div class="blog-list" id="component-blog-list" data-posts-per-page="10">
+  <article class="blog-row blog-post-item" data-page="1" data-category="Future of Work" data-tags="future-of-work,hermes-agent,openclaw,agent-harness,always-on-agents,ai-agents,enterprise-ai">
+    <a class="blog-row-card-link" href="/blog/pt/post/hermes-agent-v1-olympus-novidades-futuro-trabalho/">
+      <div class="blog-row-thumb">
+        <img src="../assets/images/posts/hermes-agent-v1-olympus-release-openclaw-future-of-work/cover.webp" alt="Hermes Agent v1.0.0 Olympus: novidades, do OpenClaw ao futuro do trabalho" loading="lazy">
+      </div>
+      <div class="blog-row-body">
+        <h2 class="blog-row-title">Hermes Agent v1.0.0 Olympus: novidades, do OpenClaw ao futuro do trabalho</h2>
+        <p class="blog-row-meta">2026-12-08 &bull; O Futuro do Trabalho</p>
+        <p class="blog-row-description">Novidades do Hermes Agent v1.0.0 The Olympus Release: novo visual, acesso remoto ao computador, prompt caching, subagentes e impacto no futuro do trabalho.</p>
+      </div>
+    </a>
+  </article>
   <article class="blog-row blog-post-item" data-page="1" data-category="Future of Work" data-tags="future-of-work,agent-harness,ai-governance,accountability,cpf,enterprise-ai,incentives">
     <a class="blog-row-card-link" href="/blog/pt/post/sabotadores-silenciosos-harness-agentico-lastro-cpf/">
       <div class="blog-row-thumb">
@@ -126,7 +138,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="1" data-category="Future of Work" data-tags="future-of-work,saas,economics,ai-agents,pricing">
+  <article class="blog-row blog-post-item" data-page="2" data-category="Future of Work" data-tags="future-of-work,saas,economics,ai-agents,pricing" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/fim-licenciamento-por-usuario-saas-2027/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/end-of-saas-per-seat-pricing-2027/cover.webp" alt="O fim da cobrança por usuário no SaaS: quando a IA assume a interface em 2027" loading="lazy">
@@ -246,7 +258,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="2" data-category="Future of Work" data-tags="future-of-work,economics,c-suite,ai-agents" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="3" data-category="Future of Work" data-tags="future-of-work,economics,c-suite,ai-agents" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/o-fenomeno-high-ic/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/the-high-ic-phenomenon/cover.webp" alt="O Fenômeno High IC: Produtividade e Equipes Enxutas" loading="lazy">
@@ -366,7 +378,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="3" data-category="Why Agents Fail" data-tags="ontology,definitive-guide,engineering" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="4" data-category="Why Agents Fail" data-tags="ontology,definitive-guide,engineering" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/o-que-e-uma-ontologia-para-agentes-ia/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/what-is-an-ontology-for-ai-agents/cover.webp" alt="O Que É uma Ontologia para Agentes de IA? O Guia Definitivo para Engenharia Corporativa" loading="lazy">
@@ -486,7 +498,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="4" data-category="Future of Work" data-tags="palantir,tco,pricing" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="5" data-category="Future of Work" data-tags="palantir,tco,pricing" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/preco-palantir-tco-alternativas-abertas/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/palantir-pricing-tco-and-open-alternatives/cover.webp" alt="O TCO Real da Palantir: A Barreira dos Milhões de Dólares e Alternativas Abertas Modernas" loading="lazy">
@@ -606,7 +618,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="5" data-category="Why Agents Fail" data-tags="architecture,rag,erp" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="6" data-category="Why Agents Fail" data-tags="architecture,rag,erp" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/por-que-rag-falha-em-erp/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/why-rag-breaks-on-erp/cover.webp" alt="Por Que RAG Tradicional Falha em ERPs Financeiros" loading="lazy">
@@ -680,7 +692,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
   </article>
   <div id="blog-pagination" class="blog-pagination" data-total-pages="6" data-page-size="10">
     <div class="pagination-info">
-      <span id="pagination-status">Mostrando 1–10 de 55 posts</span>
+      <span id="pagination-status">Mostrando 1–10 de 56 posts</span>
     </div>
     <nav class="pagination-controls" aria-label="Paginação do Blog">
       <button class="pagination-btn pagination-nav" id="pagination-prev" disabled aria-label="Página anterior">

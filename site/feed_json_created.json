@@ -13,6 +13,30 @@
     "language": "en",
     "items": [
         {
+            "id": "https://hsnlabs.ai/blog/post/hermes-agent-v1-olympus-release-openclaw-future-of-work/",
+            "url": "https://hsnlabs.ai/blog/post/hermes-agent-v1-olympus-release-openclaw-future-of-work/",
+            "title": "Hermes Agent v1.0.0 The Olympus Release: What Changed, From OpenClaw to Everyday Work",
+            "content_html": "Inside Hermes Agent v1.0.0 The Olympus Release: redesigned Desktop, remote computer access, self-managing prompt cache, resilient subagents, and what it means for work.",
+            "image": "https://hsnlabs.ai/blog/assets/images/posts/hermes-agent-v1-olympus-release-openclaw-future-of-work/cover.webp",
+            "date_modified": "2026-12-08T00:00:00+00:00",
+            "date_published": "2026-12-08T00:00:00+00:00",
+            "authors": [
+                {
+                    "name": "Hugo S. Nascimento"
+                }
+            ],
+            "tags": [
+                "Future of Work",
+                "agent-harness",
+                "ai-agents",
+                "always-on-agents",
+                "enterprise-ai",
+                "future-of-work",
+                "hermes-agent",
+                "openclaw"
+            ]
+        },
+        {
             "id": "https://hsnlabs.ai/blog/post/silent-saboteurs-agent-harness-ownership/",
             "url": "https://hsnlabs.ai/blog/post/silent-saboteurs-agent-harness-ownership/",
             "title": "Silent Saboteurs: Why Agentic Harnesses Fail Without Human Co-Ownership",
@@ -431,27 +455,6 @@
                 "deep-agents",
                 "langgraph",
                 "production"
-            ]
-        },
-        {
-            "id": "https://hsnlabs.ai/blog/post/the-high-ic-phenomenon/",
-            "url": "https://hsnlabs.ai/blog/post/the-high-ic-phenomenon/",
-            "title": "The High IC Phenomenon: Why Team Size No Longer Measures Productivity",
-            "content_html": "Why measuring organizational capacity by headcount is obsolete as autonomous enterprise AI agents unlock the era of high-impact individual contributors.",
-            "image": "https://hsnlabs.ai/blog/assets/images/posts/the-high-ic-phenomenon/cover.webp",
-            "date_modified": "2026-10-20T00:00:00+00:00",
-            "date_published": "2026-10-20T00:00:00+00:00",
-            "authors": [
-                {
-                    "name": "Hugo S. Nascimento"
-                }
-            ],
-            "tags": [
-                "Future of Work",
-                "ai-agents",
-                "c-suite",
-                "economics",
-                "future-of-work"
             ]
         }
     ]

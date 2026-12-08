@@ -13,8 +13,8 @@
     <language>en</language>
 
     
-    <pubDate>Mon, 07 Dec 2026 13:55:47 -0000</pubDate>
-    <lastBuildDate>Mon, 07 Dec 2026 13:55:47 -0000</lastBuildDate>
+    <pubDate>Tue, 08 Dec 2026 17:09:00 -0000</pubDate>
+    <lastBuildDate>Tue, 08 Dec 2026 17:09:00 -0000</lastBuildDate>
     <ttl>1440</ttl>
 
     
@@ -30,6 +30,45 @@
     
 
     
+    
+    <item>
+      <title>Hermes Agent v1.0.0 The Olympus Release: What Changed, From OpenClaw to Everyday Work</title>
+      
+      
+        
+      <author>Hugo S. Nascimento</author>
+        
+      
+      
+      
+        
+      <category>Future of Work</category>
+        
+      <category>agent-harness</category>
+        
+      <category>ai-agents</category>
+        
+      <category>always-on-agents</category>
+        
+      <category>enterprise-ai</category>
+        
+      <category>future-of-work</category>
+        
+      <category>hermes-agent</category>
+        
+      <category>openclaw</category>
+        
+      
+      <description>Inside Hermes Agent v1.0.0 The Olympus Release: redesigned Desktop, remote computer access, self-managing prompt cache, resilient subagents, and what it means for work.</description>
+      <link>https://hsnlabs.ai/blog/post/hermes-agent-v1-olympus-release-openclaw-future-of-work/</link>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <source url="https://hsnlabs.ai/blog/feed_rss_created.xml">Hugo Nascimento · Enterprise Agent Architecture</source>
+      
+      <guid isPermaLink="true">https://hsnlabs.ai/blog/post/hermes-agent-v1-olympus-release-openclaw-future-of-work/</guid>
+      
+      <enclosure url="https://hsnlabs.ai/blog/assets/images/posts/hermes-agent-v1-olympus-release-openclaw-future-of-work/cover.webp" type="image/webp" length="None" />
+      
+    </item>
     
     <item>
       <title>Silent Saboteurs: Why Agentic Harnesses Fail Without Human Co-Ownership</title>
@@ -699,39 +738,6 @@
       <guid isPermaLink="true">https://hsnlabs.ai/blog/post/what-is-agent-harness-production/</guid>
       
       <enclosure url="https://hsnlabs.ai/blog/assets/images/posts/what-is-agent-harness-production/cover.webp" type="image/webp" length="None" />
-      
-    </item>
-    
-    <item>
-      <title>The High IC Phenomenon: Why Team Size No Longer Measures Productivity</title>
-      
-      
-        
-      <author>Hugo S. Nascimento</author>
-        
-      
-      
-      
-        
-      <category>Future of Work</category>
-        
-      <category>ai-agents</category>
-        
-      <category>c-suite</category>
-        
-      <category>economics</category>
-        
-      <category>future-of-work</category>
-        
-      
-      <description>Why measuring organizational capacity by headcount is obsolete as autonomous enterprise AI agents unlock the era of high-impact individual contributors.</description>
-      <link>https://hsnlabs.ai/blog/post/the-high-ic-phenomenon/</link>
-      <pubDate>Tue, 20 Oct 2026 00:00:00 +0000</pubDate>
-      <source url="https://hsnlabs.ai/blog/feed_rss_created.xml">Hugo Nascimento · Enterprise Agent Architecture</source>
-      
-      <guid isPermaLink="true">https://hsnlabs.ai/blog/post/the-high-ic-phenomenon/</guid>
-      
-      <enclosure url="https://hsnlabs.ai/blog/assets/images/posts/the-high-ic-phenomenon/cover.webp" type="image/webp" length="None" />
       
     </item>
     

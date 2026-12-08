@@ -61,6 +61,16 @@
       var link = event.target && event.target.closest ? event.target.closest('a[href]') : null;
       if (!link || link.hasAttribute('data-canvas-cta')) return;
       var href = String(link.getAttribute('href') || '');
+      if (href.indexOf('luma.com') !== -1) {
+        if (typeof window.gtag === 'function') {
+          window.gtag('event', 'webinar_cta_click', {
+            target_url: href,
+            source_page: normPath(window.location.pathname),
+            transport_type: 'beacon'
+          });
+        }
+        return;
+      }
       if (href.indexOf('/assessment') === -1 && href.indexOf('/canvas') === -1) return;
       if (typeof window.gtag === 'function') {
         window.gtag('event', 'funnel_advance', {

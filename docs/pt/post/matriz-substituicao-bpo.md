@@ -65,4 +65,5 @@ Substituir contratos terceirizados por forças de trabalho digitais autônomas e
 - <a href="/blog/pt/post/fim-do-trabalho-estavel-transicao-fluxos-agenticos/">O fim do trabalho estável: da reação contra a IA aos fluxos agênticos</a>
 - <a href="/blog/pt/post/quando-agente-ia-erra-qual-cpf-responde/">Responsabilidade em Agentes de IA: Quem Responde Quando Dá M****?</a>
 - <a href="/blog/pt/post/sabotadores-silenciosos-harness-agentico-lastro-cpf/">Sabotadores silenciosos da IA agêntica: coautoria no harness e ganho no CPF</a>
+- <a href="/blog/pt/post/hermes-agent-v1-olympus-novidades-futuro-trabalho/">Hermes Agent v1.0.0 Olympus: novidades, do OpenClaw ao futuro do trabalho</a>
 - <a href="https://hsnlabs.ai/bootcamp/">Conhecer o Agentic Bootcamp™ da hsnlabs</a>

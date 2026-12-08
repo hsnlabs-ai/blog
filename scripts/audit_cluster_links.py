@@ -53,7 +53,8 @@ CLUSTERS = {
             "regulated-professions-ai-agents-council-accountability",
             "from-ai-user-to-agent-manager-cpf-accountability",
             "when-an-ai-agent-fails-who-is-accountable",
-            "silent-saboteurs-agent-harness-ownership"
+            "silent-saboteurs-agent-harness-ownership",
+            "hermes-agent-v1-olympus-release-openclaw-future-of-work"
         ]
     }
 }

@@ -67,4 +67,5 @@ Replacing third-party outsourcing contracts with autonomous digital workforces r
 - <a href="../end-of-stable-work-hybrid-agentic-workforce/">The End of Stable Work: Channeling AI Pushback into Agentic Workflows</a>
 - <a href="../when-an-ai-agent-fails-who-is-accountable/">AI Agent Accountability: Who Is Accountable When S*** Happens?</a>
 - <a href="../silent-saboteurs-agent-harness-ownership/">Silent Saboteurs: Why Agentic Harnesses Fail Without Human Co-Ownership</a>
+- <a href="../hermes-agent-v1-olympus-release-openclaw-future-of-work/">Hermes Agent v1.0.0 The Olympus Release: What Changed, From OpenClaw to Everyday Work</a>
 - <a href="https://hsnlabs.ai/bootcamp/">Explore the hsnlabs Agentic Bootcamp™</a>

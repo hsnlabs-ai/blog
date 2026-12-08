@@ -57,6 +57,7 @@ CANVAS_BANNER_EN_SLUGS = {
     "why-tokens-cost-two-percent-and-software-ip-collapses",
     "why-shopping-agents-failed-black-friday-2026",
     "agents-vs-post-quantum-cryptography-cbom-auditing",
+    "hermes-agent-v1-olympus-release-openclaw-future-of-work",
 }
 CANVAS_BANNER_PT_SLUGS = {
     EN_TO_PT_MAP[s] for s in CANVAS_BANNER_EN_SLUGS if s in EN_TO_PT_MAP
@@ -235,7 +236,12 @@ def on_page_content(html, page, config, files):
                 "@type": "Person",
                 "name": page.meta.get("author", "Hugo S. Nascimento"),
                 "url": "https://hsnlabs.ai",
-                "jobTitle": "Founder & CPTO"
+                "jobTitle": "Founder & CPTO",
+                "sameAs": [
+                    "https://www.linkedin.com/in/hugosoaresnascimento/",
+                    "https://www.linkedin.com/newsletters/agentes-x-a-gente-7397999984089935872/",
+                    "https://github.com/hugonotnice"
+                ]
             },
             "publisher": {
                 "@type": "Organization",
