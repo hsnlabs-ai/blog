@@ -1799,3 +1799,131 @@ blockquote, .container.post blockquote {
   padding: 14px 18px !important;
 }
 /* === END PAPER WIREFRAME UI BLOG LAYER === */
+
+/* HSN EVENT RIBBON */
+.hsn-event-ribbon {
+  position: relative;
+  z-index: 1001;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+  background: #14181F;
+  color: #F3F4F1;
+  border-bottom: 1.5px solid #14181F;
+  padding: 9px 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 6px 12px;
+  font-family: var(--font-sans);
+  font-size: 0.84rem;
+  line-height: 1.35;
+}
+.hsn-event-ribbon[hidden] {
+  display: none !important;
+}
+.hsn-event-ribbon-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  background: #07090E;
+  color: #F3F4F1;
+  border: 1px solid #52B4FD;
+  border-radius: 6px;
+  padding: 3px 8px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.hsn-event-ribbon-detail {
+  color: #CBD5E1;
+  font-weight: 400;
+}
+.hsn-event-ribbon-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #10B981;
+  display: inline-block;
+  flex-shrink: 0;
+  animation: hsnRibbonPulse 1.9s ease-in-out infinite;
+}
+@keyframes hsnRibbonPulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.45; transform: scale(0.8); }
+}
+.hsn-event-ribbon-copy {
+  color: #F3F4F1;
+  font-weight: 500;
+}
+.hsn-event-ribbon-cta {
+  color: #52B4FD !important;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  border-bottom: 1px solid rgba(82, 180, 253, 0.55);
+  padding-bottom: 1px;
+  flex-shrink: 0;
+}
+.hsn-event-ribbon-cta:hover {
+  color: #FFFFFF !important;
+  border-bottom-color: #FFFFFF;
+}
+.hsn-event-ribbon-close {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent;
+  border: 1px solid rgba(243, 244, 241, 0.28);
+  border-radius: 6px;
+  color: #CBD5E1;
+  width: 24px;
+  height: 24px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 0.92rem;
+  line-height: 1;
+  padding: 0;
+}
+.hsn-event-ribbon-close:hover {
+  background: rgba(255, 255, 255, 0.14);
+  color: #FFFFFF;
+}
+@media (max-width: 640px) {
+  .hsn-event-ribbon {
+    padding: 8px 42px 9px 12px;
+    justify-content: flex-start;
+    font-size: 0.76rem;
+    gap: 6px 10px;
+  }
+  .hsn-event-ribbon-badge {
+    order: 1;
+  }
+  .hsn-event-ribbon-cta {
+    order: 2;
+  }
+  .hsn-event-ribbon-copy {
+    order: 3;
+    width: 100%;
+  }
+  .hsn-event-ribbon-close {
+    top: 8px;
+    right: 10px;
+    transform: none;
+  }
+}
+@media print {
+  .hsn-event-ribbon {
+    display: none !important;
+  }
+}
+/* END HSN EVENT RIBBON */
