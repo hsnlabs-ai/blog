@@ -18,6 +18,18 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
 ---
 
 <div class="blog-list" id="component-blog-list" data-posts-per-page="10">
+  <article class="blog-row blog-post-item" data-page="1" data-category="Future of Work" data-tags="future-of-work,agent-fleets,headcount,org-design,enterprise-ai,ai-governance,agent-harness">
+    <a class="blog-row-card-link" href="/blog/pt/post/frota-de-agentes-vs-headcount-singularidade-organograma-2027/">
+      <div class="blog-row-thumb">
+        <img src="../assets/images/posts/agent-fleets-vs-headcount-singularity-org-chart-2027/cover.webp" alt="Frota de agentes vs headcount" loading="lazy">
+      </div>
+      <div class="blog-row-body">
+        <h2 class="blog-row-title">Frota de agentes vs headcount</h2>
+        <p class="blog-row-meta">2026-12-08 &bull; O Futuro do Trabalho</p>
+        <p class="blog-row-description">O impacto da singularidade de Sam Altman no seu organograma em 2027: como frotas de agentes governadas superam o crescimento linear de headcount.</p>
+      </div>
+    </a>
+  </article>
   <article class="blog-row blog-post-item" data-page="1" data-category="Future of Work" data-tags="future-of-work,hermes-agent,openclaw,agent-harness,always-on-agents,ai-agents,enterprise-ai">
     <a class="blog-row-card-link" href="/blog/pt/post/hermes-agent-v1-olympus-novidades-futuro-trabalho/">
       <div class="blog-row-thumb">
@@ -126,7 +138,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="1" data-category="Why Agents Fail" data-tags="why-agents-fail,comercio-agentico,mcp,agentes-navegacao,enterprise-ai">
+  <article class="blog-row blog-post-item" data-page="2" data-category="Why Agents Fail" data-tags="why-agents-fail,comercio-agentico,mcp,agentes-navegacao,enterprise-ai" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/por-que-agentes-de-compras-travaram-na-black-friday-2026/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/why-shopping-agents-failed-black-friday-2026/cover.webp" alt="Por que agentes de compras travaram na Black Friday 2026 e o bloqueio anti-bot" loading="lazy">
@@ -246,7 +258,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="2" data-category="Why Agents Fail" data-tags="agent-harness,deep-agents,langgraph,architecture,production" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="3" data-category="Why Agents Fail" data-tags="agent-harness,deep-agents,langgraph,architecture,production" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/o-que-e-agent-harness-producao/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/what-is-agent-harness-production/cover.webp" alt="A Anatomia do Agent Harness em 2026" loading="lazy">
@@ -366,7 +378,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="3" data-category="Future of Work" data-tags="economics,ebitda,bpo" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="4" data-category="Future of Work" data-tags="economics,ebitda,bpo" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/matriz-substituicao-bpo/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/bpo-replacement-matrix/cover.webp" alt="A Matriz de Substituição de BPO: Métricas Operacionais e Financeiras" loading="lazy">
@@ -486,7 +498,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="4" data-category="Future of Work" data-tags="economics,bpo,hr-tech" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="5" data-category="Future of Work" data-tags="economics,bpo,hr-tech" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/guarda-do-balanco-extincao-bpo/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/balance-sheet-guard-bpo-extinction/cover.webp" alt="O Que Aprendi Construindo HR Tech Sobre a Morte do BPO" loading="lazy">
@@ -606,7 +618,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="5" data-category="Agentic AI" data-tags="case-studies,production,api-loops" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="6" data-category="Agentic AI" data-tags="case-studies,production,api-loops" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/agentes-ilimitados-maquinas-estados-finitos/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/unconstrained-agents-finite-state-machines/cover.webp" alt="Estudo de Caso: 42 Chamadas em Loop às 2 da Manhã" loading="lazy">
@@ -692,7 +704,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
   </article>
   <div id="blog-pagination" class="blog-pagination" data-total-pages="6" data-page-size="10">
     <div class="pagination-info">
-      <span id="pagination-status">Mostrando 1–10 de 56 posts</span>
+      <span id="pagination-status">Mostrando 1–10 de 57 posts</span>
     </div>
     <nav class="pagination-controls" aria-label="Paginação do Blog">
       <button class="pagination-btn pagination-nav" id="pagination-prev" disabled aria-label="Página anterior">

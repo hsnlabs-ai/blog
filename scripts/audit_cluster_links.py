@@ -54,7 +54,8 @@ CLUSTERS = {
             "from-ai-user-to-agent-manager-cpf-accountability",
             "when-an-ai-agent-fails-who-is-accountable",
             "silent-saboteurs-agent-harness-ownership",
-            "hermes-agent-v1-olympus-release-openclaw-future-of-work"
+            "hermes-agent-v1-olympus-release-openclaw-future-of-work",
+            "agent-fleets-vs-headcount-singularity-org-chart-2027"
         ]
     }
 }
