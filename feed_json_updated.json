@@ -13,6 +13,30 @@
     "language": "en",
     "items": [
         {
+            "id": "https://hsnlabs.ai/blog/post/agent-fleets-vs-headcount-singularity-org-chart-2027/",
+            "url": "https://hsnlabs.ai/blog/post/agent-fleets-vs-headcount-singularity-org-chart-2027/",
+            "title": "Agent Fleets vs. Headcount: Sam Altman's Singularity and the 2027 Org Chart",
+            "content_html": "How Sam Altman's singularity timeline and 10,000-agent fleets collide with corporate reality, shifting 2027 org charts from linear headcount to governed operators.",
+            "image": "https://hsnlabs.ai/blog/assets/images/posts/agent-fleets-vs-headcount-singularity-org-chart-2027/cover.webp",
+            "date_modified": "2026-12-08T00:00:00+00:00",
+            "date_published": "2026-12-08T00:00:00+00:00",
+            "authors": [
+                {
+                    "name": "Hugo S. Nascimento"
+                }
+            ],
+            "tags": [
+                "Future of Work",
+                "agent-fleets",
+                "agent-harness",
+                "ai-governance",
+                "enterprise-ai",
+                "future-of-work",
+                "headcount",
+                "org-design"
+            ]
+        },
+        {
             "id": "https://hsnlabs.ai/blog/post/hermes-agent-v1-olympus-release-openclaw-future-of-work/",
             "url": "https://hsnlabs.ai/blog/post/hermes-agent-v1-olympus-release-openclaw-future-of-work/",
             "title": "Hermes Agent Launches Version 1.0 With Redesigned Interface and New Features",
@@ -433,28 +457,6 @@
                 "deep-agents",
                 "langchain",
                 "langgraph"
-            ]
-        },
-        {
-            "id": "https://hsnlabs.ai/blog/post/what-is-agent-harness-production/",
-            "url": "https://hsnlabs.ai/blog/post/what-is-agent-harness-production/",
-            "title": "The Anatomy of an Agent Harness in 2026",
-            "content_html": "The anatomy of an agent harness in 2026: why raw models fail in enterprise production and how filesystems, sandboxes, and LangGraph protect core workflows.",
-            "image": "https://hsnlabs.ai/blog/assets/images/posts/what-is-agent-harness-production/cover.webp",
-            "date_modified": "2026-11-10T00:00:00+00:00",
-            "date_published": "2026-11-10T00:00:00+00:00",
-            "authors": [
-                {
-                    "name": "Hugo S. Nascimento"
-                }
-            ],
-            "tags": [
-                "Why Agents Fail",
-                "agent-harness",
-                "architecture",
-                "deep-agents",
-                "langgraph",
-                "production"
             ]
         }
     ]

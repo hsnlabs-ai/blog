@@ -7,6 +7,31 @@
   "icon": "https://hsnlabs.ai/blog/assets/brand/symbol/symbol-square-pure-cyan.png",
   "items": [
     {
+      "id": "https://hsnlabs.ai/blog/pt/post/frota-de-agentes-vs-headcount-singularidade-organograma-2027/",
+      "url": "https://hsnlabs.ai/blog/pt/post/frota-de-agentes-vs-headcount-singularidade-organograma-2027/",
+      "title": "Frota de agentes vs headcount",
+      "summary": "O impacto da singularidade de Sam Altman no seu organograma em 2027: como frotas de agentes governadas superam o crescimento linear de headcount.",
+      "image": "https://hsnlabs.ai/blog/assets/images/posts/agent-fleets-vs-headcount-singularity-org-chart-2027/cover.webp",
+      "date_published": "2026-12-08T00:00:00+00:00",
+      "language": "pt-BR",
+      "tags": [
+        "Future of Work",
+        "future-of-work",
+        "agent-fleets",
+        "headcount",
+        "org-design",
+        "enterprise-ai",
+        "ai-governance",
+        "agent-harness"
+      ],
+      "authors": [
+        {
+          "name": "Hugo S. Nascimento",
+          "url": "https://hsnlabs.ai"
+        }
+      ]
+    },
+    {
       "id": "https://hsnlabs.ai/blog/pt/post/hermes-agent-v1-olympus-novidades-futuro-trabalho/",
       "url": "https://hsnlabs.ai/blog/pt/post/hermes-agent-v1-olympus-novidades-futuro-trabalho/",
       "title": "Hermes Agent acaba de lançar versão 1.0 com interface reformulada e novos recursos",
