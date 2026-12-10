@@ -8,7 +8,7 @@ tags:
 - architecture
 - enterprise
 - deterministic-ai
-description: "The complete guide to operational ontologies for enterprise AI agents: why prompt-based systems fail, how to map business invariants into executable code, and how to govern autonomous actions."
+description: "What an ontology for AI agents actually does in production: map business invariants into executable code, prevent hallucinations, and govern actions."
 author: Hugo S. Nascimento
 image: assets/images/posts/what-is-an-ontology-for-ai-agents/cover.webp
 ---

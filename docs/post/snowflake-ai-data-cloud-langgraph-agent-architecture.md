@@ -1,5 +1,5 @@
 ---
-title: "Snowflake AI Data Cloud & LangGraph: Binding State Machines to Enterprise Data"
+title: "Snowflake AI Data Cloud & LangGraph: Agent Architecture"
 date: "2026-10-16"
 category: Agentic AI
 tags:

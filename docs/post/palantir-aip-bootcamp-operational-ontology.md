@@ -1,5 +1,5 @@
 ---
-title: "The Architecture of Palantir AIP: Why Enterprise Agents Fail Without an Operational Ontology"
+title: "Palantir AIP Architecture: Operational Ontology Explained"
 date: "2026-09-18"
 category: Agentic AI
 tags:
@@ -7,7 +7,7 @@ tags:
 - production
 - case-studies
 - roi
-description: "How Palantir AIP bootcamps compressed 9-month sales cycles into 5-day deployments by binding LLMs to operational ontologies instead of raw prompts."
+description: "Inside Palantir AIP bootcamps: how operational ontologies compress 9-month AI pilots into 5-day production systems, plus open-source alternatives."
 author: Hugo S. Nascimento
 image: assets/images/posts/palantir-aip-bootcamp-operational-ontology/cover.webp
 ---

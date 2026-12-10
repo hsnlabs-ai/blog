@@ -141,7 +141,7 @@
     {
       "slug_en": "snowflake-ai-data-cloud-langgraph-agent-architecture",
       "slug_pt": "arquitetura-agentes-snowflake-ai-data-cloud-langgraph",
-      "title_en": "Snowflake AI Data Cloud & LangGraph: Binding State Machines to Enterprise Data",
+      "title_en": "Snowflake AI Data Cloud & LangGraph: Agent Architecture",
       "title_pt": "Snowflake AI Data Cloud e LangGraph: Conectando Maquinas de Estado aos Dados Corporativos",
       "category_en": "Agentic AI",
       "category_pt": "Agentic AI",
@@ -350,7 +350,7 @@
     {
       "slug_en": "ontology-vs-database-schema",
       "slug_pt": "ontologia-vs-schema-banco-dados",
-      "title_en": "Ontology vs. Database Schema: Why Relational Tables Break Agents",
+      "title_en": "Ontology vs. Database Schema: Why Raw SQL Fails AI Agents",
       "title_pt": "Ontologia vs Schema de Banco de Dados: Por Que Tabelas Relacionais Quebram Agentes",
       "category_en": "Why Agents Fail",
       "category_pt": "Por Que Agentes Falham",
@@ -372,7 +372,7 @@
     {
       "slug_en": "palantir-aip-bootcamp-operational-ontology",
       "slug_pt": "palantir-aip-bootcamp-ontologia-operacional",
-      "title_en": "The Architecture of Palantir AIP: Why Enterprise Agents Require an Operational Ontology",
+      "title_en": "Palantir AIP Architecture: Operational Ontology Explained",
       "title_pt": "A Arquitetura do Palantir AIP: Por Que Agentes Exigem Ontologia Operacional",
       "category_en": "Agentic AI",
       "category_pt": "Agentic AI",

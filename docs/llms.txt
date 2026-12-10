@@ -95,7 +95,7 @@ Technical posts, case studies, and post-mortems on enterprise agent architecture
   Why autonomous agents fail when given unconstrained SQL over Delta tables, and how to bind LangGraph state machines and executable ontologies to Databricks Unity Catalog and Mosaic AI.
 - Braintrust Evals & LangGraph: Replacing Vibe Checks with Deterministic CI/CD: https://hsnlabs.ai/blog/post/braintrust-evals-cicd-langgraph-agent-architecture/
   Why manual prompt testing fails in enterprise production, and how to wire Braintrust evaluation suites and CI/CD regression gates into LangGraph agents.
-- Snowflake AI Data Cloud & LangGraph: Binding State Machines to Enterprise Data: https://hsnlabs.ai/blog/post/snowflake-ai-data-cloud-langgraph-agent-architecture/
+- Snowflake AI Data Cloud & LangGraph: Agent Architecture: https://hsnlabs.ai/blog/post/snowflake-ai-data-cloud-langgraph-agent-architecture/
   Why autonomous agents fail when given raw SQL access, and how to bind LangGraph state machines and executable ontologies to the Snowflake AI Data Cloud.
 - The Agentic Canvas™: The Framework for Enterprise AI Systems That Survive Production: https://hsnlabs.ai/blog/post/the-agentic-pilot-canvas-v1-4/
   10-block architecture framework for scoping and deploying enterprise AI systems before writing production code. Updated in October 2026.
@@ -107,14 +107,14 @@ Technical posts, case studies, and post-mortems on enterprise agent architecture
   Quantitative framework analyzing unit economics, operational metrics, and margin impact of replacing legacy BPO contracts with autonomous software agents.
 - How to Build an Enterprise Ontology from Scratch: The Complete Architectural Blueprint: https://hsnlabs.ai/blog/post/how-to-build-an-enterprise-ontology-from-scratch/
   The complete step-by-step engineering blueprint to build and deploy an operational business ontology for autonomous AI agents in enterprise production.
-- Ontology vs. Database Schema: Why Relational Tables and Vector Stores Fall Short for AI: https://hsnlabs.ai/blog/post/ontology-vs-database-schema/
-  Why raw SQL schemas and vector stores fail autonomous AI agents: the limits of text-to-SQL, semantic ambiguity, and how ontologies provide deterministic operational boundaries.
+- Ontology vs. Database Schema: Why Raw SQL Fails AI Agents: https://hsnlabs.ai/blog/post/ontology-vs-database-schema/
+  Why SQL schemas and vector stores break AI agents in production, and how an operational ontology bridges software engineering, invariants, and state.
 - Ontology vs. Knowledge Graph: Key Differences, Architecture, and Enterprise Applications: https://hsnlabs.ai/blog/post/ontology-vs-knowledge-graph/
   The architectural distinction between ontologies and knowledge graphs in enterprise AI systems: schemas versus instances, preventing graph drift, and building hybrid neuro-symbolic stacks.
 - The Operational Ontology: How Enterprises Connect Data, Business Rules, and Autonomous Actions: https://hsnlabs.ai/blog/post/the-operational-ontology/
   The core architecture of executable business ontologies: moving from static documentation to kinetic action engines, Palantir AIP mechanics, and deploying production MCP harnesses.
 - What Is an Ontology for AI Agents? The Definitive Guide: https://hsnlabs.ai/blog/post/what-is-an-ontology-for-ai-agents/
-  The complete guide to operational ontologies for enterprise AI agents: why prompt-based systems fail, how to map business invariants into executable code, and how to govern autonomous actions.
+  What an ontology for AI agents actually does in production: map business invariants into executable code, prevent hallucinations, and govern actions.
 - The C-Suite Transition Playbook: Protecting Margins in the Agentic Economy: https://hsnlabs.ai/blog/post/c-suite-margin-protection-playbook/
   Executive blueprint for boardrooms and CFOs defending operational margins against legacy IT cost structures in the agentic economy.
 - How to Build an Operational Business Ontology in Python with Pydantic and MCP: https://hsnlabs.ai/blog/post/how-to-build-operational-ontology-python-mcp/
@@ -125,8 +125,8 @@ Technical posts, case studies, and post-mortems on enterprise agent architecture
   What Franz Kafka's 1915 novella and an executive workshop in Recife reveal about utilitarianism, burnout, and human agency in the AI era.
 - High-Velocity Operations: Autonomous Negotiation, Collections, and Contract Execution: https://hsnlabs.ai/blog/post/autonomous-negotiations-collections-contracts/
   Production architecture for autonomous collections, contract negotiation, and high-velocity commercial execution.
-- The Architecture of Palantir AIP: Why Enterprise Agents Fail Without an Operational Ontology: https://hsnlabs.ai/blog/post/palantir-aip-bootcamp-operational-ontology/
-  How Palantir AIP bootcamps compressed 9-month sales cycles into 5-day deployments by binding LLMs to operational ontologies instead of raw prompts.
+- Palantir AIP Architecture: Operational Ontology Explained: https://hsnlabs.ai/blog/post/palantir-aip-bootcamp-operational-ontology/
+  Inside Palantir AIP bootcamps: how operational ontologies compress 9-month AI pilots into 5-day production systems, plus open-source alternatives.
 - What I Learned Building HR Tech About Dying BPO Contracts: https://hsnlabs.ai/blog/post/balance-sheet-guard-bpo-extinction/
   Operational field lessons on the structural collapse of enterprise HR outsourcing contracts and manual workflows.
 - The Real TCO of Palantir: The Dollar Barrier and Modern Open Alternatives: https://hsnlabs.ai/blog/post/palantir-pricing-tco-and-open-alternatives/

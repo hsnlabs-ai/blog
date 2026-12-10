@@ -1,5 +1,5 @@
 ---
-title: "Ontology vs. Database Schema: Why Relational Tables and Vector Stores Fall Short for AI"
+title: "Ontology vs. Database Schema: Why Raw SQL Fails AI Agents"
 date: '2026-09-27'
 category: Why Agents Fail
 tags:
@@ -8,7 +8,7 @@ tags:
 - sql
 - vector-database
 - ai-failures
-description: "Why raw SQL schemas and vector stores fail autonomous AI agents: the limits of text-to-SQL, semantic ambiguity, and how ontologies provide deterministic operational boundaries."
+description: "Why SQL schemas and vector stores break AI agents in production, and how an operational ontology bridges software engineering, invariants, and state."
 author: Hugo S. Nascimento
 image: assets/images/posts/ontology-vs-database-schema/cover.webp
 ---
