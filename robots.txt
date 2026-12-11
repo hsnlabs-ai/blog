@@ -1,4 +1,73 @@
+# ==============================================================================
+# robots.txt for hsnlabs Blog (https://hsnlabs.ai/blog/)
+# Configured for Standard Search Engines & Generative AI / GEO / AEO Crawlers
+# ==============================================================================
+
 User-agent: *
 Allow: /
 
+# OpenAI Crawlers (ChatGPT, SearchGPT, Model Training)
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+# Anthropic Crawlers (Claude, Claude-Web, Training)
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+# Perplexity AI Search & Answer Engine
+User-agent: PerplexityBot
+Allow: /
+
+# Google Search & Gemini / Vertex AI Training
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# Apple Intelligence & Siri Web Indexing
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# Microsoft Bing & Copilot
+User-agent: Bingbot
+Allow: /
+
+# Meta AI / Llama Web Ingestion
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: FacebookBot
+Allow: /
+
+# Amazon AI / Bedrock / Alexa
+User-agent: Amazonbot
+Allow: /
+
+# You.com AI Search
+User-agent: YouBot
+Allow: /
+
+# Sitemaps, Feeds & AI Context Endpoints
 Sitemap: https://hsnlabs.ai/blog/sitemap.xml
+Sitemap: https://hsnlabs.ai/blog/feed_rss_created.xml
+Sitemap: https://hsnlabs.ai/blog/feed_json_created.json
+Sitemap: https://hsnlabs.ai/blog/feed_rss_pt.xml
+Sitemap: https://hsnlabs.ai/blog/feed_json_pt.json
+# LLM Context: https://hsnlabs.ai/blog/llms.txt
+# Root LLM Context: https://hsnlabs.ai/llms.txt
