@@ -17,7 +17,7 @@ keywords:
   - hugo s nascimento
 description: "Caso da Meta Muse no Brasil: treino padrão ligado, processo no Cade e atalhos sugeridos no próprio chat frente às exigências da LGPD."
 author: Hugo S. Nascimento
-image: assets/images/posts/meta-muse-brazil-lgpd-cade-case-study/cover.webp
+image: assets/images/posts/meta-muse-brazil-lgpd-cade-case-study/cover-pt.webp
 canvas_banner: true
 ---
 

@@ -35,10 +35,10 @@ def test_p1_frontmatter_parity():
         en_img = en_meta.get("image")
         pt_img = pt_meta.get("image")
         
-        expected_img = f"assets/images/posts/{slug_en}/cover.webp"
-        assert en_img == expected_img, f"Frontmatter EN de {slug_en} com image incorreta: '{en_img}' != '{expected_img}'"
-        assert pt_img == expected_img, f"Frontmatter PT de {slug_pt} com image incorreta: '{pt_img}' != '{expected_img}'"
-        assert en_img == pt_img, f"Desalinhamento EN/PT de imagem em {slug_en}: {en_img} != {pt_img}"
+        expected_en_img = f"assets/images/posts/{slug_en}/cover.webp"
+        expected_pt_imgs = {expected_en_img, f"assets/images/posts/{slug_en}/cover-pt.webp"}
+        assert en_img == expected_en_img, f"Frontmatter EN de {slug_en} com image incorreta: '{en_img}' != '{expected_en_img}'"
+        assert pt_img in expected_pt_imgs, f"Frontmatter PT de {slug_pt} com image incorreta: '{pt_img}' not in {expected_pt_imgs}"
         
     print(f"PASS: Gate P1 Frontmatter Parity Validado em 100% dos {len(routes_data)} pares de artigos")
 
@@ -46,20 +46,26 @@ def test_p2_physical_asset_integrity():
     with open(ROUTES_FILE, "r", encoding="utf-8") as f:
         routes_data = json.load(f)["blog_posts"]
         
+    checked = 0
     for item in routes_data:
         slug_en = item["slug_en"]
-        img_rel = f"assets/images/posts/{slug_en}/cover.webp"
-        img_full = DOCS_DIR / img_rel
-        
-        assert img_full.exists(), f"Arquivo de imagem ausente no disco: {img_full}"
-        size_kb = img_full.stat().st_size / 1024
-        assert size_kb <= 150, f"Imagem {img_rel} excede 150 KB ({size_kb:.1f} KB)"
-        
-        with Image.open(img_full) as im:
-            assert im.format == "WEBP", f"Formato invalido para {img_rel}: {im.format}"
-            assert im.size == (1200, 675), f"Dimensoes fora do padrao 16:9 (1200x675) em {img_rel}: {im.size}"
+        slug_pt = item["slug_pt"]
+        en_meta = yaml.safe_load((EN_POSTS_DIR / f"{slug_en}.md").read_text(encoding="utf-8").split("---")[1]) or {}
+        pt_meta = yaml.safe_load((PT_POSTS_DIR / f"{slug_pt}.md").read_text(encoding="utf-8").split("---")[1]) or {}
+        rels = [en_meta.get("image")]
+        if pt_meta.get("image") and pt_meta.get("image") != en_meta.get("image"):
+            rels.append(pt_meta.get("image"))
+        for img_rel in [str(r) for r in rels if r]:
+            img_full = DOCS_DIR / img_rel
+            assert img_full.exists(), f"Arquivo de imagem ausente no disco: {img_full}"
+            size_kb = img_full.stat().st_size / 1024
+            assert size_kb <= 150, f"Imagem {img_rel} excede 150 KB ({size_kb:.1f} KB)"
+            with Image.open(img_full) as im:
+                assert im.format == "WEBP", f"Formato invalido para {img_rel}: {im.format}"
+                assert im.size == (1200, 675), f"Dimensoes fora do padrao 16:9 (1200x675) em {img_rel}: {im.size}"
+            checked += 1
             
-    print(f"PASS: Gate P2 Integridade Fisica dos {len(routes_data)} Ativos de Imagem (1200x675 WebP, < 150 KB)")
+    print(f"PASS: Gate P2 Integridade Fisica dos {checked} Ativos de Imagem (1200x675 WebP, < 150 KB)")
 
 def test_p3_zero_parentheses_in_pt():
     pt_files = list(PT_POSTS_DIR.glob("*.md"))
@@ -100,10 +106,13 @@ def test_p6_compiled_html_hero_and_thumbs():
         en_html = en_html_file.read_text(encoding="utf-8")
         pt_html = pt_html_file.read_text(encoding="utf-8")
         
+        pt_meta = yaml.safe_load((PT_POSTS_DIR / f"{slug_pt}.md").read_text(encoding="utf-8").split("---")[1]) or {}
+        pt_img_rel = pt_meta.get("image", f"assets/images/posts/{slug_en}/cover.webp")
+        pt_img_name = Path(pt_img_rel).name
         assert 'class="article-hero-figure"' in en_html, f"Hero figure ausente no HTML EN de {slug_en}"
         assert 'class="article-hero-figure"' in pt_html, f"Hero figure ausente no HTML PT de {slug_pt}"
         assert f"posts/{slug_en}/cover.webp" in en_html, f"Caminho da imagem ausente no HTML EN de {slug_en}"
-        assert f"posts/{slug_en}/cover.webp" in pt_html, f"Caminho da imagem ausente no HTML PT de {slug_pt}"
+        assert f"posts/{slug_en}/{pt_img_name}" in pt_html, f"Caminho da imagem ausente no HTML PT de {slug_pt}"
         
     # Check index pages
     en_index = (SITE_DIR / "index.html").read_text(encoding="utf-8")

@@ -21,7 +21,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
   <article class="blog-row blog-post-item" data-page="1" data-category="Why Agents Fail" data-tags="why-agents-fail,case-studies,lgpd,governance,shadow-ai">
     <a class="blog-row-card-link" href="/blog/pt/post/caso-meta-muse-brasil-lgpd-cade-agentes-ia/">
       <div class="blog-row-thumb">
-        <img src="../assets/images/posts/meta-muse-brazil-lgpd-cade-case-study/cover.webp" alt="Caso da Meta Muse no Brasil: dribles e vácuo da LGPD" loading="lazy">
+        <img src="../assets/images/posts/meta-muse-brazil-lgpd-cade-case-study/cover-pt.webp" alt="Caso da Meta Muse no Brasil: dribles e vácuo da LGPD" loading="lazy">
       </div>
       <div class="blog-row-body">
         <h2 class="blog-row-title">Caso da Meta Muse no Brasil: dribles e vácuo da LGPD</h2>
