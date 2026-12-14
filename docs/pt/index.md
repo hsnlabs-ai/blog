@@ -18,6 +18,18 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
 ---
 
 <div class="blog-list" id="component-blog-list" data-posts-per-page="10">
+  <article class="blog-row blog-post-item" data-page="1" data-category="Why Agents Fail" data-tags="why-agents-fail,case-studies,lgpd,governance,shadow-ai">
+    <a class="blog-row-card-link" href="/blog/pt/post/caso-meta-muse-brasil-lgpd-cade-agentes-ia/">
+      <div class="blog-row-thumb">
+        <img src="../assets/images/posts/meta-muse-brazil-lgpd-cade-case-study/cover.webp" alt="Caso da Meta Muse no Brasil: dribles e vácuo da LGPD" loading="lazy">
+      </div>
+      <div class="blog-row-body">
+        <h2 class="blog-row-title">Caso da Meta Muse no Brasil: dribles e vácuo da LGPD</h2>
+        <p class="blog-row-meta">2026-12-13 &bull; Por Que Agentes Falham</p>
+        <p class="blog-row-description">Caso da Meta Muse no Brasil: treino padrão ligado, processo no Cade e atalhos sugeridos no próprio chat frente às exigências da LGPD.</p>
+      </div>
+    </a>
+  </article>
   <article class="blog-row blog-post-item" data-page="1" data-category="Future of Work" data-tags="future-of-work,agent-fleets,headcount,org-design,enterprise-ai,ai-governance,agent-harness">
     <a class="blog-row-card-link" href="/blog/pt/post/frota-de-agentes-vs-headcount-singularidade-organograma-2027/">
       <div class="blog-row-thumb">
@@ -126,7 +138,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="1" data-category="Future of Work" data-tags="future-of-work,gtm,b2b,economics">
+  <article class="blog-row blog-post-item" data-page="2" data-category="Future of Work" data-tags="future-of-work,gtm,b2b,economics" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/gtm-e-menos-sobre-funil-e-mais-sobre-gravidade-do-mercado/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/gtm-less-funnel-more-market-gravity/cover.webp" alt="GTM é menos sobre funil e mais sobre gravidade do mercado" loading="lazy">
@@ -246,7 +258,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="2" data-category="Agentic AI" data-tags="langchain,langgraph,deep-agents,architecture,comparison" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="3" data-category="Agentic AI" data-tags="langchain,langgraph,deep-agents,architecture,comparison" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/langchain-vs-langgraph-vs-deep-agents/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/langchain-vs-langgraph-vs-deep-agents/cover.webp" alt="LangChain vs LangGraph vs Deep Agents: quando usar cada um em produção" loading="lazy">
@@ -366,7 +378,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="3" data-category="Agentic AI" data-tags="ontology,architecture,enterprise" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="4" data-category="Agentic AI" data-tags="ontology,architecture,enterprise" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/como-construir-ontologia-enterprise-do-zero/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/how-to-build-an-enterprise-ontology-from-scratch/cover.webp" alt="Como Construir uma Ontologia Enterprise do Zero: Blueprint Arquitetural Completo" loading="lazy">
@@ -486,7 +498,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="4" data-category="Agentic AI" data-tags="palantir,ontology,enterprise" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="5" data-category="Agentic AI" data-tags="palantir,ontology,enterprise" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/palantir-aip-bootcamp-ontologia-operacional/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/palantir-aip-bootcamp-operational-ontology/cover.webp" alt="A Arquitetura do Palantir AIP: Por Que Agentes Corporativos Falham sem uma Ontologia Operacional" loading="lazy">
@@ -606,7 +618,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="5" data-category="Why Agents Fail" data-tags="architecture,llm-judge,audit" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="6" data-category="Why Agents Fail" data-tags="architecture,llm-judge,audit" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/falacia-llm-como-juiz/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/llm-as-judge-fallacy/cover.webp" alt="Por Que LLM Como Juiz Falha no Setor Bancário" loading="lazy">
@@ -704,7 +716,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
   </article>
   <div id="blog-pagination" class="blog-pagination" data-total-pages="6" data-page-size="10">
     <div class="pagination-info">
-      <span id="pagination-status">Mostrando 1–10 de 57 posts</span>
+      <span id="pagination-status">Mostrando 1–10 de 58 posts</span>
     </div>
     <nav class="pagination-controls" aria-label="Paginação do Blog">
       <button class="pagination-btn pagination-nav" id="pagination-prev" disabled aria-label="Página anterior">

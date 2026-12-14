@@ -731,6 +731,17 @@
       "target_keyword_pt": "frota de agentes headcount organograma singularidade sam altman",
       "en_path": "/blog/post/agent-fleets-vs-headcount-singularity-org-chart-2027/",
       "pt_path": "/blog/pt/post/frota-de-agentes-vs-headcount-singularidade-organograma-2027/"
+    },
+    {
+      "slug_en": "meta-muse-brazil-lgpd-cade-case-study",
+      "slug_pt": "caso-meta-muse-brasil-lgpd-cade-agentes-ia",
+      "title_en": "Meta Muse in Brazil: Privacy Gaps and Guardrail Bypasses",
+      "title_pt": "Caso da Meta Muse no Brasil: dribles e vácuo da LGPD",
+      "category_en": "Why Agents Fail",
+      "category_pt": "Por Que Agentes Falham",
+      "target_keyword_pt": "meta muse brasil lgpd cade agentes ia",
+      "en_path": "/blog/post/meta-muse-brazil-lgpd-cade-case-study/",
+      "pt_path": "/blog/pt/post/caso-meta-muse-brasil-lgpd-cade-agentes-ia/"
     }
   ]
 }

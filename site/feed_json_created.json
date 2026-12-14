@@ -13,6 +13,28 @@
     "language": "en",
     "items": [
         {
+            "id": "https://hsnlabs.ai/blog/post/meta-muse-brazil-lgpd-cade-case-study/",
+            "url": "https://hsnlabs.ai/blog/post/meta-muse-brazil-lgpd-cade-case-study/",
+            "title": "Meta Muse in Brazil: Privacy Gaps and Guardrail Bypasses",
+            "content_html": "Brazil's Cade antitrust probe, default AI training omitted from local rules, and a live test where Meta Muse suggested routing around its own Instagram cap.",
+            "image": "https://hsnlabs.ai/blog/assets/images/posts/meta-muse-brazil-lgpd-cade-case-study/cover.webp",
+            "date_modified": "2026-12-13T00:00:00+00:00",
+            "date_published": "2026-12-13T00:00:00+00:00",
+            "authors": [
+                {
+                    "name": "Hugo S. Nascimento"
+                }
+            ],
+            "tags": [
+                "Why Agents Fail",
+                "case-studies",
+                "guardrails",
+                "privacy-governance",
+                "shadow-ai",
+                "why-agents-fail"
+            ]
+        },
+        {
             "id": "https://hsnlabs.ai/blog/post/agent-fleets-vs-headcount-singularity-org-chart-2027/",
             "url": "https://hsnlabs.ai/blog/post/agent-fleets-vs-headcount-singularity-org-chart-2027/",
             "title": "Agent Fleets vs. Headcount: Sam Altman's Singularity and the 2027 Org Chart",
@@ -435,28 +457,6 @@
                 "langchain",
                 "langgraph",
                 "langsmith"
-            ]
-        },
-        {
-            "id": "https://hsnlabs.ai/blog/post/langchain-vs-langgraph-vs-deep-agents/",
-            "url": "https://hsnlabs.ai/blog/post/langchain-vs-langgraph-vs-deep-agents/",
-            "title": "LangChain vs LangGraph vs Deep Agents: Choosing the Right Production Layer",
-            "content_html": "Compare LangChain, LangGraph, and Deep Agents in enterprise production. Learn when to choose runtime determinism, middleware loops, or an agent harness.",
-            "image": "https://hsnlabs.ai/blog/assets/images/posts/langchain-vs-langgraph-vs-deep-agents/cover.webp",
-            "date_modified": "2026-11-11T00:00:00+00:00",
-            "date_published": "2026-11-11T00:00:00+00:00",
-            "authors": [
-                {
-                    "name": "Hugo S. Nascimento"
-                }
-            ],
-            "tags": [
-                "Agentic AI",
-                "architecture",
-                "comparison",
-                "deep-agents",
-                "langchain",
-                "langgraph"
             ]
         }
     ]

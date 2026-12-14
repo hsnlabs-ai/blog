@@ -7,6 +7,29 @@
   "icon": "https://hsnlabs.ai/blog/assets/brand/symbol/symbol-square-pure-cyan.png",
   "items": [
     {
+      "id": "https://hsnlabs.ai/blog/pt/post/caso-meta-muse-brasil-lgpd-cade-agentes-ia/",
+      "url": "https://hsnlabs.ai/blog/pt/post/caso-meta-muse-brasil-lgpd-cade-agentes-ia/",
+      "title": "Caso da Meta Muse no Brasil: dribles e vácuo da LGPD",
+      "summary": "Caso da Meta Muse no Brasil: treino padrão ligado, processo no Cade e atalhos sugeridos no próprio chat frente às exigências da LGPD.",
+      "image": "https://hsnlabs.ai/blog/assets/images/posts/meta-muse-brazil-lgpd-cade-case-study/cover.webp",
+      "date_published": "2026-12-13T00:00:00+00:00",
+      "language": "pt-BR",
+      "tags": [
+        "Why Agents Fail",
+        "why-agents-fail",
+        "case-studies",
+        "lgpd",
+        "governance",
+        "shadow-ai"
+      ],
+      "authors": [
+        {
+          "name": "Hugo S. Nascimento",
+          "url": "https://hsnlabs.ai"
+        }
+      ]
+    },
+    {
       "id": "https://hsnlabs.ai/blog/pt/post/frota-de-agentes-vs-headcount-singularidade-organograma-2027/",
       "url": "https://hsnlabs.ai/blog/pt/post/frota-de-agentes-vs-headcount-singularidade-organograma-2027/",
       "title": "Frota de agentes vs headcount",
