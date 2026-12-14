@@ -142,10 +142,9 @@
 
       var currentIdx = initialIdx;
 
-      // Lock button styles to never wrap or shrink
+      // Lock button attributes and link without forcing flex overflow
       if (btn) {
-        btn.style.whiteSpace = 'nowrap';
-        btn.style.flexShrink = '0';
+        btn.setAttribute('draggable', 'false');
         if (btn.tagName === 'A') btn.href = contactBase;
       }
 
