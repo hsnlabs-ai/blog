@@ -105,16 +105,16 @@ def inject_canvas_banner(html, is_pt, slug):
     return html + banner_html
 
 def insert_newsletter_interstitial(markdown, is_pt=False):
-    if ("Agentes [×] Gente" in markdown or "[Agentes] x [a Gente]" in markdown) and "newsletter-follow" in markdown:
+    if ("Agentes [×] Gente" in markdown or "[Agentes] x [a Gente]" in markdown or "AI Agents Hub" in markdown) and "newsletter-follow" in markdown:
         return markdown
 
     if is_pt:
         note = """
-> **[Agentes] x [a Gente]** — Fora do hype, discutimos como Agentic AI multiplica e alavanca a capacidade laboral humana. Análises quinzenais publicadas na newsletter de Hugo S. Nascimento no LinkedIn com mais de 1.600 assinantes. [Acompanhar no LinkedIn ↗](https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7397999984089935872)
+> **AI Agents Hub** — Agentic AI fora do hype: análise de sistemas em produção, carreira e desenvolvimento. Edições publicadas na newsletter de Hugo S. Nascimento no LinkedIn com mais de 1.700 assinantes. [Acompanhar no LinkedIn ↗](https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7397999984089935872)
 """
     else:
         note = """
-> **[Agentes] x [a Gente]** — Beyond the hype: how Agentic AI multiplies and leverages human labor capacity. Bi-weekly field notes published in Hugo S. Nascimento's LinkedIn newsletter with over 1,600 subscribers. [Follow on LinkedIn ↗](https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7397999984089935872)
+> **AI Agents Hub** — Agentic AI beyond the hype: production systems analysis, architecture, and engineering careers. Field notes published in Hugo S. Nascimento's LinkedIn newsletter with over 1,700 subscribers. [Follow on LinkedIn ↗](https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7397999984089935872)
 """
 
     h2_matches = list(re.finditer(r'^##\s+', markdown, re.MULTILINE))
