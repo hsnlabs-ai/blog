@@ -113,11 +113,11 @@ For individual practitioners, the advantage is asymmetric right now. As explored
 
 ## Join Our Live Production Session
 
-If you want to move from personal productivity into production agent engineering, join me live on **December 16, 2026 from 19:00 to 20:30 BRT** at <a href="https://luma.com/b027bwp8?utm_source=blog_hsnlabs&utm_medium=article&utm_campaign=hermes_agent_v1&utm_content=en_meetup01">AI Agents Hub Brasil | Meetup #01</a>. Note that the live meetup is hosted in Portuguese for builders, CTOs, and engineering leaders in the ecosystem.
+The practical discussions on production AI agents continue in the next monthly session of AI Agents Hub Brasil. Join us live on **January 27, 2027 from 19:00 to 20:30 BRT** at <a href="https://luma.com/t340bh4l?utm_source=blog_hsnlabs&utm_medium=article&utm_campaign=hermes_agent_v1&utm_content=en_meetup02">AI Agents Hub Brasil | Meetup #02</a>. Note that the live meetup is hosted in Portuguese for builders, CTOs, and engineering leaders in the ecosystem.
 
-I will open the evening sharing lessons from launching production AI agents since 2023 across more than one million live interactions, joined by production case studies from Ednaldo Souza, Ygo Leite, and Iago Santos, plus our five engineering bets for 2027 and the LangChain Certified Agent Engineer path.
+If you missed Meetup #01 on December 16, 2026, the full session recording remains available on <a href="https://streamyard.com/watch/ESDYMmhZYybj">StreamYard</a> covering production field cases, our five engineering bets for 2027, and the LangChain Certified Agent Engineer path.
 
-Seats are curated through Luma. <a href="https://luma.com/b027bwp8?utm_source=blog_hsnlabs&utm_medium=article&utm_campaign=hermes_agent_v1&utm_content=en_meetup01">Request your spot on Luma</a> and subscribe to <a href="https://www.linkedin.com/newsletters/agentes-x-a-gente-7397999984089935872">[Agentes] x [a Gente]</a> on LinkedIn for ongoing field notes.
+Seats are curated through Luma. <a href="https://luma.com/t340bh4l?utm_source=blog_hsnlabs&utm_medium=article&utm_campaign=hermes_agent_v1&utm_content=en_meetup02">Request your spot for Meetup #02 on Luma</a> and subscribe to <a href="https://www.linkedin.com/newsletters/agentes-x-a-gente-7397999984089935872">[Agentes] x [a Gente]</a> on LinkedIn for ongoing field notes.
 
 ---
 

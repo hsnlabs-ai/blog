@@ -115,11 +115,11 @@ Para o profissional individual, o recado é igualmente claro. No texto inaugural
 
 ## Encontro ao vivo
 
-Se você quer sair da teoria e ver como essa arquitetura sai do uso pessoal para sistemas reais em produção no Brasil, faço um convite direto. No dia **16 de dezembro de 2026, das 19h00 às 20h30**, vou conduzir o <a href="https://luma.com/b027bwp8?utm_source=blog_hsnlabs&utm_medium=article&utm_campaign=hermes_agent_v1&utm_content=pt_meetup01">AI Agents Hub Brasil | Meetup #01</a> ao vivo, gratuito e focado exclusivamente em quem constrói e decide sobre agentes em produção.
+As discussões práticas sobre agentes em produção do AI Agents Hub Brasil continuam no próximo encontro mensal. No dia **27 de janeiro de 2027, das 19h00 às 20h30**, vamos conduzir o <a href="https://luma.com/t340bh4l?utm_source=blog_hsnlabs&utm_medium=article&utm_campaign=hermes_agent_v1&utm_content=pt_meetup02">AI Agents Hub Brasil | Meetup #02</a> ao vivo e gratuito para quem constrói e decide sobre agentes corporativos.
 
-Vou abrir a noite compartilhando aprendizados práticos colocando agentes no ar desde 2023 com mais de um milhão de interações reais, acompanhado por cases técnicos de campo de Ednaldo Souza, Ygo Leite e Iago Santos, além das cinco apostas de engenharia para 2027 e o caminho para a certificação LCAE da LangChain.
+Se você perdeu o Meetup #01 realizado em 16 de dezembro de 2026, a gravação completa continua disponível no <a href="https://streamyard.com/watch/ESDYMmhZYybj">StreamYard</a> com cases técnicos em produção, apostas para 2027 e o caminho para a certificação LCAE da LangChain.
 
-As vagas são controladas com aprovação no Luma. <a href="https://luma.com/b027bwp8?utm_source=blog_hsnlabs&utm_medium=article&utm_campaign=hermes_agent_v1&utm_content=pt_meetup01">Garanta sua inscrição no Meetup #01</a> e acompanhe também as edições da newsletter <a href="https://www.linkedin.com/newsletters/agentes-x-a-gente-7397999984089935872">[Agentes] x [a Gente]</a> no LinkedIn.
+As vagas são controladas com aprovação no Luma. <a href="https://luma.com/t340bh4l?utm_source=blog_hsnlabs&utm_medium=article&utm_campaign=hermes_agent_v1&utm_content=pt_meetup02">Garanta sua inscrição no Meetup #02</a> e acompanhe também as edições da newsletter <a href="https://www.linkedin.com/newsletters/agentes-x-a-gente-7397999984089935872">[Agentes] x [a Gente]</a> no LinkedIn.
 
 ---
 
