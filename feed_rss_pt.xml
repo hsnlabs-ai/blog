@@ -22,6 +22,15 @@
       <enclosure url="https://hsnlabs.ai/blog/assets/images/posts/openai-skydive-end-of-busywork/cover-pt.webp" type="image/webp" length="0"/>
     </item>
     <item>
+      <title>Skydive vs Freefall vs cua-driver</title>
+      <link>https://hsnlabs.ai/blog/pt/post/skydive-vs-freefall-vs-cua-driver-arquitetura-agentes/</link>
+      <guid isPermaLink="true">https://hsnlabs.ai/blog/pt/post/skydive-vs-freefall-vs-cua-driver-arquitetura-agentes/</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 -0000</pubDate>
+      <description>Comparativo de arquitetura entre OpenAI Skydive em vídeo WebRTC, Freefall v0.3.0 por delta de tela e cua-driver em árvore UI, com latência, tokens e alçada.</description>
+      <category>Agentic AI</category><category>agentic-ai</category><category>computer-use</category><category>openai-skydive</category><category>freefall</category><category>cua-driver</category><category>agent-harness</category><category>architecture</category>
+      <enclosure url="https://hsnlabs.ai/blog/assets/images/posts/openai-skydive-vs-freefall-vs-cua-driver/cover-pt.webp" type="image/webp" length="0"/>
+    </item>
+    <item>
       <title>Caso da Meta Muse no Brasil: dribles e vácuo da LGPD</title>
       <link>https://hsnlabs.ai/blog/pt/post/caso-meta-muse-brasil-lgpd-cade-agentes-ia/</link>
       <guid isPermaLink="true">https://hsnlabs.ai/blog/pt/post/caso-meta-muse-brasil-lgpd-cade-agentes-ia/</guid>

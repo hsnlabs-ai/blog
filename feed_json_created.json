@@ -37,6 +37,30 @@
             ]
         },
         {
+            "id": "https://hsnlabs.ai/blog/post/openai-skydive-vs-freefall-vs-cua-driver/",
+            "url": "https://hsnlabs.ai/blog/post/openai-skydive-vs-freefall-vs-cua-driver/",
+            "title": "Skydive vs. Freefall vs. cua-driver",
+            "content_html": "200 ms live WebRTC video, ScreenCaptureKit delta capture, and headless background execution compared across OpenAI Skydive, Freefall, and cua-driver.",
+            "image": "https://hsnlabs.ai/blog/assets/images/posts/openai-skydive-vs-freefall-vs-cua-driver/cover.webp",
+            "date_modified": "2026-12-21T00:00:00+00:00",
+            "date_published": "2026-12-21T00:00:00+00:00",
+            "authors": [
+                {
+                    "name": "Hugo S. Nascimento"
+                }
+            ],
+            "tags": [
+                "Agentic AI",
+                "agent-harness",
+                "agentic-ai",
+                "architecture",
+                "computer-use",
+                "cua-driver",
+                "freefall",
+                "openai-skydive"
+            ]
+        },
+        {
             "id": "https://hsnlabs.ai/blog/post/meta-muse-brazil-lgpd-cade-case-study/",
             "url": "https://hsnlabs.ai/blog/post/meta-muse-brazil-lgpd-cade-case-study/",
             "title": "Meta Muse in Brazil: Privacy Gaps and Guardrail Bypasses",
@@ -435,28 +459,6 @@
                 "langsmith",
                 "loop-engineering",
                 "production"
-            ]
-        },
-        {
-            "id": "https://hsnlabs.ai/blog/post/context-engineering-enterprise-agents/",
-            "url": "https://hsnlabs.ai/blog/post/context-engineering-enterprise-agents/",
-            "title": "Context Engineering for Production Enterprise AI Agents",
-            "content_html": "Why long-running enterprise agents fail from bloated context windows, and how write, select, compress, and isolate strategies in LangGraph control cost and accuracy.",
-            "image": "https://hsnlabs.ai/blog/assets/images/posts/context-engineering-enterprise-agents/cover.webp",
-            "date_modified": "2026-11-13T00:00:00+00:00",
-            "date_published": "2026-11-13T00:00:00+00:00",
-            "authors": [
-                {
-                    "name": "Hugo S. Nascimento"
-                }
-            ],
-            "tags": [
-                "Agentic AI",
-                "agent-memory",
-                "context-engineering",
-                "langgraph",
-                "production",
-                "rag"
             ]
         }
     ]

@@ -13,8 +13,8 @@
     <language>en</language>
 
     
-    <pubDate>Mon, 21 Dec 2026 11:22:53 -0000</pubDate>
-    <lastBuildDate>Mon, 21 Dec 2026 11:22:53 -0000</lastBuildDate>
+    <pubDate>Mon, 21 Dec 2026 12:05:05 -0000</pubDate>
+    <lastBuildDate>Mon, 21 Dec 2026 12:05:05 -0000</lastBuildDate>
     <ttl>1440</ttl>
 
     
@@ -67,6 +67,45 @@
       <guid isPermaLink="true">https://hsnlabs.ai/blog/post/openai-skydive-end-of-busywork/</guid>
       
       <enclosure url="https://hsnlabs.ai/blog/assets/images/posts/openai-skydive-end-of-busywork/cover.webp" type="image/webp" length="0" />
+      
+    </item>
+    
+    <item>
+      <title>Skydive vs. Freefall vs. cua-driver</title>
+      
+      
+        
+      <dc:creator>Hugo S. Nascimento</dc:creator>
+        
+      
+      
+      
+        
+      <category>Agentic AI</category>
+        
+      <category>agent-harness</category>
+        
+      <category>agentic-ai</category>
+        
+      <category>architecture</category>
+        
+      <category>computer-use</category>
+        
+      <category>cua-driver</category>
+        
+      <category>freefall</category>
+        
+      <category>openai-skydive</category>
+        
+      
+      <description>200 ms live WebRTC video, ScreenCaptureKit delta capture, and headless background execution compared across OpenAI Skydive, Freefall, and cua-driver.</description>
+      <link>https://hsnlabs.ai/blog/post/openai-skydive-vs-freefall-vs-cua-driver/</link>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <source url="https://hsnlabs.ai/blog/feed_rss_updated.xml">Hugo Nascimento · Enterprise Agent Architecture</source>
+      
+      <guid isPermaLink="true">https://hsnlabs.ai/blog/post/openai-skydive-vs-freefall-vs-cua-driver/</guid>
+      
+      <enclosure url="https://hsnlabs.ai/blog/assets/images/posts/openai-skydive-vs-freefall-vs-cua-driver/cover.webp" type="image/webp" length="0" />
       
     </item>
     
@@ -707,41 +746,6 @@
       <guid isPermaLink="true">https://hsnlabs.ai/blog/post/loop-engineering-controlling-agent-costs/</guid>
       
       <enclosure url="https://hsnlabs.ai/blog/assets/images/posts/loop-engineering-controlling-agent-costs/cover.webp" type="image/webp" length="0" />
-      
-    </item>
-    
-    <item>
-      <title>Context Engineering for Production Enterprise AI Agents</title>
-      
-      
-        
-      <dc:creator>Hugo S. Nascimento</dc:creator>
-        
-      
-      
-      
-        
-      <category>Agentic AI</category>
-        
-      <category>agent-memory</category>
-        
-      <category>context-engineering</category>
-        
-      <category>langgraph</category>
-        
-      <category>production</category>
-        
-      <category>rag</category>
-        
-      
-      <description>Why long-running enterprise agents fail from bloated context windows, and how write, select, compress, and isolate strategies in LangGraph control cost and accuracy.</description>
-      <link>https://hsnlabs.ai/blog/post/context-engineering-enterprise-agents/</link>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
-      <source url="https://hsnlabs.ai/blog/feed_rss_updated.xml">Hugo Nascimento · Enterprise Agent Architecture</source>
-      
-      <guid isPermaLink="true">https://hsnlabs.ai/blog/post/context-engineering-enterprise-agents/</guid>
-      
-      <enclosure url="https://hsnlabs.ai/blog/assets/images/posts/context-engineering-enterprise-agents/cover.webp" type="image/webp" length="0" />
       
     </item>
     
