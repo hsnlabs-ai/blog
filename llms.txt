@@ -47,6 +47,8 @@ Anchoring agentic workflows to validated state machines across legacy ERPs to re
 Technical posts, case studies, and post-mortems on enterprise agent architectures and runtime observability.
 - RSS Feed EN: https://hsnlabs.ai/blog/feed_rss_created.xml
 - JSON Feed EN: https://hsnlabs.ai/blog/feed_json_created.json
+- OpenAI Launches Skydive and Ends Screen Busywork: https://hsnlabs.ai/blog/post/openai-skydive-end-of-busywork/
+  OpenAI Skydive trades slow screenshot loops for continuous desktop video, hits 26x speed, and splits corporate back-office roles between compression and leverage.
 - Meta Muse in Brazil: Privacy Gaps and Guardrail Bypasses: https://hsnlabs.ai/blog/post/meta-muse-brazil-lgpd-cade-case-study/
   Brazil's Cade antitrust probe, default AI training omitted from local rules, and a live test where Meta Muse suggested routing around its own Instagram cap.
 - Hermes Agent Launches Version 1.0 With Redesigned Interface and New Features: https://hsnlabs.ai/blog/post/hermes-agent-v1-olympus-release-openclaw-future-of-work/
@@ -173,6 +175,8 @@ Technical posts, case studies, and post-mortems on enterprise agent architecture
 - Blog hsnlabs em Português: https://hsnlabs.ai/blog/pt/
 - Feed RSS em Português: https://hsnlabs.ai/blog/feed_rss_pt.xml
 - Feed JSON em Português: https://hsnlabs.ai/blog/feed_json_pt.json
+- OpenAI lança Skydive e declara o fim do cornojob: https://hsnlabs.ai/blog/pt/post/openai-skydive-fim-do-cornojob/
+  O agente em vídeo e voz da OpenAI ataca tarefas repetitivas de tela, aposenta o loop lento de capturas e divide o Analista de RH entre risco e alavancagem.
 - Caso da Meta Muse no Brasil: dribles e vácuo da LGPD: https://hsnlabs.ai/blog/pt/post/caso-meta-muse-brasil-lgpd-cade-agentes-ia/
   Caso da Meta Muse no Brasil: treino padrão ligado, processo no Cade e atalhos sugeridos no próprio chat frente às exigências da LGPD.
 - Hermes Agent acaba de lançar versão 1.0 com interface reformulada e novos recursos: https://hsnlabs.ai/blog/pt/post/hermes-agent-v1-olympus-novidades-futuro-trabalho/
