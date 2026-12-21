@@ -18,6 +18,18 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
 ---
 
 <div class="blog-list" id="component-blog-list" data-posts-per-page="10">
+  <article class="blog-row blog-post-item" data-page="1" data-category="Future of Work" data-tags="future-of-work,openai-skydive,computer-use,agentic-ai,enterprise-ai,ai-governance,bpo">
+    <a class="blog-row-card-link" href="/blog/pt/post/openai-skydive-fim-do-cornojob/">
+      <div class="blog-row-thumb">
+        <img src="../assets/images/posts/openai-skydive-end-of-busywork/cover-pt.webp" alt="OpenAI lança Skydive e declara o fim do cornojob" loading="lazy">
+      </div>
+      <div class="blog-row-body">
+        <h2 class="blog-row-title">OpenAI lança Skydive e declara o fim do cornojob</h2>
+        <p class="blog-row-meta">2026-12-21 &bull; O Futuro do Trabalho</p>
+        <p class="blog-row-description">O agente em vídeo e voz da OpenAI ataca tarefas repetitivas de tela, aposenta o loop lento de capturas e divide o Analista de RH entre risco e alavancagem.</p>
+      </div>
+    </a>
+  </article>
   <article class="blog-row blog-post-item" data-page="1" data-category="Why Agents Fail" data-tags="why-agents-fail,case-studies,lgpd,governance,shadow-ai">
     <a class="blog-row-card-link" href="/blog/pt/post/caso-meta-muse-brasil-lgpd-cade-agentes-ia/">
       <div class="blog-row-thumb">
@@ -126,7 +138,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="1" data-category="Future of Work" data-tags="future-of-work,regulated-professions,ai-governance,compliance,cpf">
+  <article class="blog-row blog-post-item" data-page="2" data-category="Future of Work" data-tags="future-of-work,regulated-professions,ai-governance,compliance,cpf" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/agentes-profissoes-reguladas-oab-cfm-crea-lastro-cpf/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/regulated-professions-ai-agents-council-accountability/cover.webp" alt="Agentes em profissões reguladas: por que OAB, CFM e Crea exigem lastro no CPF" loading="lazy">
@@ -246,7 +258,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="2" data-category="Agentic AI" data-tags="ai-agents,langchain,langgraph,deep-agents,langsmith,enterprise,architecture" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="3" data-category="Agentic AI" data-tags="ai-agents,langchain,langgraph,deep-agents,langsmith,enterprise,architecture" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/o-que-sao-agentes-de-ia-producao/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/what-are-ai-agents-enterprise-production/cover.webp" alt="O que é agente de IA e como estruturar em produção" loading="lazy">
@@ -366,7 +378,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="3" data-category="Agentic AI" data-tags="ontology,foundation,enterprise" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="4" data-category="Agentic AI" data-tags="ontology,foundation,enterprise" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/a-ontologia-operacional/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/the-operational-ontology/cover.webp" alt="A Ontologia Operacional: Como Empresas Conectam Dados, Regras de Negócio e Ações Autônomas" loading="lazy">
@@ -486,7 +498,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="4" data-category="Future of Work" data-tags="bpo,collections,contracts,fsm" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="5" data-category="Future of Work" data-tags="bpo,collections,contracts,fsm" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/negociacoes-autonomas-cobranca-contratos/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/autonomous-negotiations-collections-contracts/cover.webp" alt="Operações em Alta Velocidade: Negociação Autônoma, Cobrança e Execução Contratual" loading="lazy">
@@ -606,7 +618,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="5" data-category="Agentic AI" data-tags="case-studies,latam-airlines,production" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="6" data-category="Agentic AI" data-tags="case-studies,latam-airlines,production" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/estudo-caso-latam-airlines/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/latam-airlines-case-study/cover.webp" alt="LATAM Airlines: Agentes em Produção com Margem de 3 Por Cento" loading="lazy">
@@ -716,7 +728,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
   </article>
   <div id="blog-pagination" class="blog-pagination" data-total-pages="6" data-page-size="10">
     <div class="pagination-info">
-      <span id="pagination-status">Mostrando 1–10 de 58 posts</span>
+      <span id="pagination-status">Mostrando 1–10 de 59 posts</span>
     </div>
     <nav class="pagination-controls" aria-label="Paginação do Blog">
       <button class="pagination-btn pagination-nav" id="pagination-prev" disabled aria-label="Página anterior">

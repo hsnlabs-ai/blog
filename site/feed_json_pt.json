@@ -7,6 +7,31 @@
   "icon": "https://hsnlabs.ai/blog/assets/brand/symbol/symbol-square-pure-cyan.png",
   "items": [
     {
+      "id": "https://hsnlabs.ai/blog/pt/post/openai-skydive-fim-do-cornojob/",
+      "url": "https://hsnlabs.ai/blog/pt/post/openai-skydive-fim-do-cornojob/",
+      "title": "OpenAI lança Skydive e declara o fim do cornojob",
+      "summary": "O agente em vídeo e voz da OpenAI ataca tarefas repetitivas de tela, aposenta o loop lento de capturas e divide o Analista de RH entre risco e alavancagem.",
+      "image": "https://hsnlabs.ai/blog/assets/images/posts/openai-skydive-end-of-busywork/cover-pt.webp",
+      "date_published": "2026-12-21T00:00:00+00:00",
+      "language": "pt-BR",
+      "tags": [
+        "Future of Work",
+        "future-of-work",
+        "openai-skydive",
+        "computer-use",
+        "agentic-ai",
+        "enterprise-ai",
+        "ai-governance",
+        "bpo"
+      ],
+      "authors": [
+        {
+          "name": "Hugo S. Nascimento",
+          "url": "https://hsnlabs.ai"
+        }
+      ]
+    },
+    {
       "id": "https://hsnlabs.ai/blog/pt/post/caso-meta-muse-brasil-lgpd-cade-agentes-ia/",
       "url": "https://hsnlabs.ai/blog/pt/post/caso-meta-muse-brasil-lgpd-cade-agentes-ia/",
       "title": "Caso da Meta Muse no Brasil: dribles e vácuo da LGPD",

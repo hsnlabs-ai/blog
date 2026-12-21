@@ -13,6 +13,30 @@
     "language": "en",
     "items": [
         {
+            "id": "https://hsnlabs.ai/blog/post/openai-skydive-end-of-busywork/",
+            "url": "https://hsnlabs.ai/blog/post/openai-skydive-end-of-busywork/",
+            "title": "OpenAI Launches Skydive and Ends Screen Busywork",
+            "content_html": "OpenAI Skydive trades slow screenshot loops for continuous desktop video, hits 26x speed, and splits corporate back-office roles between compression and leverage.",
+            "image": "https://hsnlabs.ai/blog/assets/images/posts/openai-skydive-end-of-busywork/cover.webp",
+            "date_modified": "2026-12-21T00:00:00+00:00",
+            "date_published": "2026-12-21T00:00:00+00:00",
+            "authors": [
+                {
+                    "name": "Hugo S. Nascimento"
+                }
+            ],
+            "tags": [
+                "Future of Work",
+                "agentic-ai",
+                "ai-governance",
+                "bpo",
+                "computer-use",
+                "enterprise-ai",
+                "future-of-work",
+                "openai-skydive"
+            ]
+        },
+        {
             "id": "https://hsnlabs.ai/blog/post/meta-muse-brazil-lgpd-cade-case-study/",
             "url": "https://hsnlabs.ai/blog/post/meta-muse-brazil-lgpd-cade-case-study/",
             "title": "Meta Muse in Brazil: Privacy Gaps and Guardrail Bypasses",
@@ -433,30 +457,6 @@
                 "langgraph",
                 "production",
                 "rag"
-            ]
-        },
-        {
-            "id": "https://hsnlabs.ai/blog/post/what-are-ai-agents-enterprise-production/",
-            "url": "https://hsnlabs.ai/blog/post/what-are-ai-agents-enterprise-production/",
-            "title": "What Are AI Agents in Enterprise Production Beyond Chatbots",
-            "content_html": "Why an AI agent is defined by LLM-owned control flow, the six autonomy levels from chains to state machines, and what LangSmith observability requires in production.",
-            "image": "https://hsnlabs.ai/blog/assets/images/posts/what-are-ai-agents-enterprise-production/cover.webp",
-            "date_modified": "2026-11-12T00:00:00+00:00",
-            "date_published": "2026-11-12T00:00:00+00:00",
-            "authors": [
-                {
-                    "name": "Hugo S. Nascimento"
-                }
-            ],
-            "tags": [
-                "Agentic AI",
-                "ai-agents",
-                "architecture",
-                "deep-agents",
-                "enterprise",
-                "langchain",
-                "langgraph",
-                "langsmith"
             ]
         }
     ]
