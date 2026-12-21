@@ -57,6 +57,31 @@
       ]
     },
     {
+      "id": "https://hsnlabs.ai/blog/pt/post/oito-agentes-por-pessoa-dez-semanas-de-revisao/",
+      "url": "https://hsnlabs.ai/blog/pt/post/oito-agentes-por-pessoa-dez-semanas-de-revisao/",
+      "title": "8 agentes por pessoa e 10 semanas de revisão",
+      "summary": "Anthropic opera 43.000 agentes para 5.300 pessoas, enfrenta fila de 10 semanas de revisão humana e mostra por que só governança fora do modelo funciona.",
+      "image": "https://hsnlabs.ai/blog/assets/images/posts/eight-agents-per-employee-ten-weeks-to-audit-one/cover-pt.webp",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "language": "pt-BR",
+      "tags": [
+        "Agentic AI",
+        "agentic-ai",
+        "multi-agent-systems",
+        "agent-harness",
+        "ai-governance",
+        "anthropic",
+        "code-review",
+        "enterprise-ai"
+      ],
+      "authors": [
+        {
+          "name": "Hugo S. Nascimento",
+          "url": "https://hsnlabs.ai"
+        }
+      ]
+    },
+    {
       "id": "https://hsnlabs.ai/blog/pt/post/caso-meta-muse-brasil-lgpd-cade-agentes-ia/",
       "url": "https://hsnlabs.ai/blog/pt/post/caso-meta-muse-brasil-lgpd-cade-agentes-ia/",
       "title": "Caso da Meta Muse no Brasil: dribles e vácuo da LGPD",

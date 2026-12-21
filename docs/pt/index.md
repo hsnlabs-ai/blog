@@ -42,6 +42,18 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
+  <article class="blog-row blog-post-item" data-page="1" data-category="Agentic AI" data-tags="agentic-ai,multi-agent-systems,agent-harness,ai-governance,anthropic,code-review,enterprise-ai">
+    <a class="blog-row-card-link" href="/blog/pt/post/oito-agentes-por-pessoa-dez-semanas-de-revisao/">
+      <div class="blog-row-thumb">
+        <img src="../assets/images/posts/eight-agents-per-employee-ten-weeks-to-audit-one/cover-pt.webp" alt="8 agentes por pessoa e 10 semanas de revisão" loading="lazy">
+      </div>
+      <div class="blog-row-body">
+        <h2 class="blog-row-title">8 agentes por pessoa e 10 semanas de revisão</h2>
+        <p class="blog-row-meta">2026-12-20 &bull; Agentic AI</p>
+        <p class="blog-row-description">Anthropic opera 43.000 agentes para 5.300 pessoas, enfrenta fila de 10 semanas de revisão humana e mostra por que só governança fora do modelo funciona.</p>
+      </div>
+    </a>
+  </article>
   <article class="blog-row blog-post-item" data-page="1" data-category="Why Agents Fail" data-tags="why-agents-fail,case-studies,lgpd,governance,shadow-ai">
     <a class="blog-row-card-link" href="/blog/pt/post/caso-meta-muse-brasil-lgpd-cade-agentes-ia/">
       <div class="blog-row-thumb">
@@ -126,7 +138,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="1" data-category="Agentic AI" data-tags="always-on-agents,event-driven,architecture,production,guardrails">
+  <article class="blog-row blog-post-item" data-page="2" data-category="Agentic AI" data-tags="always-on-agents,event-driven,architecture,production,guardrails" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/agentes-always-on-arquitetura-orientada-eventos/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/always-on-agents-event-driven-architecture/cover.webp" alt="Arquitetura Agêntica Always-On: Agentes 24h Sem Desperdício de Tokens" loading="lazy">
@@ -246,7 +258,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="2" data-category="Why Agents Fail" data-tags="loop-engineering,langgraph,langsmith,guardrails,production" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="3" data-category="Why Agents Fail" data-tags="loop-engineering,langgraph,langsmith,guardrails,production" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/loop-engineering-controle-custos-agentes/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/loop-engineering-controlling-agent-costs/cover.webp" alt="Loop Engineering: como controlar agentes de IA sem estourar custos" loading="lazy">
@@ -366,7 +378,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="3" data-category="Future of Work" data-tags="crm,model-context-protocol,saas,bpo,arquitetura" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="4" data-category="Future of Work" data-tags="crm,model-context-protocol,saas,bpo,arquitetura" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/comprar-ou-construir-crm-vendas-b2b/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/buy-versus-build-b2b-enterprise-crm/cover.webp" alt="CRM de Vendas B2B: Comprar Salesforce, Adaptar Twenty ou Construir com Agentes" loading="lazy">
@@ -486,7 +498,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="4" data-category="Future of Work" data-tags="philosophy,future-of-work,society" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="5" data-category="Future of Work" data-tags="philosophy,future-of-work,society" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/kafka-metamorfose-ia-futuro-do-trabalho/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/kafka-metamorfose-ia-futuro-do-trabalho/cover.webp" alt="De 1915 a Era da IA: Kafka, Utilitarismo e o Valor de Quem Trabalha" loading="lazy">
@@ -606,7 +618,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="5" data-category="Why Agents Fail" data-tags="case-studies,poc,ai-failures" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="6" data-category="Why Agents Fail" data-tags="case-studies,poc,ai-failures" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/cemiterio-de-pocs/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/the-poc-graveyard/cover.webp" alt="Por Que Agentes Falham: O Cemitério de PoCs" loading="lazy">
@@ -726,7 +738,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="6" data-category="Future of Work" data-tags="case-studies,hsnlabs,manifesto" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="7" data-category="Future of Work" data-tags="case-studies,hsnlabs,manifesto" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/manifesto/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/manifesto/cover.webp" alt="Por Que Criei a hsnlabs" loading="lazy">
@@ -738,9 +750,9 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <div id="blog-pagination" class="blog-pagination" data-total-pages="6" data-page-size="10">
+  <div id="blog-pagination" class="blog-pagination" data-total-pages="7" data-page-size="10">
     <div class="pagination-info">
-      <span id="pagination-status">Mostrando 1–10 de 60 posts</span>
+      <span id="pagination-status">Mostrando 1–10 de 61 posts</span>
     </div>
     <nav class="pagination-controls" aria-label="Paginação do Blog">
       <button class="pagination-btn pagination-nav" id="pagination-prev" disabled aria-label="Página anterior">
@@ -754,6 +766,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
         <button class="pagination-btn pagination-num " data-target-page="4" aria-label="Página 4">4</button>
         <button class="pagination-btn pagination-num " data-target-page="5" aria-label="Página 5">5</button>
         <button class="pagination-btn pagination-num " data-target-page="6" aria-label="Página 6">6</button>
+        <button class="pagination-btn pagination-num " data-target-page="7" aria-label="Página 7">7</button>
       </div>
       <button class="pagination-btn pagination-nav" id="pagination-next" aria-label="Próxima página">
         <span>Próxima</span>

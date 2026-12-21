@@ -61,6 +61,30 @@
             ]
         },
         {
+            "id": "https://hsnlabs.ai/blog/post/eight-agents-per-employee-ten-weeks-to-audit-one/",
+            "url": "https://hsnlabs.ai/blog/post/eight-agents-per-employee-ten-weeks-to-audit-one/",
+            "title": "Eight Agents per Employee: Ten Weeks to Audit One",
+            "content_html": "Anthropic runs 43,000 agents for 5,300 employees, hitting a 10-week review bottleneck and 61,435 daily permission requests where only external rules work.",
+            "image": "https://hsnlabs.ai/blog/assets/images/posts/eight-agents-per-employee-ten-weeks-to-audit-one/cover.webp",
+            "date_modified": "2026-12-20T00:00:00+00:00",
+            "date_published": "2026-12-20T00:00:00+00:00",
+            "authors": [
+                {
+                    "name": "Hugo S. Nascimento"
+                }
+            ],
+            "tags": [
+                "Agentic AI",
+                "agent-harness",
+                "agentic-ai",
+                "ai-governance",
+                "anthropic",
+                "code-review",
+                "enterprise-ai",
+                "multi-agent-systems"
+            ]
+        },
+        {
             "id": "https://hsnlabs.ai/blog/post/meta-muse-brazil-lgpd-cade-case-study/",
             "url": "https://hsnlabs.ai/blog/post/meta-muse-brazil-lgpd-cade-case-study/",
             "title": "Meta Muse in Brazil: Privacy Gaps and Guardrail Bypasses",
@@ -436,28 +460,6 @@
                 "evaluation",
                 "langsmith",
                 "observability",
-                "production"
-            ]
-        },
-        {
-            "id": "https://hsnlabs.ai/blog/post/loop-engineering-controlling-agent-costs/",
-            "url": "https://hsnlabs.ai/blog/post/loop-engineering-controlling-agent-costs/",
-            "title": "Loop Engineering: Controlling Production AI Agents Without Runaway Costs",
-            "content_html": "How to stack the four loops of loop engineering with LangGraph and LangSmith to prevent runaway token burn, verify outputs, and compound reliability in production.",
-            "image": "https://hsnlabs.ai/blog/assets/images/posts/loop-engineering-controlling-agent-costs/cover.webp",
-            "date_modified": "2026-11-14T00:00:00+00:00",
-            "date_published": "2026-11-14T00:00:00+00:00",
-            "authors": [
-                {
-                    "name": "Hugo S. Nascimento"
-                }
-            ],
-            "tags": [
-                "Why Agents Fail",
-                "guardrails",
-                "langgraph",
-                "langsmith",
-                "loop-engineering",
                 "production"
             ]
         }

@@ -764,6 +764,17 @@
       "target_keyword_pt": "skydive freefall cua-driver arquitetura agentes desktop",
       "en_path": "/blog/post/openai-skydive-vs-freefall-vs-cua-driver/",
       "pt_path": "/blog/pt/post/skydive-vs-freefall-vs-cua-driver-arquitetura-agentes/"
+    },
+    {
+      "slug_en": "eight-agents-per-employee-ten-weeks-to-audit-one",
+      "slug_pt": "oito-agentes-por-pessoa-dez-semanas-de-revisao",
+      "title_en": "Eight Agents per Employee: Ten Weeks to Audit One",
+      "title_pt": "8 agentes por pessoa e 10 semanas de revisão",
+      "category_en": "Agentic AI",
+      "category_pt": "Agentic AI",
+      "target_keyword_pt": "anthropic 8 agentes por pessoa 10 semanas revisao governanca",
+      "en_path": "/blog/post/eight-agents-per-employee-ten-weeks-to-audit-one/",
+      "pt_path": "/blog/pt/post/oito-agentes-por-pessoa-dez-semanas-de-revisao/"
     }
   ]
 }
