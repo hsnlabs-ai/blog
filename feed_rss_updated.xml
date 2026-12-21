@@ -13,8 +13,8 @@
     <language>en</language>
 
     
-    <pubDate>Mon, 21 Dec 2026 12:05:05 -0000</pubDate>
-    <lastBuildDate>Mon, 21 Dec 2026 12:05:05 -0000</lastBuildDate>
+    <pubDate>Mon, 21 Dec 2026 12:14:38 -0000</pubDate>
+    <lastBuildDate>Mon, 21 Dec 2026 12:14:38 -0000</lastBuildDate>
     <ttl>1440</ttl>
 
     
@@ -106,6 +106,45 @@
       <guid isPermaLink="true">https://hsnlabs.ai/blog/post/openai-skydive-vs-freefall-vs-cua-driver/</guid>
       
       <enclosure url="https://hsnlabs.ai/blog/assets/images/posts/openai-skydive-vs-freefall-vs-cua-driver/cover.webp" type="image/webp" length="0" />
+      
+    </item>
+    
+    <item>
+      <title>Eight Agents per Employee: Ten Weeks to Audit One</title>
+      
+      
+        
+      <dc:creator>Hugo S. Nascimento</dc:creator>
+        
+      
+      
+      
+        
+      <category>Agentic AI</category>
+        
+      <category>agent-harness</category>
+        
+      <category>agentic-ai</category>
+        
+      <category>ai-governance</category>
+        
+      <category>anthropic</category>
+        
+      <category>code-review</category>
+        
+      <category>enterprise-ai</category>
+        
+      <category>multi-agent-systems</category>
+        
+      
+      <description>Anthropic runs 43,000 agents for 5,300 employees, hitting a 10-week review bottleneck and 61,435 daily permission requests where only external rules work.</description>
+      <link>https://hsnlabs.ai/blog/post/eight-agents-per-employee-ten-weeks-to-audit-one/</link>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <source url="https://hsnlabs.ai/blog/feed_rss_updated.xml">Hugo Nascimento · Enterprise Agent Architecture</source>
+      
+      <guid isPermaLink="true">https://hsnlabs.ai/blog/post/eight-agents-per-employee-ten-weeks-to-audit-one/</guid>
+      
+      <enclosure url="https://hsnlabs.ai/blog/assets/images/posts/eight-agents-per-employee-ten-weeks-to-audit-one/cover.webp" type="image/webp" length="0" />
       
     </item>
     
@@ -711,41 +750,6 @@
       <guid isPermaLink="true">https://hsnlabs.ai/blog/post/langsmith-evals-production-agents/</guid>
       
       <enclosure url="https://hsnlabs.ai/blog/assets/images/posts/langsmith-evals-production-agents/cover.webp" type="image/webp" length="0" />
-      
-    </item>
-    
-    <item>
-      <title>Loop Engineering: Controlling Production AI Agents Without Runaway Costs</title>
-      
-      
-        
-      <dc:creator>Hugo S. Nascimento</dc:creator>
-        
-      
-      
-      
-        
-      <category>Why Agents Fail</category>
-        
-      <category>guardrails</category>
-        
-      <category>langgraph</category>
-        
-      <category>langsmith</category>
-        
-      <category>loop-engineering</category>
-        
-      <category>production</category>
-        
-      
-      <description>How to stack the four loops of loop engineering with LangGraph and LangSmith to prevent runaway token burn, verify outputs, and compound reliability in production.</description>
-      <link>https://hsnlabs.ai/blog/post/loop-engineering-controlling-agent-costs/</link>
-      <pubDate>Sat, 14 Nov 2026 00:00:00 +0000</pubDate>
-      <source url="https://hsnlabs.ai/blog/feed_rss_updated.xml">Hugo Nascimento · Enterprise Agent Architecture</source>
-      
-      <guid isPermaLink="true">https://hsnlabs.ai/blog/post/loop-engineering-controlling-agent-costs/</guid>
-      
-      <enclosure url="https://hsnlabs.ai/blog/assets/images/posts/loop-engineering-controlling-agent-costs/cover.webp" type="image/webp" length="0" />
       
     </item>
     
