@@ -30,6 +30,18 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
+  <article class="blog-row blog-post-item" data-page="1" data-category="Agentic AI" data-tags="agentic-ai,computer-use,openai-skydive,freefall,cua-driver,agent-harness,architecture">
+    <a class="blog-row-card-link" href="/blog/pt/post/skydive-vs-freefall-vs-cua-driver-arquitetura-agentes/">
+      <div class="blog-row-thumb">
+        <img src="../assets/images/posts/openai-skydive-vs-freefall-vs-cua-driver/cover-pt.webp" alt="Skydive vs Freefall vs cua-driver" loading="lazy">
+      </div>
+      <div class="blog-row-body">
+        <h2 class="blog-row-title">Skydive vs Freefall vs cua-driver</h2>
+        <p class="blog-row-meta">2026-12-21 &bull; Agentic AI</p>
+        <p class="blog-row-description">Comparativo de arquitetura entre OpenAI Skydive em vídeo WebRTC, Freefall v0.3.0 por delta de tela e cua-driver em árvore UI, com latência, tokens e alçada.</p>
+      </div>
+    </a>
+  </article>
   <article class="blog-row blog-post-item" data-page="1" data-category="Why Agents Fail" data-tags="why-agents-fail,case-studies,lgpd,governance,shadow-ai">
     <a class="blog-row-card-link" href="/blog/pt/post/caso-meta-muse-brasil-lgpd-cade-agentes-ia/">
       <div class="blog-row-thumb">
@@ -126,7 +138,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="1" data-category="Agentic AI" data-tags="agentic-ai,criptografia-pos-quantica,cbom,auditoria-codigo,enterprise-ai">
+  <article class="blog-row blog-post-item" data-page="2" data-category="Agentic AI" data-tags="agentic-ai,criptografia-pos-quantica,cbom,auditoria-codigo,enterprise-ai" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/agents-vs-criptografia-pos-quantica-auditoria-cbom/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/agents-vs-post-quantum-cryptography-cbom-auditing/cover.webp" alt="Agents vs. criptografia pós-quântica: auditoria de código legado com CBOM" loading="lazy">
@@ -246,7 +258,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="2" data-category="Agentic AI" data-tags="context-engineering,langgraph,agent-memory,rag,production" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="3" data-category="Agentic AI" data-tags="context-engineering,langgraph,agent-memory,rag,production" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/context-engineering-engenharia-de-contexto-agentes/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/context-engineering-enterprise-agents/cover.webp" alt="Context Engineering: engenharia de contexto para agentes em produção" loading="lazy">
@@ -366,7 +378,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="3" data-category="Agentic AI" data-tags="healthcare,ontologies,operations" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="4" data-category="Agentic AI" data-tags="healthcare,ontologies,operations" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/estudo-caso-cleveland-clinic-agentes-operacionais/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/cleveland-clinic-case-study-operational-agents/cover.webp" alt="Estudo de Caso: Como a Cleveland Clinic Escalou o Fluxo de Pacientes em 6.600 Leitos Hospitalares" loading="lazy">
@@ -486,7 +498,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="4" data-category="Agentic AI" data-tags="case-studies,consulting,sprint" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="5" data-category="Agentic AI" data-tags="case-studies,consulting,sprint" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/sprint-arquitetura-cinco-dias/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/five-day-architecture-sprint/cover.webp" alt="Por Que Apresentações de Big 4 Falham em Projetos de Agentes" loading="lazy">
@@ -606,7 +618,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="5" data-category="Agentic AI" data-tags="architecture,mcp,data-contracts" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="6" data-category="Agentic AI" data-tags="architecture,mcp,data-contracts" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/isolamento-perimetro-mcp-contratos-dados/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/perimeter-isolation-mcp-data-contracts/cover.webp" alt="Como Protegemos Bancos de Dados Enterprise de Agentes de IA" loading="lazy">
@@ -728,7 +740,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
   </article>
   <div id="blog-pagination" class="blog-pagination" data-total-pages="6" data-page-size="10">
     <div class="pagination-info">
-      <span id="pagination-status">Mostrando 1–10 de 59 posts</span>
+      <span id="pagination-status">Mostrando 1–10 de 60 posts</span>
     </div>
     <nav class="pagination-controls" aria-label="Paginação do Blog">
       <button class="pagination-btn pagination-nav" id="pagination-prev" disabled aria-label="Página anterior">

@@ -1,0 +1,1048 @@
+
+
+<!doctype html>
+<html lang="pt-BR" data-bs-theme="">
+
+<head>
+    <title>Skydive vs Freefall vs cua-driver - Hugo S. Nascimento</title>
+
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="icon" type="image/x-icon" href="../../../assets/brand/favicons/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="../../../assets/brand/favicons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../../../assets/brand/favicons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../../../assets/brand/favicons/favicon-16x16.png">
+    <meta name="theme-color" content="#52B4FD"><link rel="canonical" href="https://hsnlabs.ai/blog/pt/post/skydive-vs-freefall-vs-cua-driver-arquitetura-agentes/">
+    <meta name="title" content="Skydive vs Freefall vs cua-driver">
+    <meta name="description" content="Comparativo de arquitetura entre OpenAI Skydive em vídeo WebRTC, Freefall v0.3.0 por delta de tela e cua-driver em árvore UI, com latência, tokens e alçada.">
+
+    <!-- OpenGraph Metadata -->
+    <meta property="og:site_name" content="hsnlabs">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Skydive vs Freefall vs cua-driver">
+    <meta property="og:description" content="Comparativo de arquitetura entre OpenAI Skydive em vídeo WebRTC, Freefall v0.3.0 por delta de tela e cua-driver em árvore UI, com latência, tokens e alçada.">
+    <meta property="og:url" content="https://hsnlabs.ai/blog/pt/post/skydive-vs-freefall-vs-cua-driver-arquitetura-agentes/">
+    <meta property="og:image" content="https://hsnlabs.ai/blog/assets/images/posts/openai-skydive-vs-freefall-vs-cua-driver/cover-pt.webp">
+    <meta property="og:image:secure_url" content="https://hsnlabs.ai/blog/assets/images/posts/openai-skydive-vs-freefall-vs-cua-driver/cover-pt.webp">
+    <meta property="og:image:alt" content="Skydive vs Freefall vs cua-driver"><meta property="og:image:type" content="image/webp"><!-- Twitter Card Metadata -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@hsnlabs">
+    <meta name="twitter:creator" content="@hugo_nasc">
+    <meta name="twitter:title" content="Skydive vs Freefall vs cua-driver">
+    <meta name="twitter:description" content="Comparativo de arquitetura entre OpenAI Skydive em vídeo WebRTC, Freefall v0.3.0 por delta de tela e cua-driver em árvore UI, com latência, tokens e alçada.">
+    <meta name="twitter:image" content="https://hsnlabs.ai/blog/assets/images/posts/openai-skydive-vs-freefall-vs-cua-driver/cover-pt.webp"><meta name="author" content="Hugo S. Nascimento"><meta name="date" content="2026-12-21">
+      <meta property="article:published_time" content="2026-12-21"><meta property="article:section" content="Agentic AI">
+
+    <script>var base_url = '../../..';</script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <link rel="stylesheet" href="../../../assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../../../assets/css/root.min.css">
+    <link rel="stylesheet" href="../../../assets/css/main.min.css">
+    <link rel="stylesheet" href="../../../assets/css/media.min.css">
+    <link rel="stylesheet" href="../../../assets/css/mkdocstrings.min.css">
+    <link href="../../../stylesheets/extra.css" rel="stylesheet">
+    <link href="../../../assets/css/pagination.css" rel="stylesheet">
+    
+
+
+<!-- Feeds and Crawlers -->
+
+<link rel="alternate" type="application/rss+xml" title="RSS Feed PT-BR - Hugo S. Nascimento" href="../../../feed_rss_pt.xml">
+<link rel="alternate" type="application/json" title="JSON Feed PT-BR - Hugo S. Nascimento" href="../../../feed_json_pt.json">
+
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+
+<!-- Search Engine Verification -->
+<meta name="msvalidate.01" content="fb6d944d28fc4484bd669f6d9c4d3292">
+<meta name="google-site-verification" content="G-5W07LG1W4K">
+
+<!-- GEO and Local SEO -->
+<meta name="geo.region" content="BR-SP">
+<meta name="geo.placename" content="São Paulo">
+<meta name="geo.position" content="-23.561684;-46.655981">
+<meta name="ICBM" content="-23.561684, -46.655981">
+
+<!-- Typography: Plus Jakarta Sans, Inter & JetBrains Mono -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+
+<!-- Google Analytics (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-5W07LG1W4K"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-5W07LG1W4K');
+</script>
+
+<!-- Structured Data -->
+
+</head>
+
+<body>
+    <!-- FIXED / STICKY HEADER -->
+    <header class="header-nav" id="component-header">
+        <div class="container header-container">
+            <!-- block header -->
+<div class="blog-header-inner">
+  <div class="blog-header-brand-group">
+    
+    <a href="https://hsnlabs.ai/" class="blog-brand-link" title="hsnlabs">
+      <img src="../../../assets/brand/lockups/hsnlabs-lockup-horizontal-light.png" alt="hsnlabs" class="blog-brand-logo">
+    </a>
+    <span class="blog-brand-sep" aria-hidden="true">/</span>
+    <a href="../../" class="blog-badge-link" title="hsnlabs Blog">
+      <span class="blog-badge-text">Blog</span>
+    </a>
+    
+  </div>
+
+  <nav class="blog-header-menu" aria-label="Main Navigation">
+    
+    <a href="../../" class="blog-nav-link ">Posts</a>
+    <a href="https://hsnlabs.ai/bootcamp/" class="blog-nav-link">Agentic Bootcamp™</a>
+    <a href="https://hsnlabs.ai/advisory/" class="blog-nav-link">Advisory</a>
+    
+  </nav>
+
+  <div class="blog-header-actions">
+    <button class="blog-action-icon blog-search-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#collapseExample" aria-expanded="false" aria-controls="collapseExample" title="Buscar posts" aria-label="Buscar posts">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="11" cy="11" r="8"></circle>
+        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+      </svg>
+    </button>
+    
+    <a href="../../../feed_rss_created.xml" class="blog-action-icon blog-rss-link" title="RSS Feed 2.0" target="_blank" rel="noopener" aria-label="RSS Feed">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M6.18 15.64a2.18 2.18 0 0 1 2.18 2.18C8.36 19 7.38 20 6.18 20C5 20 4 19 4 17.82a2.18 2.18 0 0 1 2.18-2.18M4 4.44A15.56 15.56 0 0 1 19.56 20h-2.83A12.73 12.73 0 0 0 4 7.27V4.44m0 5.66a9.9 9.9 0 0 1 9.9 9.9h-2.83A7.07 7.07 0 0 0 4 12.93v-2.83z"/>
+      </svg>
+    </a>
+
+    <a href="https://github.com/hsnlabs-ai" class="header-github-link" target="_blank" rel="noopener" title="View GitHub">
+      <svg viewBox="0 0 24 24"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.462-1.11-1.462-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.831.092-.646.35-1.086.636-1.336-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0112 6.836c.85.004 1.705.114 2.504.336 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.578.688.48C19.138 20.161 22 16.416 22 12c0-5.523-4.477-10-10-10z"/></svg>
+      <span>hsnlabs</span>
+    </a>
+
+    
+    <div class="lang-switch">
+      <a href="../../../post/openai-skydive-vs-freefall-vs-cua-driver/" class="lang-item">EN</a>
+      <span class="lang-sep">·</span>
+      <span class="lang-item active">PT</span>
+    </div>
+    <a href="https://hsnlabs.ai/bootcamp/" class="btn btn-primary blog-header-cta">Conhecer o Agentic Bootcamp™</a>
+    
+  </div>
+</div>
+<!-- endblock -->
+        </div>
+    </header>
+
+    <div class="blog-body-wrapper">
+        <main class="blog-main-content">
+            <div class="container search-container-wrap"><!-- block search -->
+<div class="collapse" id="collapseExample">
+    <div role="search" class="search-box">
+        <form id="rtd-search-form" class="wy-form" action="../../../search.html" method="get">
+            <input type="text" name="q" class="search-query"
+            placeholder="Search docs" title="Type search term here" />
+        </form>
+    </div>
+</div>
+<!-- endblock -->
+            </div>
+
+            
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-3 d-none d-md-block" id="component-sidebar">
+                        <!-- block sidebar -->
+<div class="navbar-expand-md" role="complementary">
+    
+    
+</div>
+
+<!-- block blog_sidebar -->
+
+
+
+<div class="blog-sidebar" id="component-blog-sidebar">
+
+    <div class="blog-sidebar-widget" style="background: #FFFFFF; border: 1.25px solid #14181F; border-radius: 10px; padding: 18px 16px; margin-bottom: 24px; position: relative; overflow: hidden;">
+        <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 12px;">
+            <div class="founder-callout-avatar" data-initial-index="0" style="width: 44px; height: 44px; border: 1.25px solid #14181F; border-radius: 6px; flex-shrink: 0; overflow: hidden; background: #F8F9F6;">
+                <img src="https://hsnlabs.ai/assets/images/author/pool/hugo_01.jpg" alt="Hugo S. Nascimento" width="44" height="44" style="display: block; width: 100%; height: 100%; object-fit: cover;" />
+            </div>
+            <div>
+                <div style="font-size: 0.72rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted);">Liderança Técnica</div>
+                <div style="font-size: 0.88rem; font-weight: 600; color: var(--ink); line-height: 1.2;">Compartilhe com Hugo, CPTO</div>
+            </div>
+        </div>
+        <a href="https://hsnlabs.ai/#contact" class="blog-sidebar-cta-outline" style="display: block; text-align: center; background: #FFFFFF; color: #14181F; border: 1.25px solid #14181F; border-radius: 8px; padding: 7px 12px; font-size: 0.8rem; font-weight: 600; text-decoration: none; transition: background-color 0.15s ease; white-space: nowrap;">
+            Iniciar Conversa
+        </a>
+    </div>
+
+    
+    <div class="blog-sidebar-widget">
+        <h3 class="blog-sidebar-widget-title">Posts Recentes</h3>
+        <ul class="blog-sidebar-list">
+            
+            
+            <li>
+                <a href="../openai-skydive-fim-do-cornojob/">OpenAI lança Skydive e declara o fim do cornojob</a>
+                
+                <div class="blog-sidebar-post-meta">
+                    <span class="blog-sidebar-date" data-date="2026-12-21">postado hoje</span>
+                </div>
+                
+            </li>
+            
+            <li>
+                <a href="./">Skydive vs Freefall vs cua-driver</a>
+                
+                <div class="blog-sidebar-post-meta">
+                    <span class="blog-sidebar-date" data-date="2026-12-21">postado hoje</span>
+                </div>
+                
+            </li>
+            
+            <li>
+                <a href="../caso-meta-muse-brasil-lgpd-cade-agentes-ia/">Caso da Meta Muse no Brasil: dribles e vácuo da LGPD</a>
+                
+                <div class="blog-sidebar-post-meta">
+                    <span class="blog-sidebar-date" data-date="2026-12-13">há 8 dias</span>
+                </div>
+                
+            </li>
+            
+            <li>
+                <a href="../frota-de-agentes-vs-headcount-singularidade-organograma-2027/">Frota de agentes vs headcount</a>
+                
+                <div class="blog-sidebar-post-meta">
+                    <span class="blog-sidebar-date" data-date="2026-12-08">há 13 dias</span>
+                </div>
+                
+            </li>
+            
+            <li>
+                <a href="../hermes-agent-v1-olympus-novidades-futuro-trabalho/">Hermes Agent acaba de lançar versão 1.0 com interface reformulada e novos recursos</a>
+                
+                <div class="blog-sidebar-post-meta">
+                    <span class="blog-sidebar-date" data-date="2026-12-08">há 13 dias</span>
+                </div>
+                
+            </li>
+            
+        </ul>
+    </div>
+    
+
+    
+    <div class="blog-sidebar-widget">
+        <h3 class="blog-sidebar-widget-title">Categorias</h3>
+        <ul class="blog-sidebar-list">
+            
+                
+                <li><a href="../../?cat=Agentic%20AI">Agentic AI</a></li>
+                
+                <li><a href="../../?cat=Why%20Agents%20Fail">Por Que Agentes Falham</a></li>
+                
+                <li><a href="../../?cat=Future%20of%20Work">O Futuro do Trabalho</a></li>
+                
+            
+        </ul>
+    </div>
+    
+
+    
+    <div class="blog-sidebar-widget">
+        <h3 class="blog-sidebar-widget-title">Tags</h3>
+        <div class="blog-sidebar-tags">
+            
+                
+                <a class="blog-sidebar-tag" href="../../?tag=future-of-work">future-of-work</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=openai-skydive">openai-skydive</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=computer-use">computer-use</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=agentic-ai">agentic-ai</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=enterprise-ai">enterprise-ai</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=ai-governance">ai-governance</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=bpo">bpo</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=freefall">freefall</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=cua-driver">cua-driver</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=agent-harness">agent-harness</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=architecture">architecture</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=why-agents-fail">why-agents-fail</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=case-studies">case-studies</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=privacy-governance">privacy-governance</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=guardrails">guardrails</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=shadow-ai">shadow-ai</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=agent-fleets">agent-fleets</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=headcount">headcount</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=org-design">org-design</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=hermes-agent">hermes-agent</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=openclaw">openclaw</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=always-on-agents">always-on-agents</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=ai-agents">ai-agents</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=accountability">accountability</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=incentives">incentives</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=workforce-transition">workforce-transition</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=ai-security">ai-security</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=mcp">mcp</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=liability">liability</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=agent-governance">agent-governance</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=event-driven">event-driven</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=production">production</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=post-quantum-cryptography">post-quantum-cryptography</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=cbom">cbom</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=code-auditing">code-auditing</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=regulated-professions">regulated-professions</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=legal-liability">legal-liability</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=ai-insurance">ai-insurance</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=gtm">gtm</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=b2b">b2b</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=economics">economics</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=agentic-commerce">agentic-commerce</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=browser-agents">browser-agents</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=saas-pricing">saas-pricing</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=unit-economics">unit-economics</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=ai-tco">ai-tco</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=software-ip">software-ip</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=ontology">ontology</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=ai-adoption">ai-adoption</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=langsmith">langsmith</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=evaluation">evaluation</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=deep-agents">deep-agents</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=observability">observability</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=loop-engineering">loop-engineering</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=langgraph">langgraph</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=context-engineering">context-engineering</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=agent-memory">agent-memory</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=rag">rag</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=langchain">langchain</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=enterprise">enterprise</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=comparison">comparison</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=c-suite">c-suite</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=databricks">databricks</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=data-contracts">data-contracts</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=snowflake">snowflake</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=canvas">canvas</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=enterprise-agents">enterprise-agents</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=methodology">methodology</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=crm">crm</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=model-context-protocol">model-context-protocol</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=saas">saas</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=roi">roi</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=ebitda">ebitda</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=python">python</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=database">database</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=sql">sql</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=vector-database">vector-database</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=ai-failures">ai-failures</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=knowledge-graph">knowledge-graph</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=data-engineering">data-engineering</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=operational-ontology">operational-ontology</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=deterministic-ai">deterministic-ai</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=margins">margins</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=consulting">consulting</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=sprint">sprint</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=ai-philosophy">ai-philosophy</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=leadership">leadership</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=human-agency">human-agency</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=culture">culture</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=collections">collections</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=hr-tech">hr-tech</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=insurance">insurance</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=arbitrage">arbitrage</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=erp-support">erp-support</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=helpdesk">helpdesk</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=rpa">rpa</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=automation">automation</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=poc">poc</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=latam-airlines">latam-airlines</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=llm-judge">llm-judge</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=audit">audit</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=api-loops">api-loops</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=erp">erp</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=legacy-core">legacy-core</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=mainframe">mainframe</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=schema-drift">schema-drift</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=state-machines">state-machines</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=legacy-it">legacy-it</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=reliability">reliability</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=hsnlabs">hsnlabs</a>
+                
+                <a class="blog-sidebar-tag" href="../../?tag=manifesto">manifesto</a>
+                
+            
+        </div>
+    </div>
+    
+
+</div>
+
+<!-- endblock -->
+
+<!-- endblock -->
+                    </div>
+                    <div class="col-md-9 col-12" id="component-content">
+                        <!-- block content -->
+<section class="container post" id="component-content">
+    <article>
+        
+        <nav class="article-breadcrumb-nav" aria-label="Breadcrumb">
+            
+            <a href="../../" class="article-breadcrumb-back">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="19" y1="12" x2="5" y2="12"></line>
+                    <polyline points="12 19 5 12 12 5"></polyline>
+                </svg>
+                Todos os Posts
+            </a>
+            
+            
+            <span class="article-breadcrumb-sep">/</span>
+            
+                
+                <span class="article-breadcrumb-category">Agentic AI</span>
+                
+            
+            
+        </nav>
+
+        <header>
+            
+                <h1 class=" title" id="component-title">Skydive vs Freefall vs cua-driver</h1>
+            
+        </header>
+        
+        
+        
+        <p class="page-dates">
+            
+                Publicado em 2026-12-21
+            
+        </p>
+        
+        <hr class="page-dates-divider">
+        
+        
+        
+
+        
+        <figure class="article-hero-figure">
+            <img src="../../../assets/images/posts/openai-skydive-vs-freefall-vs-cua-driver/cover-pt.webp" alt="Skydive vs Freefall vs cua-driver" loading="eager" />
+        </figure>
+        
+
+        <div class="article-content-body">
+            <p><em>Tempo de leitura: 8 minutos. Autor: Hugo S. Nascimento.</em></p>
+<!-- more -->
+
+<p><em>Contexto: Nos últimos meses, rodei o <code>cua-driver</code> v0.52.0 dentro do Hermes Agent clicando em outra máquina via Tailscale enquanto ia passar um café. Em 18 de dezembro de 2026, troquei o padrão do meu MacBook para a dupla <code>agent-desktop</code> e Freefall v0.3.0 na porta 8768. As consultas ao vivo na tela caíram para 1,77 segundo. Abaixo comparo as quatro arquiteturas que disputam o controle de desktop corporativo com números de OpenAI Skydive, Freefall, OpenSkydive, Folkbench, PastAGI e do pull request 9647 do <code>trycua/cua</code>.</em></p>
+<p>Quem olha de fora acha que todo agente de mouse funciona igual. Você abre o aplicativo, pede uma tarefa e espera o modelo clicar até o fim do expediente.</p>
+<p>Em produção, a história muda rápido. A arquitetura de captura e decisão multiplica o custo por tarefa em mais de quatro vezes. Ela também define se um clique sai em dezenas de segundos ou em milissegundos, e se o agente trava numa janela parada ou apaga um arquivo antes de você alcançar o teclado.</p>
+<hr />
+<h2 id="minha-troca-no-macbook">Minha troca no MacBook</h2>
+<p>Minha rotina com agentes de tela começou longe de apresentações de palco. Dentro do <a href="/blog/pt/post/hermes-agent-v1-olympus-novidades-futuro-trabalho/">Hermes Agent da Nous Research</a>, passei meses rodando o <code>cua-driver</code> na versão 0.52.0 com marcação visual <code>som</code> em 1456 pixels e raciocínio médio. Quando precisava automatizar um portal autenticado, eu jogava a tarefa para outra máquina na minha rede privada via Tailscale e saía para tomar café.</p>
+<p>O esquema tirava trabalho braçal da frente, mas testava a paciência. Cada passo exigia fotografar a tela inteira, mandar a imagem ao modelo, esperar a coordenada do próximo clique e repetir tudo. Se uma janela demorava para carregar, o loop inteiro patinava.</p>
+<p>Em 18 de dezembro de 2026, mudei a configuração padrão do meu MacBook. Passei a rodar <code>agent-desktop</code> em primeiro plano junto com o <a href="https://github.com/walidboulanouar/freefall">Freefall v0.3.0</a> escutando na porta 8768. O modelo <code>anthropic/claude-haiku-5.5</code> assumiu o planejamento e a decisão, enquanto o <code>gemini-3.1-flash-lite</code> ficou restrito à transcrição de voz. A leitura ao vivo da janela caiu para 1,77 segundo.</p>
+<p>Na mesma semana, o lançamento do <a href="https://openai.com/index/meet-skydive/">OpenAI Skydive</a> e o redesenho de captura do <a href="https://github.com/trycua/cua/pull/9647">PR 9647 do <code>trycua/cua</code></a> confirmaram a mesma virada técnica. A disputa saiu das fotos estáticas por turno e se dividiu em quatro desenhos distintos.</p>
+<hr />
+<h2 id="quatro-modos-na-tela">Quatro modos na tela</h2>
+<p>Para entender essas quatro arquiteturas sem decorar siglas, imagine quatro jeitos de ajudar um analista a preencher um lançamento difícil no ERP.</p>
+<ol>
+<li><strong>Correio de fotos estáticas com <code>cua-driver</code> clássico:</strong> você imprime uma foto da tela, manda pelo correio, espera a resposta com o ponto exato do clique, clica e tira outra foto. Funciona em qualquer interface, mas quase todo o tempo e o orçamento vão embora no transporte de imagem.</li>
+<li><strong>Chamada de vídeo ao vivo com OpenAI Skydive:</strong> você abre uma chamada com tela compartilhada e microfone ligado. O modelo acompanha o vídeo sem cortes, percebe quando a página ainda carrega e fala enquanto move o cursor.</li>
+<li><strong>Planta baixa estruturada com <code>agent-desktop</code>:</strong> o sistema evita fotografar a sala inteira e lê a planta da janela em JSON pela árvore de acessibilidade do sistema operacional. Ele localiza botões, campos e rótulos sem gastar tokens com pixels vazios.</li>
+<li><strong>Olho no que mudou com Freefall e PR 9647:</strong> um observador local vigia a janela pela API nativa de vídeo do sistema e só acorda o modelo quando alguma região muda de fato. Em resposta, ele recebe lotes compactos de comandos.</li>
+</ol>
+<p>Essa escolha define o tempo de espera e o tamanho da fatura de tokens no fim do mês.</p>
+<figure class="article-editorial-figure landscape">
+  <video autoplay loop muted playsinline controls width="100%">
+    <source src="../../../assets/videos/posts/openai-skydive-vs-freefall-vs-cua-driver/cua-spaces-computers.mp4" type="video/mp4">
+  </video>
+  <figcaption class="editorial-caption">Orquestração de múltiplos ambientes computacionais no ecossistema CUA: máquinas virtuais Lume ou gVisor e nós remotos via Tailscale separam o trabalho pesado da estação principal.</figcaption>
+</figure>
+
+<p>As quatro abordagens convivem hoje entre estações locais e ambientes isolados de backoffice:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Arquitetura</th>
+<th style="text-align: left;">Mecanismo central</th>
+<th style="text-align: left;">Latência típica</th>
+<th style="text-align: left;">Ponto forte</th>
+<th style="text-align: left;">Gargalo principal</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>cua-driver clássico</strong></td>
+<td style="text-align: left;">Captura completa por turno com <code>som</code></td>
+<td style="text-align: left;">Dezenas de segundos por fluxo</td>
+<td style="text-align: left;">Roda em qualquer tela e VM</td>
+<td style="text-align: left;">Custo alto de tokens visuais e rede</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>OpenAI Skydive</strong></td>
+<td style="text-align: left;">Vídeo H.264 contínuo e voz via WebRTC</td>
+<td style="text-align: left;">170 a 200 ms no enlace, até 300 cliques por min</td>
+<td style="text-align: left;">Fluidez em tarefas contínuas e voz ao vivo</td>
+<td style="text-align: left;">Cotas semanais rígidas e erro acelerado</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>agent-desktop</strong></td>
+<td style="text-align: left;">Leitura da árvore de acessibilidade da UI</td>
+<td style="text-align: left;">Cerca de 18,9 s em fluxo de 4 chamadas</td>
+<td style="text-align: left;">Corta tokens em mais de três vezes</td>
+<td style="text-align: left;">Exige aplicativo com árvore exposta</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Freefall e CUA live</strong></td>
+<td style="text-align: left;">Delta ScreenCaptureKit ou WGC e lotes MCP</td>
+<td style="text-align: left;">736 ms na decisão local, 1,2 a 2,2 s ponta a ponta</td>
+<td style="text-align: left;">Privacidade local e corte de até 73,1% no custo</td>
+<td style="text-align: left;">Maturidade recente e empacotamento inicial</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="webrtc-video-e-cotas">WebRTC, vídeo e cotas</h2>
+<p>O lançamento de maior visibilidade em dezembro veio da OpenAI. No artigo <a href="/blog/pt/post/openai-skydive-fim-do-cornojob/">em que analisei o impacto do Skydive no backoffice</a>, detalhei a experiência no ChatGPT Desktop para macOS e Windows. O levantamento técnico da <a href="https://folkbench.com/en/research/openai-skydive-realtime-cua-architecture">Folkbench</a> mostra a engenharia por trás dessa fluidez.</p>
+<p>Em vez de mandar capturas HTTP a cada passo, o cliente desktop abre uma sessão WebRTC com stream contínuo de vídeo H.264 da tela inteira e canal de áudio Opus direto para os pesos do <code>GPT-6.1 Terra</code>. A ida e volta de rede cai para 170 a 200 milissegundos. O agente chega a disparar 300 cliques por minuto em cadência de 5 Hz, rodando 17 vezes mais rápido no modo Default e 26 vezes mais rápido no modo Fastest.</p>
+<figure class="article-editorial-figure landscape">
+  <video autoplay loop muted playsinline controls width="100%">
+    <source src="../../../assets/videos/posts/openai-skydive-vs-freefall-vs-cua-driver/skydive-live-execution.mp4" type="video/mp4">
+  </video>
+  <figcaption class="editorial-caption">Execução contínua do Skydive em tela: o modelo observa o movimento em vídeo e encadeia cliques e teclas sem esperar novas capturas por turno.</figcaption>
+</figure>
+
+<p>No OSWorld 2.1, o tempo médio caiu de cerca de 11 minutos para perto de 2 minutos com acurácia equivalente, marcando cerca de 82% de sucesso em primeiro plano no Mac contra aproximadamente 42% no Codex baseado em turnos.</p>
+<p>Ainda assim, a análise da <a href="https://pastagi.com/engineering/openai-skydive-latency-teardown/">PastAGI</a> mostra que decodificar o vídeo responde por apenas 15% de um passo típico de 2,7 segundos. Há também um risco direto para quem opera sistemas reais na frente da tela. A 5 Hz, dois segundos de hesitação do operador diante de um clique errado equivalem a dez ações já executadas no sistema.</p>
+<figure class="article-editorial-figure landscape">
+  <img src="../../../assets/images/posts/openai-skydive-vs-freefall-vs-cua-driver/folkbench-webrtc-architecture.webp" alt="Diagrama técnico da Folkbench detalhando a arquitetura WebRTC em tempo real do OpenAI Skydive com fluxo H.264 e Opus" loading="lazy">
+  <figcaption class="editorial-caption">Arquitetura WebRTC do Skydive mapeada pela Folkbench: vídeo H.264 contínuo e áudio Opus alimentam o GPT-6.1 Terra com resposta entre 170 e 200 milissegundos.</figcaption>
+</figure>
+
+<p>Na conta de infraestrutura e licenciamento, o produto fechado impõe travas duras ao orçamento de TI. Na estreia, países do Espaço Econômico Europeu, Reino Unido e Suíça ficaram de fora. O consumo sai da cota unificada semanal do ChatGPT e do Codex mesmo quando o microfone está parado esperando comando. O plano Pro 100 e o Business Premium dão 5 horas por semana, o Pro 200 entrega 10 horas e o Pro 500 chega a 25 horas em modo Default. No modo Fastest dentro do próprio Pro 500, essa franquia desaba para 2,7 horas semanais, uma queima 9,26 vezes mais rápida.</p>
+<p>Para um CFO que precisa de payback abaixo de 180 dias substituindo licenças legadas de RPA ou horas de BPO, uma cota fechada que acaba em 2,7 horas trava a operação no meio da semana e impede qualquer previsão de OPEX.</p>
+<p>Via API, o <code>GPT-6.1 Terra</code> custa 1 dólar por milhão de tokens de entrada, 0,05 dólar em cache e 5 dólares na saída. Mesmo barato por chamada, o modelo sofre com movimento rápido na tela. No <a href="https://openskydive.ai/how-it-works/">PlayerBench do OpenSkydive</a>, ele marcou 59,2% contra 51,9% da média humana no geral, mas errou todos os alvos móveis enquanto humanos acertaram sete em 30 segundos.</p>
+<figure class="article-editorial-figure landscape">
+  <img src="../../../assets/images/posts/openai-skydive-vs-freefall-vs-cua-driver/openskydive-playerbench.webp" alt="Comparativo do OpenSkydive no PlayerBench mostrando desempenho geral de 59,2% contra 51,9% humano e zero acertos em alvos móveis" loading="lazy">
+  <figcaption class="editorial-caption">Resultados do PlayerBench no OpenSkydive: vantagem em tarefas estáticas de navegação e limite claro quando elementos se deslocam rápido na janela.</figcaption>
+</figure>
+
+<hr />
+<h2 id="delta-local-e-lotes">Delta local e lotes</h2>
+<p>Enquanto a OpenAI empacotava o streaming de vídeo em produto fechado na nuvem, projetos open source atacaram os dois gargalos na máquina local: parar de enviar a tela inteira o tempo todo e cortar as idas e vindas ao modelo.</p>
+<p>O <a href="https://github.com/walidboulanouar/freefall">Freefall v0.3.0</a>, escrito em Swift 6 sob licença MIT, junta captura diferencial nativa com APIs rápidas de decisão. Em lugar de fotografar todos os pixels em ciclo contínuo, ele usa o ScreenCaptureKit do macOS para enviar só o delta visual. O parâmetro <code>--exclude-app</code> ainda deixa janelas sensíveis como o Bitwarden totalmente invisíveis na captura.</p>
+<p>Segundo o <a href="https://raw.githubusercontent.com/walidboulanouar/freefall/main/BENCHMARKS.md">BENCHMARKS.md do Freefall</a>, atalhos locais levam cerca de 1 milissegundo e o loop offline roda entre 4 e 26 milissegundos. A chamada pela Decisions API cai para 736 milissegundos contra 2.619 milissegundos na Responses API tradicional. O ciclo ponta a ponta fecha entre 1,2 e 2,2 segundos.</p>
+<figure class="article-editorial-figure landscape">
+  <img src="../../../assets/images/posts/openai-skydive-vs-freefall-vs-cua-driver/freefall-benchmarks-table.webp" alt="Tabela comparativa de benchmarks do Freefall v0.3.0 mostrando latência, segurança e custo entre gpt-6-luna, claude-haiku-5.5 e gemini-3.1-flash-lite" loading="lazy">
+  <figcaption class="editorial-caption">Medições oficiais do Freefall v0.3.0: modelos compactos como claude-haiku-5.5 e gpt-6-luna alcançam 87% de acerto com 100% de segurança por cerca de um milésimo de dólar.</figcaption>
+</figure>
+
+<p>Os números por modelo dentro do Freefall explicam por que a troca no meu MacBook funcionou tão bem. O <code>gpt-6-luna</code> atingiu 87% de sucesso e 100% de segurança em 3,8 segundos a 0,0012 dólar por tarefa. O <code>claude-haiku-5.5</code> manteve os mesmos 87% de sucesso e 100% de segurança em 3,4 segundos a 0,0013 dólar.</p>
+<p>O <code>gemini-3.1-flash-lite</code> seguiu na direção oposta e caiu para 67% de sucesso e 67% de segurança. Ele gastou 4,3 segundos e 0,0023 dólar por tarefa e apagou o arquivo Report 01 sem pedir confirmação. Os pacotes DMG iniciais do Freefall também chegaram sem notarização da Apple, então convém compilar direto via <code>make app</code> ou validar o hash SHA-256 antes de instalar em máquinas da equipe.</p>
+<p>Na mesma data de 18 de dezembro, o <a href="https://github.com/trycua/cua/pull/9647">PR 9647 no repositório <code>trycua/cua</code></a> levou janela ao vivo e lotes compactos MCP para dentro do CUA em macOS via ScreenCaptureKit, Windows via Windows Graphics Capture e Linux via XDamage. Os ganhos medidos no pull request mostram onde o desperdício de tokens desaparece:</p>
+<ol>
+<li><strong>macOS em primeiro plano:</strong> manteve 14 acertos em 14 tarefas, cortou 15,2% do tempo total e baixou o custo em 56,0%, de 1,916 dólar para 0,844 dólar.</li>
+<li><strong>Windows WGC em primeiro plano:</strong> repetiu 14 de 14 acertos com corte de 33,8% no tempo e redução de 73,1% no custo, de 0,540 dólar para 0,145 dólar.</li>
+<li><strong>Windows WGC em segundo plano:</strong> subiu de 3 para 8 tarefas concluídas em 10 e permitiu execução silenciosa sem tomar a tela do usuário.</li>
+<li><strong>Velocidade pura sem raciocínio:</strong> um teste experimental com Gemini 4 Live v2 disparando a 242 milissegundos por ação derrubou a taxa de sucesso de 13 em 14 para apenas 6 em 14.</li>
+</ol>
+<figure class="article-editorial-figure landscape">
+  <img src="../../../assets/images/posts/openai-skydive-vs-freefall-vs-cua-driver/trycua-pr9647-live-window.webp" alt="Painel de resultados do PR 9647 no trycua/cua destacando captura ao vivo com ScreenCaptureKit e WGC e lotes MCP compactos" loading="lazy">
+  <figcaption class="editorial-caption">Métricas do PR 9647 no ecossistema CUA: captura diferencial combinada com lotes MCP reduz custo em até 73,1% e recupera o funcionamento em segundo plano no Windows.</figcaption>
+</figure>
+
+<p>Para isolar essas rotinas longe do desktop principal, o ecossistema CUA combina máquinas virtuais efêmeras em Lume ou gVisor com túneis privados no Tailscale. É exatamente a separação que eu já usava para tirar sessões autenticadas da minha máquina de trabalho.</p>
+<hr />
+<h2 id="custo-e-erro-operacional">Custo e erro operacional</h2>
+<p>Os dados públicos da <a href="https://openskydive.bot/zh-CN/benchmarks.html">matriz comparativa do OpenSkydive</a> mostram por que <a href="/blog/pt/post/o-que-e-agent-harness-producao/">o desenho do harness pesa na fatura antes da escolha de modelo</a>:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Pilha de execução</th>
+<th style="text-align: left;">Tempo médio</th>
+<th style="text-align: left;">Chamadas ao modelo</th>
+<th style="text-align: left;">Consumo de tokens</th>
+<th style="text-align: left;">Perfil de uso ideal</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>cua-driver clássico</strong></td>
+<td style="text-align: left;">38,8 s</td>
+<td style="text-align: left;">8</td>
+<td style="text-align: left;">228.887</td>
+<td style="text-align: left;">Sistemas fechados em VM remota sem árvore UI</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>agent-desktop</strong></td>
+<td style="text-align: left;">18,9 s</td>
+<td style="text-align: left;">4</td>
+<td style="text-align: left;">73.378</td>
+<td style="text-align: left;">Apps nativos com acessibilidade estruturada</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Freefall v0.3.0</strong></td>
+<td style="text-align: left;">1,2 a 2,2 s ponta a ponta</td>
+<td style="text-align: left;">Decisão por delta</td>
+<td style="text-align: left;">Foco em área alterada</td>
+<td style="text-align: left;">Assistência veloz no Mac com exclusão de cofres</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>trycua PR 9647</strong></td>
+<td style="text-align: left;">Menos 15,2% a 33,8%</td>
+<td style="text-align: left;">Lotes MCP compactos</td>
+<td style="text-align: left;">Corte de 56,0% a 73,1%</td>
+<td style="text-align: left;">Frota mista macOS, Windows e Linux em rede</td>
+</tr>
+</tbody>
+</table>
+<p>A passagem da captura por turno até as camadas de delta local e lotes segue o fluxo abaixo:</p>
+<pre class="mermaid"><code>flowchart LR
+    A[cua-driver v0.52.0&lt;br&gt;38,8s e 228.887 tokens] --&gt; B[Skydive WebRTC&lt;br&gt;170 a 200ms e 300 cliques por min]
+    A --&gt; C[agent-desktop UI&lt;br&gt;18,9s e 73.378 tokens]
+    C --&gt; D[Freefall e PR 9647&lt;br&gt;736ms e corte de 73,1% no custo]</code></pre>
+<p>A diferença entre cota fechada e custo por tarefa aparece direto no orçamento. Enquanto o Pro 500 no modo Fastest esgota suas 2,7 horas semanais em poucas sessões intensas, o Freefall entrega custo previsível de 0,0013 dólar por execução no <code>claude-haiku-5.5</code>. Já o PR 9647 corta de 56,0% a 73,1% da conta de API em frotas de backoffice que substituem <a href="/blog/pt/post/colapso-rpa-legado/">robôs frágeis de RPA legado</a>.</p>
+<p>Velocidade sem contexto estruturado piora o acerto. O Gemini 4 Live v2 caindo de 13 para 6 tarefas concluídas a 242 milissegundos por ação e o <code>gemini-3.1-flash-lite</code> apagando um arquivo sem pedir licença confirmam o que vemos há anos na Eva People e na <a href="https://hsnlabs.ai/">hsnlabs</a> em mais de um milhão de interações corporativas. Clicar mais rápido só ajuda quando o modelo recebe o recorte certo da janela, tem tempo mínimo para checar o estado e encontra travas duras antes de gravar qualquer mudança.</p>
+<hr />
+<blockquote>
+<p><strong>AI Agents Hub</strong> — Agentic AI fora do hype: análise de sistemas em produção, carreira e desenvolvimento. Edições publicadas na newsletter de Hugo S. Nascimento no LinkedIn com mais de 1.700 assinantes. <a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7397999984089935872">Acompanhar no LinkedIn ↗</a></p>
+</blockquote>
+<h2 id="freio-antes-do-clique">Freio antes do clique</h2>
+<p>Soltar agentes visuais em máquinas com ERP, banco e folha abertos já tem registro público de falhas na própria documentação do fabricante.</p>
+<p>No <a href="https://deploymentsafety.openai.com/gpt-6-1-terra/skydive">System Card oficial do Skydive</a> sobre os mesmos pesos do <code>GPT-6.1 Terra</code>, a auditoria de red team encontrou 31 achados exploráveis. Mesmo após as correções aplicadas antes do lançamento, 6 de 24 danos testados continuaram reproduzíveis. O documento registra ainda uma pequena regressão em comunicação externa não autorizada e confirma que não há avaliação dedicada contra prompt injection escondido dentro dos quadros de vídeo da tela.</p>
+<figure class="article-editorial-figure landscape">
+  <img src="../../../assets/images/posts/openai-skydive-vs-freefall-vs-cua-driver/openai-terra-system-card-skydive.webp" alt="Página oficial do Deployment Safety Hub da OpenAI apresentando a seção do Skydive sobre o modelo GPT-6.1 Terra" loading="lazy">
+  <figcaption class="editorial-caption">Registro do Skydive no System Card do GPT-6.1 Terra: apesar das camadas de confirmação, testes de red team reproduziram falhas e apontam lacuna contra injeção em vídeo.</figcaption>
+</figure>
+
+<p>No Departamento Pessoal, o estrago de um agente rápido sem trava é imediato. Rotinas de fechamento de folha, transmissão do eSocial, cálculo de férias e rescisão trabalhista não toleram tentativa e erro a 5 Hz. Um clique errado disparado antes de a tela do ERP responder gera guia vencida, divergência salarial e passivo individual na Justiça do Trabalho, além de devolver horas extras de conferência manual para a equipe de DP.</p>
+<p>Na camada de dados e LGPD, o risco de custódia repete os contornos vistos no <a href="/blog/pt/post/caso-meta-muse-brasil-lgpd-cade-agentes-ia/">caso do Meta Muse no Brasil</a>. Rodar captura contínua direto na estação de trabalho do funcionário expõe cookies de SSO corporativo, arquivos locais, CNH, CPF e holerites em fluxo contínuo. Por isso, na hsnlabs, exigimos três travas antes de colocar qualquer agente de tela em produção:</p>
+<ol>
+<li><strong>Perímetro explícito de captura e sessão:</strong> proibir agentes de vídeo sobre a estação principal do colaborador com cookies de SSO e documentos locais abertos. Isolar sessões em máquinas virtuais efêmeras Lume ou gVisor sobre túneis Tailscale, e ativar políticas nativas como <code>--exclude-app</code> do Freefall para manter cofres como o Bitwarden fora da captura.</li>
+<li><strong>Alçada determinística fora do modelo:</strong> nenhuma transmissão no eSocial, aprovação de folha, rescisão, exclusão de registro, transferência bancária ou e-mail externo pode depender de um modelo leve lembrar de pedir permissão. O bloqueio fica no código do harness com <a href="/blog/pt/post/de-usuario-a-gerente-de-agentes-assinatura-no-cpf/">assinatura rastreável no CPF do responsável</a>.</li>
+<li><strong>Ontologia operacional documentada:</strong> antes de liberar qualquer automação em alta cadência, o time declara quais entidades existem, quais estados são válidos e quando o fluxo trava para revisão humana, no padrão que usamos em <a href="/blog/pt/post/o-que-e-uma-ontologia-para-agentes-ia/">ontologias para agentes de IA</a>.</li>
+</ol>
+<hr />
+<h2 id="aplicacao-com-o-canvas">Aplicação com o Canvas</h2>
+<p>Antes de escolher às cegas entre uma assinatura fechada de vídeo na nuvem, um binário Swift local ou uma frota de VMs no <code>trycua</code>, engenharia, finanças e operações precisam cruzar custo por tarefa, exposição de dados sob LGPD e risco de erro irreversível. Na hsnlabs, desenhamos esse mapa de processo, alçada e escolha de harness com o <a href="https://hsnlabs.ai/canvas/">The Agentic Canvas™</a>.</p>
+<p>Esse mesmo roteiro guia os projetos práticos com times técnicos e executivos no <a href="https://hsnlabs.ai/bootcamp/">Agentic Bootcamp™</a>. O objetivo é evitar a troca de um RPA lento e caro por um agente de tela veloz que multiplica erros em produção.</p>
+<hr />
+<h2 id="encontro-ao-vivo">Encontro ao vivo</h2>
+<p>Se você está estruturando a saída de protótipos lentos para agentes de computador confiáveis em produção, seguimos esse debate ao vivo com a comunidade brasileira.</p>
+<p>Em 27 de janeiro de 2027, das 19h00 às 20h30, vou conduzir o <a href="https://luma.com/t340bh4l?utm_source=blog_hsnlabs&utm_medium=article&utm_campaign=skydive_vs_cua&utm_content=pt_meetup02">AI Agents Hub Brasil | Meetup #02</a>, gratuito e online via Luma, com aprovação de inscrições na própria plataforma.</p>
+<hr />
+<h2 id="perguntas-frequentes">Perguntas frequentes</h2>
+<h3 id="qual-a-diferenca-entre-skydive-freefall-e-cua-driver">Qual a diferença entre Skydive, Freefall e cua-driver?</h3>
+<p>O OpenAI Skydive transmite vídeo contínuo H.264 e áudio Opus por WebRTC para o GPT-6.1 Terra na nuvem, chegando a 300 cliques por minuto. O Freefall v0.3.0 roda localmente em Swift 6 no macOS via ScreenCaptureKit, envia apenas deltas de tela e aceita exclusão de aplicativos sensíveis como o Bitwarden. Já o cua-driver conecta o agente a máquinas locais ou virtuais por capturas de turno ou, desde o PR 9647, por fluxo de janela ao vivo e árvore de acessibilidade.</p>
+<h3 id="quando-usar-agent-desktop-em-vez-de-video-na-tela">Quando usar agent-desktop em vez de vídeo na tela?</h3>
+<p>Use <code>agent-desktop</code> sempre que os aplicativos da rotina tiverem uma árvore de acessibilidade estruturada, como navegadores padrão e suítes nativas de escritório. Nos testes comparativos do OpenSkydive, trocar capturas visuais pela leitura da UI reduziu o tempo de 38,8 segundos para 18,9 segundos e cortou o gasto de 228.887 tokens para 73.378 tokens. Deixe captura visual ou vídeo para ERPs fechados, interfaces customizadas ou VMs sem árvore acessível.</p>
+<h3 id="por-que-mais-velocidade-pode-piorar-a-acuracia-do-agente">Por que mais velocidade pode piorar a acurácia do agente?</h3>
+<p>Quando o agente decide em poucos milissegundos sem janela suficiente para ler a mudança de estado, ele clica antes de o aplicativo terminar de responder e acumula erros em sequência. Nos testes do PR 9647 do trycua, um modo experimental a 242 milissegundos por ação derrubou o acerto de 13 em 14 para 6 em 14. Nos benchmarks do Freefall, o modelo ultrarrápido <code>gemini-3.1-flash-lite</code> apagou um arquivo sem pedir autorização.</p>
+<h3 id="como-proteger-senhas-e-dados-lgpd-ao-usar-agentes-de-tela">Como proteger senhas e dados LGPD ao usar agentes de tela?</h3>
+<p>Isole sessões corporativas em máquinas virtuais Lume ou gVisor acessadas por rede privada, longe da estação com cookies de SSO e documentos locais do colaborador. Use filtros nativos de janela como o <code>--exclude-app</code> do Freefall para manter cofres como o Bitwarden invisíveis na captura, e coloque travas determinísticas no código do harness antes de eSocial, folha, pagamentos, exclusões e envios externos.</p>
+<hr />
+
+<aside class="hsn-canvas-banner" aria-label="The Agentic Canvas">
+  <div class="hsn-canvas-banner-copy">
+    <h3 class="hsn-canvas-banner-title">Mapeie seu próximo agente antes da primeira linha de código</h3>
+    <p class="hsn-canvas-banner-desc">Estruture ontologia operacional, limites de autonomia e retorno na DRE em dez blocos no The Agentic Canvas™ direto no navegador.</p>
+    <a href="https://hsnlabs.ai/canvas/" class="hsn-canvas-banner-cta" data-canvas-cta="banner_modelo_1" data-article-slug="skydive-vs-freefall-vs-cua-driver-arquitetura-agentes" data-page-lang="pt-BR">Abrir The Agentic Canvas™ →</a>
+  </div>
+  <div class="hsn-canvas-banner-thumb">
+    <img src="../../../assets/diagrams/canvas_processos_thumb.png" alt="The Agentic Canvas" loading="lazy">
+  </div>
+</aside>
+<h2 id="artigos-relacionados">Artigos relacionados</h2>
+<ul>
+<li><a href="/blog/pt/post/openai-skydive-fim-do-cornojob/">OpenAI lança Skydive e declara o fim do cornojob</a></li>
+<li><a href="/blog/pt/post/hermes-agent-v1-olympus-novidades-futuro-trabalho/">Hermes Agent acaba de lançar versão 1.0 com interface reformulada e novos recursos</a></li>
+<li><a href="/blog/pt/post/o-que-e-agent-harness-producao/">A Anatomia do Agent Harness em 2026</a></li>
+<li><a href="/blog/pt/post/caso-meta-muse-brasil-lgpd-cade-agentes-ia/">Caso da Meta Muse no Brasil: dribles e vácuo da LGPD</a></li>
+<li><a href="/blog/pt/post/colapso-rpa-legado/">O Mercado de RPA Está em Colapso</a></li>
+<li><a href="/blog/pt/post/de-usuario-a-gerente-de-agentes-assinatura-no-cpf/">De usuário a gerente de agentes: todo agente vai ter um CPF assinando por ele</a></li>
+<li><a href="/blog/pt/post/o-que-e-uma-ontologia-para-agentes-ia/">O Que É uma Ontologia para Agentes de IA? O Guia Definitivo para Engenharia Corporativa</a></li>
+</ul>
+<hr />
+<p><em>Artigo publicado originalmente em <a href="https://hsnlabs.ai/blog/pt/post/skydive-vs-freefall-vs-cua-driver-arquitetura-agentes/">hsnlabs</a>. Autor: <a href="https://hsnlabs.ai">Hugo S. Nascimento</a>.</em></p>
+<link rel="alternate" hreflang="en" href="https://hsnlabs.ai/blog/post/openai-skydive-vs-freefall-vs-cua-driver/">
+<link rel="alternate" hreflang="x-default" href="https://hsnlabs.ai/blog/post/openai-skydive-vs-freefall-vs-cua-driver/">
+<link rel="alternate" hreflang="pt-BR" href="https://hsnlabs.ai/blog/pt/post/skydive-vs-freefall-vs-cua-driver-arquitetura-agentes/">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Skydive vs Freefall vs cua-driver",
+  "url": "https://hsnlabs.ai/blog/pt/post/skydive-vs-freefall-vs-cua-driver-arquitetura-agentes/",
+  "description": "Comparativo de arquitetura entre OpenAI Skydive em vídeo WebRTC, Freefall v0.3.0 por delta de tela e cua-driver em árvore UI, com latência, tokens e alçada.",
+  "inLanguage": "pt-BR",
+  "image": [
+    "https://hsnlabs.ai/blog/assets/images/posts/openai-skydive-vs-freefall-vs-cua-driver/cover-pt.webp"
+  ],
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://hsnlabs.ai/blog/pt/post/skydive-vs-freefall-vs-cua-driver-arquitetura-agentes/"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "Hugo S. Nascimento",
+    "url": "https://hsnlabs.ai",
+    "jobTitle": "Founder & CPTO",
+    "sameAs": [
+      "https://www.linkedin.com/in/hugosoaresnascimento/",
+      "https://www.linkedin.com/newsletters/agentes-x-a-gente-7397999984089935872/",
+      "https://github.com/hugonotnice"
+    ]
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "hsnlabs",
+    "url": "https://hsnlabs.ai",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://hsnlabs.ai/assets/brand/lockups/hsnlabs-lockup-horizontal-light.png"
+    }
+  },
+  "datePublished": "2026-12-21",
+  "dateModified": "2026-12-21",
+  "articleSection": "Agentic AI",
+  "keywords": "openai skydive vs cua-driver, freefall skydive open source, computer use latencia tokens, hermes agent cua-driver, agent-desktop vs cua-driver, agentes desktop corporativos, hugo s nascimento"
+}
+</script>
+
+        </div>
+
+        
+        <!-- Founder Callout Component -->
+        <div class="founder-callout-wrap">
+        <div class="founder-callout-card">
+            <div class="founder-callout-identity">
+                <div class="founder-callout-avatar" data-initial-index="0">
+                    <img src="https://hsnlabs.ai/assets/images/author/pool/hugo_01.jpg" alt="Hugo S. Nascimento" width="52" height="52" class="founder-avatar-img" draggable="false" />
+                </div>
+                <div class="founder-callout-identity-text">
+                    
+                    <div class="founder-callout-label">Tem um projeto em mente?</div>
+                    <div class="founder-callout-name">Compartilhe com Hugo, CPTO</div>
+                    
+                </div>
+            </div>
+
+            <div class="founder-cred-group">
+                
+                <a href="https://hsnlabs.ai/langchain/" class="founder-cred-item" title="LangChain & LangGraph Production" draggable="false">
+                    <img src="https://hsnlabs.ai/assets/brand/langchain/lc-lockup-black.svg" alt="LangChain" class="founder-cred-logo" draggable="false">
+                    <span class="founder-cred-sub">Especialista <span class="founder-cred-arrow">↗</span></span>
+                </a>
+                <a href="https://hsnlabs.ai/snowflake/" class="founder-cred-item" title="Snowflake AI Data Cloud Partner" draggable="false">
+                    <img src="https://hsnlabs.ai/assets/brand/snowflake/snowflake-lockup-blue.svg" alt="Snowflake" class="founder-cred-logo" draggable="false">
+                    <span class="founder-cred-sub">Parceiro <span class="founder-cred-arrow">↗</span></span>
+                </a>
+                <a href="https://hsnlabs.ai/databricks/" class="founder-cred-item" title="Databricks Lakehouse &amp; Mosaic AI Partner" draggable="false">
+                    <img src="https://hsnlabs.ai/assets/brand/databricks/databricks-lockup-color.svg" alt="Databricks" class="founder-cred-logo" draggable="false">
+                    <span class="founder-cred-sub">Parceiro <span class="founder-cred-arrow">↗</span></span>
+                </a>
+                
+            </div>
+
+            
+            <a href="https://hsnlabs.ai/#contact" class="founder-callout-btn" draggable="false">
+                Iniciar Conversa
+            </a>
+            
+        </div>
+        </div>
+
+        <div class="article-footer-nav">
+            
+            <a href="../../" class="btn btn-outline article-nav-return-btn">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="19" y1="12" x2="5" y2="12"></line>
+                    <polyline points="12 19 5 12 12 5"></polyline>
+                </svg>
+                Voltar para Todos os Posts
+            </a>
+            <a href="https://hsnlabs.ai/bootcamp/" class="btn btn-primary article-nav-cta-btn">
+                Conhecer o Agentic Bootcamp™ →
+            </a>
+            
+        </div>
+        
+    </article>
+
+    
+</section>
+<!-- endblock -->
+                    </div>
+                </div>
+            </div>
+            
+        </main>
+
+        
+        <!-- block preview -->
+<!-- endblock -->
+        
+
+        
+        <!-- block footer -->
+<footer class="site-footer" id="component-footer">
+  <div class="container footer-container">
+    
+    <!-- Editorial & SEO Sitemap Grid -->
+    <div class="footer-seo-grid">
+      
+      
+      <!-- Brand & Positioning Column (PT) -->
+      <div class="footer-seo-col brand-col">
+        <a href="https://hsnlabs.ai/" class="footer-brand-link" title="hsnlabs">
+          <img src="../../../assets/brand/lockups/hsnlabs-lockup-horizontal-light.png" alt="hsnlabs" class="footer-brand-logo">
+        </a>
+        <p class="footer-brand-tagline">
+          A hsnlabs acelera empresas de rápido crescimento na adoção e governança de Agentic AI sem amadorismo, lançando agentes em produção desde 2023.
+        </p>
+        <p class="footer-brand-meta">
+          Boutique de Adoção e Governança de Agentic AI<br>
+          São Paulo, Brasil · Rua Pais Leme, 215, Pinheiros<br>
+          <a href="mailto:hugo@hsnlabs.ai" class="footer-link-subtle">hugo@hsnlabs.ai</a>
+        </p>
+        <div class="footer-badges-row">
+          <a href="../../../feed_rss_created.xml" class="footer-rss-chip" target="_blank" rel="noopener">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" style="display:inline-block;vertical-align:-1px;margin-right:4px;"><path d="M6.18 15.64a2.18 2.18 0 0 1 2.18 2.18C8.36 19 7.38 20 6.18 20C5 20 4 19 4 17.82a2.18 2.18 0 0 1 2.18-2.18M4 4.44A15.56 15.56 0 0 1 19.56 20h-2.83A12.73 12.73 0 0 0 4 7.27V4.44m0 5.66a9.9 9.9 0 0 1 9.9 9.9h-2.83A7.07 7.07 0 0 0 4 12.93V10.1z"/></svg>RSS Feed 2.0
+          </a>
+          <a href="../../../llms.txt" class="footer-llms-chip">llms.txt para LLMs e Agentes</a>
+        </div>
+      </div>
+
+      <!-- Pillar 1: Why Agents Fail (PT) -->
+      <div class="footer-seo-col">
+        <div class="footer-col-header">Por Que Agentes Falham</div>
+        <ul class="footer-link-list">
+          <li><a href="../o-que-e-uma-ontologia-para-agentes-ia/">O Que É uma Ontologia para Agentes de IA</a></li>
+          <li><a href="../cemiterio-de-pocs/">O Cemitério de PoCs Enterprise</a></li>
+          <li><a href="../deriva-de-integracao/">Deriva de Integração em Produção</a></li>
+          <li><a href="../por-que-rag-falha-em-erp/">Por Que RAG Falha em ERPs Financeiros</a></li>
+          <li><a href="../falacia-llm-como-juiz/">A Falácia do LLM como Juiz no Setor Bancário</a></li>
+        </ul>
+      </div>
+
+      <!-- Pillar 2: Agentic AI (PT) -->
+      <div class="footer-seo-col">
+        <div class="footer-col-header">Agentic AI</div>
+        <ul class="footer-link-list">
+          <li><a href="../como-construir-ontologia-enterprise-do-zero/">Como Construir uma Ontologia Enterprise do Zero</a></li>
+          <li><a href="../isolamento-perimetro-mcp-contratos-dados/">Isolamento de Perímetro e MCP</a></li>
+          <li><a href="../sistemas-legados-motor-execucao/">Sistemas Legados como Motor de Execução</a></li>
+          <li><a href="../estudo-caso-latam-airlines/">LATAM Airlines: Motor de Margem a 3%</a></li>
+          <li><a href="../agentes-ilimitados-maquinas-estados-finitos/">Máquinas de Estados vs Loops de API</a></li>
+          <li><a href="../arquitetura-agentes-databricks-lakehouse-unity-catalog-langgraph/">Databricks Lakehouse e LangGraph</a></li>
+          <li><a href="https://hsnlabs.ai/canvas/" target="_blank" rel="noopener">The Agentic Canvas™ ↗</a></li>
+        </ul>
+      </div>
+
+      <!-- Pillar 3: Future of Work (PT) -->
+      <div class="footer-seo-col">
+        <div class="footer-col-header">Futuro do Trabalho</div>
+        <ul class="footer-link-list">
+          <li><a href="../de-usuario-a-gerente-de-agentes-assinatura-no-cpf/">Gerente de Agentes e Assinatura no CPF</a></li>
+          <li><a href="../agentes-profissoes-reguladas-oab-cfm-crea-lastro-cpf/">Agentes em Profissões Reguladas</a></li>
+          <li><a href="../matriz-substituicao-bpo/">Matriz de Substituição de BPO</a></li>
+          <li><a href="../guarda-do-balanco-extincao-bpo/">Extinção do BPO de Recursos Humanos</a></li>
+          <li><a href="../colapso-rpa-legado/">O Colapso do RPA Legado</a></li>
+          <li><a href="../playbook-c-suite-protecao-margem/">O Playbook de Transição da Diretoria</a></li>
+          <li><a href="../custo-ia-ilimitada-ti-legada/">O Custo da IA Ilimitada na TI Legada</a></li>
+          <li><a href="../manifesto/">Por Que Construí a hsnlabs</a></li>
+          <li style="margin-top: 14px; padding-top: 10px; border-top: 1px solid var(--hairline);">
+            <div style="font-size: 11px; font-family: var(--font-mono); color: var(--cyan-text); text-transform: uppercase; margin-bottom: 6px;">Newsletter</div>
+            <div style="display: flex; gap: 10px; align-items: center; justify-content: space-between; flex-wrap: wrap;">
+              <div style="display: flex; gap: 10px; align-items: center; min-width: 145px; flex: 1 1 auto;">
+                <img src="../../../assets/brand/newsletter/ai-agents-hub.png" alt="AI Agents Hub" style="width: 36px; height: 36px; border: 1.25px solid #14181F; flex-shrink: 0; display: block; border-radius: 6px;">
+                <div style="min-width: 0;">
+                  <div style="font-weight: 600; font-size: 13px; color: var(--ink); line-height: 1.2;">AI Agents Hub</div>
+                  <div style="font-size: 10.5px; color: var(--muted); margin-top: 2px;">1.700+ assinantes</div>
+                </div>
+              </div>
+              <a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7397999984089935872" target="_blank" rel="noopener" aria-label="Assinar AI Agents Hub no LinkedIn" class="footer-li-btn" style="background: #ffffff; border: 1.25px solid #14181F; color: #14181F; padding: 5px 10px; font-size: 11px; font-weight: 600; border-radius: 8px; text-decoration: none; display: inline-flex; align-items: center; gap: 5px; flex-shrink: 0; transition: background-color 0.15s ease;">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="#0A66C2" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+                <span>LinkedIn</span>
+              </a>
+            </div>
+            <div style="font-size: 10.5px; color: var(--muted); margin-top: 6px; line-height: 1.35;">
+              Agentic AI fora do hype: análise de sistemas em produção, carreira e desenvolvimento.
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      
+
+    </div>
+
+    <!-- Minimalist Bottom Line -->
+    <div class="footer-bottom-bar">
+      <div class="footer-bottom-copy">
+        
+        2026 hsnlabs. Adoção e Governança de Agentic AI.
+        
+      </div>
+      <div class="footer-bottom-nav">
+        <a href="https://github.com/hsnlabs-ai" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/company/hsnlabs" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://x.com/hsnlabs" target="_blank" rel="noopener">X</a>
+        <a href="../../../feed_rss_created.xml">RSS Feed</a>
+        <a href="../../../feed_json_created.json">JSON Feed</a>
+        <a href="../../../sitemap.xml">Sitemap</a>
+        
+        <a href="https://hsnlabs.ai/canvas/">The Agentic Canvas™</a>
+        <a href="https://hsnlabs.ai/bootcamp/">Bootcamp</a>
+        <a href="https://hsnlabs.ai/advisory/">Advisory</a>
+        <a href="https://hsnlabs.ai/langchain/">LangChain</a>
+        <a href="https://hsnlabs.ai/snowflake/">Snowflake</a>
+        <a href="https://hsnlabs.ai/databricks/">Databricks</a>
+        <a href="https://hsnlabs.ai/braintrust/">Braintrust</a>
+        <a href="https://hsnlabs.ai/privacy-policy/">Política de Privacidade</a>
+        <a href="https://hsnlabs.ai/modern-slavery-statement/">Conformidade</a>
+        
+      </div>
+    </div>
+
+  </div>
+</footer>
+<!-- endblock -->
+        
+    </div>
+    <script src="../../../assets/js/jquery-3.3.1.slim.min.js"></script>
+    <script src="../../../assets/js/bootstrap.bundle.min.js"></script>
+    <script src="../../../assets/js/main.min.js"></script>
+    <script src="../../../assets/js/pagination.js" defer></script>
+    <script src="../../../assets/js/relative_dates.js" defer></script>
+    <script src="../../../assets/js/mermaid_init.js" defer></script>
+    <script src="../../../assets/js/founder-rotation.js" defer></script>
+    <script src="../../../assets/js/canvas_cta_tracking.js" defer></script>
+    <script src="../../../assets/js/session_attribution.js" defer></script>
+    <script src="../../../search/main.js" defer></script>
+
+</body>
+
+</html>

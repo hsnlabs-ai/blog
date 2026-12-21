@@ -753,6 +753,17 @@
       "target_keyword_pt": "openai skydive fim do cornojob analista de rh ia",
       "en_path": "/blog/post/openai-skydive-end-of-busywork/",
       "pt_path": "/blog/pt/post/openai-skydive-fim-do-cornojob/"
+    },
+    {
+      "slug_en": "openai-skydive-vs-freefall-vs-cua-driver",
+      "slug_pt": "skydive-vs-freefall-vs-cua-driver-arquitetura-agentes",
+      "title_en": "Skydive vs. Freefall vs. cua-driver",
+      "title_pt": "Skydive vs Freefall vs cua-driver",
+      "category_en": "Agentic AI",
+      "category_pt": "Agentic AI",
+      "target_keyword_pt": "skydive freefall cua-driver arquitetura agentes desktop",
+      "en_path": "/blog/post/openai-skydive-vs-freefall-vs-cua-driver/",
+      "pt_path": "/blog/pt/post/skydive-vs-freefall-vs-cua-driver-arquitetura-agentes/"
     }
   ]
 }
