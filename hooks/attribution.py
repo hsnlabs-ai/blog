@@ -271,6 +271,26 @@ def on_page_content(html, page, config, files):
     return html + injected_meta
 
 def on_env(env, config, files):
+    def fmt_date(date_val, is_pt=False):
+        if not date_val:
+            return ""
+        raw = re.sub(r'<[^>]+>', '', str(date_val)).strip()
+        d = None
+        for fmt in ("%Y-%m-%d", "%B %d, %Y", "%b %d, %Y", "%d/%m/%Y"):
+            try:
+                sample = raw[:10] if fmt in ("%Y-%m-%d", "%d/%m/%Y") else raw
+                d = datetime.strptime(sample, fmt).date()
+                break
+            except Exception:
+                continue
+        if d is None:
+            return raw
+        if is_pt:
+            return d.strftime("%d/%m/%Y")
+        return d.strftime("%b ") + str(d.day) + d.strftime(", %Y")
+    env.globals["fmt_date"] = fmt_date
+    env.filters["fmt_date"] = fmt_date
+
     def days_ago(date_val, is_pt=False):
         if not date_val:
             return ""
@@ -338,6 +358,22 @@ def on_env(env, config, files):
         {"key": "Why Agents Fail", "label": "Por Que Agentes Falham"},
         {"key": "Future of Work", "label": "O Futuro do Trabalho"},
     ]
+    en_posts_tldr = {}
+    en_dir = BASE_DIR / "docs" / "post"
+    if en_dir.exists():
+        for f in sorted(en_dir.glob("*.md")):
+            try:
+                parts = f.read_text(encoding="utf-8").split("---")
+                if len(parts) >= 3:
+                    m = yaml.safe_load(parts[1]) or {}
+                    val = str(m.get("tldr") or m.get("description") or "").strip()
+                    if val:
+                        en_posts_tldr[f"post/{f.stem}/"] = val
+                        en_posts_tldr[f"/blog/post/{f.stem}/"] = val
+                        en_posts_tldr[f.stem] = val
+            except Exception:
+                pass
+    env.globals["en_posts_tldr"] = en_posts_tldr
     return env
 
 def on_post_build(config):

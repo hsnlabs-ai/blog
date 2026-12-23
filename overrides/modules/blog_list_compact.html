@@ -12,12 +12,11 @@
             {% endif %}
             <div class="blog-row-body">
                 <h2 class="blog-row-title">{{ post.title }}</h2>
-                <p class="blog-row-meta">
-                    {{ fmt_date(post.date) if fmt_date is defined else post.date }}{% if post.category %} · {{ post.category }}{% endif %}
-                </p>
-                {% if post.description %}
-                <p class="blog-row-description">{{ post.description }}</p>
+                {% set card_tldr = (en_posts_tldr.get(post.url) if en_posts_tldr is defined else None) or post.description %}
+                {% if card_tldr %}
+                <p class="blog-row-description">{{ card_tldr }}</p>
                 {% endif %}
+                <p class="blog-row-meta">{{ fmt_date(post.date, False) if fmt_date is defined else post.date }}</p>
             </div>
         </a>
     </article>

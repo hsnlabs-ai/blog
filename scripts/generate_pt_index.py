@@ -13,12 +13,20 @@ if PT_POSTS_DIR.exists():
         parts = content.split("---")
         if len(parts) >= 3:
             meta = yaml.safe_load(parts[1])
+            raw_date = str(meta.get("date"))[:10]
+            try:
+                y, m, d = raw_date.split("-")
+                date_br = f"{d}/{m}/{y}"
+            except Exception:
+                date_br = raw_date
             posts.append({
                 "slug": f.stem,
                 "title": meta.get("title"),
-                "date": str(meta.get("date")),
+                "date": raw_date,
+                "date_br": date_br,
                 "category": meta.get("category", ""),
                 "tags": meta.get("tags", []) or [],
+                "tldr": meta.get("tldr") or meta.get("description", ""),
                 "description": meta.get("description", ""),
                 "image": meta.get("image", "")
             })
@@ -67,9 +75,8 @@ for idx, p in enumerate(posts):
         lines.append('      </div>')
     lines.append('      <div class="blog-row-body">')
     lines.append(f'        <h2 class="blog-row-title">{p["title"]}</h2>')
-    cat_label = CAT_MAP.get(p["category"], p["category"])
-    lines.append(f'        <p class="blog-row-meta">{p["date"]} &bull; {cat_label}</p>')
-    lines.append(f'        <p class="blog-row-description">{p["description"]}</p>')
+    lines.append(f'        <p class="blog-row-description">{p["tldr"]}</p>')
+    lines.append(f'        <p class="blog-row-meta">{p["date_br"]}</p>')
     lines.append('      </div>')
     lines.append('    </a>')
     lines.append('  </article>')
