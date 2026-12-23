@@ -10,6 +10,10 @@ description: Emergency incident audit and architectural remedy for unbounded age
   API loops through finite state machines.
 author: Hugo S. Nascimento
 image: assets/images/posts/unconstrained-agents-finite-state-machines/cover.webp
+tldr: At 90% step accuracy, a 7-step ReAct loop drops to 47% success. One foreign key error at 2 AM fired 42 calls and burned $30.
+tldr_points:
+- Over 8 minutes, an unconstrained agent fabricated fake customer IDs after a database error until rate limits cut it.
+- Finite state machines treat the LLM as an untrusted proposal engine, gated by Python guards and Pydantic schemas.
 ---
 
 *Reading time: 4 minutes. Author: Hugo S. Nascimento.*

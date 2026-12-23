@@ -23,6 +23,10 @@ description: "How Sam Altman's singularity timeline and 10,000-agent fleets coll
 author: Hugo S. Nascimento
 image: assets/images/posts/agent-fleets-vs-headcount-singularity-org-chart-2027/cover.webp
 canvas_banner: true
+tldr: Unguarded multi-agent swarms amplify errors 17.2x and stall 2027 P&Ls. Margin goes to lean High IC cells running centralized harnesses.
+tldr_points:
+- DeepMind and MIT show leaderless swarms amplify errors 17.2x vs 4.4x under centralized gates, while 60% build shadow AI.
+- Klarna ops costs rose 7.1% after cuts, while Gartner expects 40% of firms to demote agents and 50% to rehire by 2027.
 ---
 
 *Reading time: 8 minutes. Author: Hugo S. Nascimento.*

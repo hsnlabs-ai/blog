@@ -12,6 +12,10 @@ description: "Why 2026 licensing board rules and ISO CG 40 47 exclusions force e
 author: Hugo S. Nascimento
 image: assets/images/posts/regulated-professions-ai-agents-council-accountability/cover.webp
 canvas_banner: true
+tldr: Licensing boards and insurers reject unowned AI. Regulated workflows survive only by splitting agent prep from licensed human sign-off.
+tldr_points:
+- OAB/SP sued Enter and CFM Res. 2,454/2026 barred clinical delegation while Verisk CG 40 47 stripped default cover.
+- Log review dwell time, line diffs, and SHA-256 TTL seals that auto-expire whenever prompts, models, or rules drift.
 ---
 
 *Reading time: 6 minutes. Author: Hugo S. Nascimento.*

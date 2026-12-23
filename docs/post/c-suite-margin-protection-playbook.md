@@ -10,6 +10,10 @@ description: Executive blueprint for boardrooms and CFOs defending operational m
   against legacy IT cost structures in the agentic economy.
 author: Hugo S. Nascimento
 image: assets/images/posts/c-suite-margin-protection-playbook/cover.webp
+tldr: Paying $20 for manual receipt reviews against $0.05 agents erodes EBITDA. Protect margins with shadow routing before autonomous writes.
+tldr_points:
+- New entrants cut unit costs 80% and confirm credit in 15 seconds while legacy queues stall for 7 business days.
+- The Strangler Playbook runs agents in shadow mode first, granting write authority only after verified precision.
 ---
 
 *Reading time: 4 minutes. Author: Hugo S. Nascimento.*

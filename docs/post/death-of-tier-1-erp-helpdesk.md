@@ -11,6 +11,10 @@ description: The structural collapse of hourly billable support models across en
   ERP consultancies and IT helpdesks.
 author: Hugo S. Nascimento
 image: assets/images/posts/death-of-tier-1-erp-helpdesk/cover.webp
+tldr: Over 70% of ERP retainers fund routine CFOP and batch fixes. Headless MCP agents fix Tier-1 faults in 200ms, cutting AMS hours 85%.
+tldr_points:
+- SAP, TOTVS, and AD fixes wait 24 to 72 hours while ITSM suites charge per seat plus 30% to 60% AI add-on markups.
+- LangGraph self-healing agents fix root causes in 200ms to 5s with cryptographic trails and zero per-seat licenses.
 ---
 
 *Reading time: 6 minutes. Author: Hugo S. Nascimento.*

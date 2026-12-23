@@ -9,6 +9,10 @@ tags:
 description: 'Vulnerabilidades estruturais e riscos de conformidade ao confiar em avaliadores estocásticos de LLM para auditar decisões financeiras.'
 author: Hugo S. Nascimento
 image: assets/images/posts/llm-as-judge-fallacy/cover.webp
+tldr: Um fornecedor vendeu 99,2% de precisão a um banco avaliando GPT-4 com GPT-4. Nota de modelo esconde risco de cauda e trava na auditoria.
+tldr_points:
+- Alterar uma vírgula no prompt avaliador oscila a taxa de precisão em até 15 pontos.
+- Média 4,8 de 5 oculta transferências ilegais ou vazamento de dados em 2% dos casos.
 ---
 
 *Tempo de leitura: 4 minutos. Autor: Hugo S. Nascimento.*

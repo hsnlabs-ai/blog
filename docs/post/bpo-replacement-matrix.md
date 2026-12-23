@@ -11,6 +11,10 @@ description: Quantitative framework analyzing unit economics, operational metric
   and margin impact of replacing legacy BPO contracts with autonomous software agents.
 author: Hugo S. Nascimento
 image: assets/images/posts/bpo-replacement-matrix/cover.webp
+tldr: Manual BPO billing collapses across 13 back-office verticals. Deterministic agents cut unit costs 75% to 95% by gating writes with FSMs.
+tldr_points:
+- Contractor compliance drops 95% in unit cost, treasury and judicial math drop 90%, and payroll and ERP drop 85%.
+- LLMs only propose intents while finite state machines, read replicas, and MCP interfaces commit verified writes.
 ---
 
 *Reading time: 6 minutes. Author: Hugo S. Nascimento.*

@@ -10,6 +10,10 @@ tags:
 description: 'Why measuring organizational capacity by headcount is obsolete as autonomous enterprise AI agents unlock the era of high-impact individual contributors.'
 author: Hugo S. Nascimento
 image: assets/images/posts/the-high-ic-phenomenon/cover.webp
+tldr: Headcount no longer measures output. Agents let senior specialists ship director-level impact solo without five-tier alignment drag.
+tldr_points:
+- Levels.fyi data shows High ICs earn 35% to 55% over traditional seniors, plus 19% more when operating AI agents.
+- Following Jensen Huang's flat model at Nvidia, lean pods strip middle-management handoffs across legal and finance.
 ---
 
 *Reading time: 7 minutes. Author: Hugo S. Nascimento.*

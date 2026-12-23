@@ -12,6 +12,10 @@ description: "Por que contratos padrão de IA deixam a empresa exposta e como al
 author: Hugo S. Nascimento
 image: assets/images/posts/when-an-ai-agent-fails-who-is-accountable/cover.webp
 canvas_banner: true
+tldr: Contratos de IA limitam a indenização do fornecedor e deixam o passivo com você. Sem alçada viva no CPF e trilha de regra, o caixa paga.
+tldr_points:
+- Pesquisa CodeX mostra 88% dos fornecedores com teto de multa e só 17% garantindo leis, frente à regra objetiva do CDC.
+- Substitua carimbos estáticos por logs de 6 meses com política, ferramenta e assinatura no CPF que expira ao mudar regra.
 ---
 
 *Tempo de leitura: 7 minutos. Autor: Hugo S. Nascimento.*

@@ -9,6 +9,10 @@ tags:
 description: 'Estudo de caso operacional sobre a implantação de agentes corporativos em aviação comercial com margens apertadas e alta volumetria.'
 author: Hugo S. Nascimento
 image: assets/images/posts/latam-airlines-case-study/cover.webp
+tldr: Com margem de 3% e 31% em combustível, a LATAM cortou 15% de tokens e latência ao trocar agentes livres por um nó Supervisor.
+tldr_points:
+- Telemetria provou que 95% de 13% de falhas eram bagagem e check-in, caindo para 1%.
+- O motor Compass converte conversas soltas em grafo estruturado direto no BigQuery.
 ---
 
 *Tempo de leitura: 4 minutos. Autor: Hugo S. Nascimento.*

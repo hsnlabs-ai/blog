@@ -11,6 +11,10 @@ tags:
 description: "Como agentes de IA operam 24h sem desperdício de tokens: event inbox, timers duráveis, memória persistente, proxy zero-trust e governança de saída."
 author: Hugo S. Nascimento
 image: assets/images/posts/always-on-agents-event-driven-architecture/cover.webp
+tldr: Agente always-on dorme com custo zero de tokens. Ele só acorda via evento em fila, trava por worker único, timer durável e outbox.
+tldr_points:
+- Event inbox deduplica webhooks e trava um worker por conta para proteger estado no SAP, TOTVS e WhatsApp.
+- Opus 5.5 caiu 78% em tarefas longas, enquanto proxy externo e outbox filtram alertas e pausam HITL em MCP Apps.
 ---
 
 *Tempo de leitura: 9 minutos. Autor: Hugo S. Nascimento.*

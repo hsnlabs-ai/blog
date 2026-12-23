@@ -10,6 +10,10 @@ description: Field post-mortem on deploying resilient enterprise agents in low-m
   high-throughput commercial aviation operations.
 author: Hugo S. Nascimento
 image: assets/images/posts/latam-airlines-case-study/cover.webp
+tldr: On 3% margins and 31% fuel costs, LATAM cut token overhead 15% by replacing free specialist agents with one strict Supervisor node.
+tldr_points:
+- LangSmith logs showed 95% of 13% routing failures were real baggage needs, cut to 1%.
+- Compass turns chat logs into a structured BigQuery knowledge graph beyond free text.
 ---
 
 *Reading time: 4 minutes. Author: Hugo S. Nascimento.*

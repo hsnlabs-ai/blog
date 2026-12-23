@@ -11,6 +11,10 @@ tags:
 description: "What Franz Kafka's 1915 novella and an executive workshop in Recife reveal about utilitarianism, burnout, and human agency in the AI era."
 author: Hugo S. Nascimento
 image: assets/images/posts/kafka-metamorfose-ia-futuro-do-trabalho/cover.webp
+tldr: Judging workers by software speed leaves teams feeling like Kafka's Gregor Samsa. AI should absorb grunt work, not human intrinsic worth.
+tldr_points:
+- In Recife, an 8-hour workshop with 20 HR leaders showed anxiety over throughput metrics.
+- UBI funds survival, but organizations must anchor roles in judgment and human presence.
 ---
 
 <figure class="article-editorial-figure portrait" style="max-width: 360px;">

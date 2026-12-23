@@ -9,6 +9,10 @@ tags:
 description: 'Análise arquitetural de como uma das maiores instituições de saúde do mundo orquestra leitos e fluxos críticos com agentes operacionais.'
 author: Hugo S. Nascimento
 image: assets/images/posts/cleveland-clinic-case-study-operational-agents/cover.webp
+tldr: Dashboards só mostram gargalos. A Cleveland Clinic ligou 6.600 leitos a uma ontologia operacional para alocar vagas sem telefone.
+tldr_points:
+- Ontologia no Palantir Foundry une prontuário Epic e escalas Kronos com restrições reais de UTI e respiradores.
+- Alta médica no sistema dispara limpeza e avisa a triagem em malha fechada, resolvendo disputas antes da crise.
 ---
 
 *Tempo de leitura: 5 minutos. Autor: Hugo S. Nascimento.*

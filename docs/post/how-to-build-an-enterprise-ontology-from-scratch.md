@@ -11,6 +11,10 @@ tags:
 description: "The complete step-by-step engineering blueprint to build and deploy an operational business ontology for autonomous AI agents in enterprise production."
 author: Hugo S. Nascimento
 image: assets/images/posts/how-to-build-an-enterprise-ontology-from-scratch/cover.webp
+tldr: Modeling 400 legacy systems in OWL wastes 18 months. Scope 3 to 5 nouns in Pydantic, FSMs, MCP, and Debezium CDC to gate ERP writes.
+tldr_points:
+- Use exact Decimal math instead of floats, enforce FSM transitions, and gate FastMCP disbursements above $10,000.
+- Stream Postgres or SAP changes via Debezium and Kafka into memory, then block regressions with CI invariant fuzzing.
 ---
 
 *Reading time: 16 minutes. Author: Hugo S. Nascimento.*

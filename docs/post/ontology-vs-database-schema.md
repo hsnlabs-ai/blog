@@ -11,6 +11,10 @@ tags:
 description: "Why SQL schemas and vector stores break AI agents in production, and how an operational ontology bridges software engineering, invariants, and state."
 author: Hugo S. Nascimento
 image: assets/images/posts/ontology-vs-database-schema/cover.webp
+tldr: DDL sets column types, not business legality. Letting LLMs run raw SQL on SAP BSEG tables or vector RAG corrupts live ledgers.
+tldr_points:
+- Vector search misses up to 80% of invoices and cannot compute exact ledger totals.
+- An ontology facade blocks a $45,000 credit memo on a $50,000 order above the 15% cap.
 ---
 
 *Reading time: 13 minutes. Author: Hugo S. Nascimento.*

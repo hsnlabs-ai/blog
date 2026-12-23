@@ -9,6 +9,10 @@ tags:
 description: 'Tudo o que engenheiros e líderes de tecnologia precisam saber sobre ontologias operacionais para construir agentes que funcionam em produção.'
 author: Hugo S. Nascimento
 image: assets/images/posts/what-is-an-ontology-for-ai-agents/cover.webp
+tldr: Prompts de texto não seguram regras de ERP e corrompem o banco. Uma ontologia operacional trava alçadas em código antes da gravação.
+tldr_points:
+- Ao contrário do RAG sobre PDFs, o Nível 5 da escada semântica une objetos tipados, eventos ao vivo e máquinas de estado.
+- Contratos em Python e MCP barram alucinações e pausam liquidações acima de R$ 10.000 para assinatura humana.
 ---
 
 *Tempo de leitura: 8 minutos. Autor: Hugo S. Nascimento.*

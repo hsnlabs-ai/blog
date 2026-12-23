@@ -12,6 +12,10 @@ description: "Black Friday 2026 exposed why browser agents fail—49% bot blocks
 author: Hugo S. Nascimento
 image: assets/images/posts/why-shopping-agents-failed-black-friday-2026/cover.webp
 canvas_banner: true
+tldr: Browser shopping agents closed just 0.4% of Black Friday 2026 orders. Driving human UIs fails on 49% bot blocks and 42.8% checkout errors.
+tldr_points:
+- Human Forward logged 49% WAF blocks despite open robots.txt, while Visa's 22-model test hit a 42.8% checkout failure.
+- Replace DOM scraping with typed ACP, UCP, and MCP storefront contracts backed by GTIN feeds and delegated tokens.
 ---
 
 *Reading time: 7 minutes. Author: Hugo S. Nascimento.*

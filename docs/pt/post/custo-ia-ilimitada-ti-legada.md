@@ -9,6 +9,10 @@ tags:
 description: 'Auditoria econômica e técnica sobre custos descontrolados e riscos operacionais causados por IA estocástica na infraestrutura legada.'
 author: Hugo S. Nascimento
 image: assets/images/posts/cost-legacy-it/cover.webp
+tldr: Com 3% de erro, uma financeira gastava 40 mil dólares ao mês em revisão para poupar 20 mil. Legado exige trava antes da escrita.
+tldr_points:
+- SAP, Oracle e AS/400 não toleram erro estocástico, e janela de prompt não serve como trilha para auditoria regulada.
+- Separar proposta do LLM, validação em ontologia executável e gravação por worker isolado tira o projeto da sandbox.
 ---
 
 *Tempo de leitura: 3 minutos. Autor: Hugo S. Nascimento.*

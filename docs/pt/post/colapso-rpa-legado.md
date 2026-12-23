@@ -9,6 +9,10 @@ tags:
 description: 'Por que bots frágeis de gravação de tela estão em colapso em ambientes corporativos e como agentes em produção os substituem.'
 author: Hugo S. Nascimento
 image: assets/images/posts/collapse-of-legacy-rpa/cover.webp
+tldr: RPA quebra quando um botão muda três pixels na tela. Agentes de protocolo via MCP e BAPI cortam mais de 80% do custo de infra e licença.
+tldr_points:
+- Cliente auditado gastava 60 mil dólares ao mês remendando seletores do UiPath sobre SAP e máquinas virtuais Windows.
+- Agentes headless em LangGraph e Pydantic v2 usam REST e RFC diretamente, multiplicando a vazão por dez sem VMs.
 ---
 
 *Tempo de leitura: 6 minutos. Autor: Hugo S. Nascimento.*

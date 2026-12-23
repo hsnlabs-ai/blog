@@ -11,6 +11,10 @@ tags:
 description: "Technical and financial analysis comparing Salesforce seats, Twenty CRM, and custom agentic stacks for enterprise engineering leaders."
 author: Hugo S. Nascimento
 image: assets/images/posts/buy-versus-build-b2b-enterprise-crm/cover.webp
+tldr: With 20 sales reps, Salesforce licenses plus 35% of hours lost to form entry burn nearly $900k a year. Zero-UI MCP stacks cut OPEX by 80%.
+tldr_points:
+- Buy SaaS under 15 reps, self-host Twenty to kill seat fees, or build headless MCP stacks past $50k annual waste.
+- Klarna dropped Salesforce and Zendesk for an internal agentic graph stack, saving $40M a year across 700 roles.
 ---
 
 *Reading time: 16 minutes. Author: Hugo S. Nascimento.*

@@ -9,6 +9,10 @@ tags:
 description: 'Por que sistemas transacionais legados continuam sendo a fundação indispensável para agentes enterprise autônomos.'
 author: Hugo S. Nascimento
 image: assets/images/posts/legacy-core-backing-engine/cover.webp
+tldr: Reescrever COBOL, SAP ECC ou Protheus leva até 10 anos e estoura 300% do orçamento. Troque a interface humana por agentes headless.
+tldr_points:
+- Bases de 30 anos guardam regras fiscais, sindicais e exceções sem documentação viva.
+- A ontologia valida pedidos contra regras de negócio mantendo o banco legado intacto.
 ---
 
 *Tempo de leitura: 4 minutos. Autor: Hugo S. Nascimento.*

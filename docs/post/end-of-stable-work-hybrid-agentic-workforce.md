@@ -12,6 +12,10 @@ description: "Why static office jobs are ending and how leaders turn AI pushback
 author: Hugo S. Nascimento
 image: assets/images/posts/end-of-stable-work-hybrid-agentic-workforce/cover.webp
 canvas_banner: true
+tldr: Flat-wage AI rollouts breed pushback. Without named sign-off and shared upside, specialists withhold tacit rules and stall production.
+tldr_points:
+- WRITER found 29% of staff and 44% of Gen Z sabotage AI rollouts while 95% of MIT NANDA pilots show zero P&L impact.
+- Bind sensitive writes to KYC-verified sign-off under ISO CG 40 47 and share throughput gains via margin-linked pay.
 ---
 
 *Reading time: 6 minutes. Author: Hugo S. Nascimento.*

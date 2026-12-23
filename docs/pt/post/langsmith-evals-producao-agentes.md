@@ -11,6 +11,10 @@ tags:
 description: "Como usar LangSmith, evals de trajetória e métricas de eficiência para medir agentes de IA antes que falhas cheguem ao usuário em produção."
 author: Hugo S. Nascimento
 image: assets/images/posts/langsmith-evals-production-agents/cover.webp
+tldr: Mais evals não geram agentes melhores; 500 testes genéricos criam teatro. Meça eficiência de trajetória além da acurácia binária.
+tldr_points:
+- 'Duas respostas certas variam 75% em latência: 6 passos em 14s contra a trajetória ideal paralela de 4 passos em 8s.'
+- Use LangSmith para depurar LangGraph, ou Langfuse MIT em VPC local para soberania LGPD e custo previsível em reais.
 ---
 
 *Tempo de leitura: 7 minutos. Autor: Hugo S. Nascimento.*

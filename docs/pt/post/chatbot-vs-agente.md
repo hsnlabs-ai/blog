@@ -9,6 +9,10 @@ tags:
 description: 'Diferenças críticas de arquitetura entre chatbots conversacionais e agentes corporativos em produção que alteram o estado de ERPs.'
 author: Hugo S. Nascimento
 image: assets/images/posts/chatbot-vs-agent/cover.webp
+tldr: Trinta chatbots de RH não executam uma transação no ERP. Revisar cada saída cria o Purgatório do Human-in-the-Loop e zera o ROI.
+tldr_points:
+- Se um analista aprova cada fatura no SAP ou Totvs, o custo de BPO continua igual e a latência da operação explode.
+- Máquinas de estados e schemas Pydantic rodam 95% da rotina sozinhos e escalam só os 5% de anomalias contratuais.
 ---
 
 *Tempo de leitura: 3 minutos. Autor: Hugo S. Nascimento.*

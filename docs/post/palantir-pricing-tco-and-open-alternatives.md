@@ -10,6 +10,10 @@ tags:
 description: "Auditing the total cost of ownership behind Palantir contracts, foreign exchange exposure, and how to build open ontologies without 7-figure licensing."
 author: Hugo S. Nascimento
 image: assets/images/posts/palantir-pricing-tco-and-open-alternatives/cover.webp
+tldr: Palantir's $4.475B revenue hides steep fees, with UK G-Cloud listing £3M org licenses. Open Python and MCP stacks cut TCO up to 80%.
+tldr_points:
+- Top 20 Palantir accounts average $93.9M, and G-Cloud lists £66k/core and £150k/qtr FDEs.
+- Pydantic, LangGraph, and MCP run in client VPCs over SAP and TOTVS with 100% IP.
 ---
 
 *Reading time: 8 minutes. Author: Hugo S. Nascimento.*

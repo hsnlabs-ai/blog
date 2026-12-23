@@ -10,6 +10,10 @@ description: Autonomous multimodal adjudication and real-time protocol arbitrage
   complex insurance claims and healthcare underwriting.
 author: Hugo S. Nascimento
 image: assets/images/posts/protocol-arbitrage-claims-underwriting/cover.webp
+tldr: Manual TISS and TUSS billing traps 14% of hospital revenue in denials. Multimodal agents turn 3-week loss adjustment into 3 minutes.
+tldr_points:
+- Agents cross-check charts against insurer rules before submission to stop 12-15% leakage.
+- Automated photo inspection, parts lookup, and KYC checks cut review overhead by 80%.
 ---
 
 *Reading time: 4 minutes. Author: Hugo S. Nascimento.*

@@ -10,6 +10,10 @@ description: Economic and technical audit of runaway costs and execution risks c
   by unbounded stochastic AI on legacy enterprise infrastructure.
 author: Hugo S. Nascimento
 image: assets/images/posts/cost-legacy-it/cover.webp
+tldr: A 3% error rate made a firm spend $40k monthly on QA to save $20k. Legacy ERPs need ontology validation before any AI write commits.
+tldr_points:
+- SAP, Oracle, and AS/400 reject stochastic writes; presenting a prompt log fails compliance audits in regulated sectors.
+- Decoupling LLM proposals from executable ontology checks and isolated workers gets pilots out of permanent sandboxes.
 ---
 
 *Reading time: 3 minutes. Author: Hugo S. Nascimento.*

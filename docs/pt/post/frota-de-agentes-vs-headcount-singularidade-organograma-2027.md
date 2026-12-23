@@ -23,6 +23,10 @@ description: "O impacto da singularidade de Sam Altman no seu organograma em 202
 author: Hugo S. Nascimento
 image: assets/images/posts/agent-fleets-vs-headcount-singularity-org-chart-2027/cover.webp
 canvas_banner: true
+tldr: Enxames multiagentes sem freio amplificam erros em 17,2x e travam a DRE. Em 2027, vence a célula enxuta governando frotas curtas.
+tldr_points:
+- DeepMind e MIT mediram 17,2x mais erro em enxames sem líder vs 4,4x sob orquestração, e 60% dos times rodam Shadow AI.
+- Klarna cortou vagas e viu despesa subir 7,1%, e o Gartner prevê 40% rebaixando agentes e 50% recontratando até 2027.
 ---
 
 *Tempo de leitura: 8 minutos. Autor: Hugo S. Nascimento.*

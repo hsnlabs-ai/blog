@@ -11,6 +11,10 @@ tags:
 description: "Why autonomous agents fail when given raw SQL access, and how to bind LangGraph state machines and executable ontologies to the Snowflake AI Data Cloud."
 author: Hugo S. Nascimento
 image: assets/images/posts/snowflake-ai-data-cloud-langgraph-agent-architecture/cover.webp
+tldr: Giving LLMs raw SQL over Snowflake burns compute credits and leaks cross-tenant data. Agents need LangGraph and typed MCP contracts.
+tldr_points:
+- 90% of pilots stall when unconstrained SQL hallucinates joins and bypasses Snowflake Row Access Policies.
+- Zero-copy Cortex Search pairs with LangGraph checkpoints and Pydantic v2 guards before writing to SAP or TOTVS.
 ---
 
 *Reading time: 8 minutes. Author: Hugo S. Nascimento.*

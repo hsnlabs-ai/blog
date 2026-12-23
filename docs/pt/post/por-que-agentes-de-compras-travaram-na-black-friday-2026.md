@@ -12,6 +12,10 @@ description: "Na Black Friday 2026, bloqueios anti-bot e telas web travaram agen
 author: Hugo S. Nascimento
 image: assets/images/posts/why-shopping-agents-failed-black-friday-2026/cover.webp
 canvas_banner: true
+tldr: Agentes de navegador fecharam só 0,4% da Black Friday 2026. Simular cliques em tela trava em firewalls e 42,8% de falhas no checkout.
+tldr_points:
+- Human Forward registrou 49% de bloqueios no firewall com robots.txt aberto, e só 23% confiam no pagamento.
+- Troque raspagem de HTML por contratos ACP, UCP e MCP Storefront com GTIN estruturado e token de pagamento delegado.
 ---
 
 *Tempo de leitura: 8 minutos. Autor: Hugo S. Nascimento.*

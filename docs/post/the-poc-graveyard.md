@@ -10,6 +10,10 @@ description: Root cause post-mortem on why ninety percent of enterprise AI proof
   of concept fail before reaching live production.
 author: Hugo S. Nascimento
 image: assets/images/posts/the-poc-graveyard/cover.webp
+tldr: Over 85% of AI pilots die on Monday morning. Sandbox PDF demos crash on dirty SAP schemas, 42-call tool loops, and zero write security.
+tldr_points:
+- A client lookup hit 42 consecutive tool calls and burned the monthly API budget in 3 days on unguarded loops.
+- Pre-compiled ontologies, finite state machines, and transaction replay tests clear CISO write-access blocks.
 ---
 
 *Reading time: 4 minutes. Author: Hugo S. Nascimento.*

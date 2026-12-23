@@ -11,6 +11,10 @@ tags:
 description: "Why manual prompt testing fails in enterprise production, and how to wire Braintrust evaluation suites and CI/CD regression gates into LangGraph agents."
 author: Hugo S. Nascimento
 image: assets/images/posts/braintrust-evals-cicd-langgraph-agent-architecture/cover.webp
+tldr: 90% of agent teams ship prompt changes on five-question vibe checks. Without CI/CD eval gates, silent regressions corrupt live ERPs.
+tldr_points:
+- Braintrust scores individual LangGraph node transitions and Pydantic v2 payloads against versioned golden datasets.
+- GitHub Actions blocks PR merges if schema or compliance drops below 100%, turning live failures into test cases.
 ---
 
 *Reading time: 8 minutes. Author: Hugo S. Nascimento.*

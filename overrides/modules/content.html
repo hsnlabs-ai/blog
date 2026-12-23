@@ -61,6 +61,20 @@
         {% endif %}
         {% endif %}
 
+        {% if page and page.file and not page.is_homepage and page.file.src_uri != 'index.md' and page.file.src_uri != 'pt/index.md' and page.meta and page.meta.tldr %}
+        <aside class="article-tldr-box" aria-label="TL;DR">
+            <div class="article-tldr-label">TL;DR</div>
+            <p class="article-tldr-lead">{{ page.meta.tldr }}</p>
+            {% if page.meta.tldr_points %}
+            <ul class="article-tldr-points">
+                {% for pt in page.meta.tldr_points %}
+                <li>{{ pt }}</li>
+                {% endfor %}
+            </ul>
+            {% endif %}
+        </aside>
+        {% endif %}
+
         {% if page and page.meta and page.meta.image %}
         <figure class="article-hero-figure">
             <img src="{{ page.meta.image|url }}" alt="{{ page.title }}" loading="eager" />

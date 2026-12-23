@@ -1866,4 +1866,50 @@ blockquote, .container.post blockquote {
   border-radius: 8px !important;
   padding: 14px 18px !important;
 }
+
+.article-tldr-box {
+  border: 1.25px solid #14181F !important;
+  border-left: 4px solid #52B4FD !important;
+  background: #F8F9F6 !important;
+  border-radius: 8px !important;
+  padding: 14px 18px !important;
+  margin: 1.25rem 0 1.6rem !important;
+  box-shadow: none !important;
+}
+
+.article-tldr-label {
+  font-family: var(--font-mono) !important;
+  font-size: 0.72rem !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.06em !important;
+  text-transform: uppercase !important;
+  color: #0284c7 !important;
+  margin-bottom: 0.4rem !important;
+}
+
+.article-tldr-lead {
+  font-family: var(--font-sans) !important;
+  font-size: 1rem !important;
+  font-weight: 600 !important;
+  line-height: 1.55 !important;
+  color: #14181F !important;
+  margin: 0 !important;
+}
+
+.article-tldr-points {
+  margin: 0.65rem 0 0 0 !important;
+  padding-left: 1.15rem !important;
+  font-family: var(--font-sans) !important;
+  font-size: 0.9rem !important;
+  line-height: 1.5 !important;
+  color: #334155 !important;
+}
+
+.article-tldr-points li {
+  margin-bottom: 0.3rem !important;
+}
+
+.article-tldr-points li:last-child {
+  margin-bottom: 0 !important;
+}
 /* === END PAPER WIREFRAME UI BLOG LAYER === */

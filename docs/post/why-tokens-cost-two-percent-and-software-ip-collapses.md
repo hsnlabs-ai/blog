@@ -12,6 +12,10 @@ description: "Token prices fell 725x, yet 94% of enterprise AI TCO sits in integ
 author: Hugo S. Nascimento
 image: assets/images/posts/why-tokens-cost-two-percent-and-software-ip-collapses/cover.webp
 canvas_banner: true
+tldr: Tokens are 2% of Year 1 AI TCO while coding agents wipe out CRUD SaaS moats. Defensible IP now sits in the 94% integration and ops layer.
+tldr_points:
+- 'Waxi Brasil puts Year 1 CRM agent TCO at R$ 115,200: 2% tokens, 4% infra, and 94% integration, data, and human ops.'
+- Cursor cloned its CMS in 3 days for $260, pushing real moats into operational ontologies and deterministic ERP links.
 ---
 
 *Reading time: 7 minutes. Author: Hugo S. Nascimento.*

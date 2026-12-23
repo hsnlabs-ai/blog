@@ -23,6 +23,10 @@ description: "OpenAI Skydive trades slow screenshot loops for continuous desktop
 author: Hugo S. Nascimento
 image: assets/images/posts/openai-skydive-end-of-busywork/cover.webp
 canvas_banner: true
+tldr: OpenAI Skydive clicks legacy screens at 300 actions a minute, turning a 70-point capability overhang into direct back-office compression.
+tldr_points:
+- GPT-6.1 Terra cuts OSWorld 2.1 runs from 11 min to 2 min at 26x speed, yet 6 of 24 retested safety harms reproduced.
+- Low-elasticity payroll and billing roles compress, while HR Specialists split between 95.6% task exposure and sign-off.
 ---
 
 *Reading time: 9 minutes. Author: Hugo S. Nascimento.*

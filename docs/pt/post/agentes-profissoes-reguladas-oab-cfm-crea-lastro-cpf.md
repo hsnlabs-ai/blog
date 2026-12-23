@@ -12,6 +12,10 @@ description: 'Como normas da OAB e do CFM e propostas no Confea em 2026 barram a
 author: Hugo S. Nascimento
 image: assets/images/posts/regulated-professions-ai-agents-council-accountability/cover.webp
 canvas_banner: true
+tldr: Conselhos de classe e seguradoras cortam automação sem dono. Setores regulados exigem separar preparo do agente e assinatura no CPF.
+tldr_points:
+- OAB/SP acionou a Enter e a Res. CFM 2.454/2026 vetou delegar diagnóstico, enquanto a Verisk excluiu IA das apólices.
+- Aprovação válida registra tempo real de exame, amostras e prazo que expira ao mudar modelo, prompt ou ferramenta.
 ---
 
 *Tempo de leitura: 6 minutos. Autor: Hugo S. Nascimento.*

@@ -9,6 +9,10 @@ tags:
 description: 'Post-mortem sobre a causa raiz de noventa por cento das provas de conceito de IA falharem antes da produção.'
 author: Hugo S. Nascimento
 image: assets/images/posts/the-poc-graveyard/cover.webp
+tldr: Mais de 85% dos pilotos de IA morrem na segunda-feira. Demo em PDF trava em SAP e Totvs, loops de 42 chamadas e veto de escrita do CISO.
+tldr_points:
+- Uma consulta de cliente disparou 42 chamadas seguidas e queimou a verba mensal de API em apenas 3 dias.
+- Ontologias pré-compiladas, máquinas de estados finitos e replay de transações destravam a revisão de segurança.
 ---
 
 *Tempo de leitura: 4 minutos. Autor: Hugo S. Nascimento.*

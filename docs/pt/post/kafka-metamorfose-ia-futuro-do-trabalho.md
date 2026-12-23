@@ -9,6 +9,10 @@ tags:
 description: 'Reflexão filosófica e econômica sobre a mercantilização do trabalho humano a luz da obra A Metamorfose e o avanço da automação por IA.'
 author: Hugo S. Nascimento
 image: assets/images/posts/kafka-metamorfose-ia-futuro-do-trabalho/cover.webp
+tldr: Medir pessoas pela velocidade de agentes recria o dilema de Gregor Samsa. A IA precisa eliminar burocracia mecânica, nunca o valor humano.
+tldr_points:
+- Agentes já leem contratos de 200 páginas e conciliam faturas sem fadiga em segundos.
+- O papel humano migra da digitação em planilhas para julgamento ético e arquitetura.
 ---
 
 *Tempo de leitura: 6 minutos. Autor: Hugo S. Nascimento.*

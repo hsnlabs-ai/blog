@@ -9,6 +9,10 @@ tags:
 description: 'Comparativo arquitetural entre a abordagem de lakehouse e a ontologia operacional em projetos corporativos de software agêntico.'
 author: Hugo S. Nascimento
 image: assets/images/posts/palantir-vs-databricks-agent-architecture/cover.webp
+tldr: Unity Catalog governa tabelas analíticas, não gravação em ERP. Agentes direto no Databricks sofrem 20s de latência e queimam DBUs.
+tldr_points:
+- Cinco etapas com 4s de consulta analítica travam sessões e não escrevem no legado.
+- A ontologia híbrida com Pydantic e MCP separa o lakehouse da escrita em SAP e TOTVS.
 ---
 
 *Tempo de leitura: 7 minutos. Autor: Hugo S. Nascimento.*

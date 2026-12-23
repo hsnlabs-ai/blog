@@ -11,6 +11,10 @@ tags:
 description: "Comparativo técnico de LangChain vs LangGraph e Deep Agents em produção no Brasil: escolha entre runtime determinístico, middleware ou harness completo."
 author: Hugo S. Nascimento
 image: assets/images/posts/langchain-vs-langgraph-vs-deep-agents/cover.webp
+tldr: LangGraph, LangChain e Deep Agents formam camadas empilhadas, não rivais. Errar a camada queima meses ou injeta risco no ERP.
+tldr_points:
+- 'LangChain e Deep Agents compilam sobre o LangGraph: use middleware no WhatsApp e StateGraph em alçadas de NF-e e PIX.'
+- O agente de GTM da LangChain roda ~10 mil tarefas semanais em Deep Agents, sendo 74% disparadas por eventos em fila.
 ---
 
 *Tempo de leitura: 8 minutos. Autor: Hugo S. Nascimento.*

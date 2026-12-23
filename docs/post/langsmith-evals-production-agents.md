@@ -11,6 +11,10 @@ tags:
 description: "How LangSmith observability, targeted trajectory evals, and efficiency ratios catch Deep Agents failures before they hit enterprise users."
 author: Hugo S. Nascimento
 image: assets/images/posts/langsmith-evals-production-agents/cover.webp
+tldr: More evals do not build safer agents; noisy tests breed benchmark theater. Measure trajectory efficiency ratios alongside correctness.
+tldr_points:
+- 'Two passing runs can differ by 75% in latency: 6 steps and 14 seconds versus the ideal 4-step parallel trajectory in 8s.'
+- Pick LangSmith for native LangGraph debugging or MIT-licensed Langfuse for in-VPC LGPD residency and flat infra costs.
 ---
 
 *Reading time: 7 minutes. Author: Hugo S. Nascimento.*

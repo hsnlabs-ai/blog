@@ -14,6 +14,10 @@ description: "Why sidelining staff breeds silent sabotage of agentic harnesses, 
 author: Hugo S. Nascimento
 image: assets/images/posts/silent-saboteurs-agent-harness-ownership/cover.webp
 canvas_banner: true
+tldr: Agent rollouts rot after week four when IT locks out domain experts. Without named sign-off and P&L credit, staff starve the harness.
+tldr_points:
+- LangChain lifted accuracy from 52.8% to 66.5% via harness edits alone, yet 29% of staff admit sabotaging unowned AI.
+- Pair Verified ID sign-offs and TTL drift gates with Department P&L attribution and bonus credits for rule curators.
 ---
 
 *Reading time: 7 minutes. Author: Hugo S. Nascimento.*

@@ -11,6 +11,10 @@ tags:
 description: "Por que agentes autônomos falham ao receber acesso SQL livre sobre tabelas Delta e como vincular máquinas de estado em LangGraph e ontologias executáveis ao Databricks Unity Catalog e Mosaic AI."
 author: Hugo S. Nascimento
 image: assets/images/posts/databricks-lakehouse-unity-catalog-langgraph-agent-architecture/cover.webp
+tldr: SQL livre sobre tabelas Delta no Databricks alucina joins e queima DBUs. Agentes em produção exigem LangGraph e contratos Pydantic.
+tldr_points:
+- 90% dos pilotos travam quando o modelo cruza Bronze, Silver e Gold sem contratos curados na camada Gold.
+- Unity Catalog aplica filtros de linha enquanto LangGraph e MCP validam regras antes de gravar no SAP e TOTVS.
 ---
 
 *Tempo de leitura: 8 minutos. Autor: Hugo S. Nascimento.*

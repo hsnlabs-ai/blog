@@ -13,6 +13,10 @@ tags:
 description: "Why an AI agent is defined by LLM-owned control flow, the six autonomy levels from chains to state machines, and what LangSmith observability requires in production."
 author: Hugo S. Nascimento
 image: assets/images/posts/what-are-ai-agents-enterprise-production/cover.webp
+tldr: McKinsey found 62% of firms test agents while under 10% scale. True agents let LLMs pick control flow inside bounded state machines.
+tldr_points:
+- Gartner projects over 40% of agentic projects canceled by 2027 from cost and risk gaps; pick the lowest autonomy tier.
+- LATAM Airlines cut 15% token overhead and dropped routing errors to 1% using a strict supervisor and LangSmith traces.
 ---
 
 *Reading time: 7 minutes. Author: Hugo S. Nascimento.*

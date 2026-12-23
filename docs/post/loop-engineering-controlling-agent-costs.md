@@ -11,6 +11,10 @@ tags:
 description: "How to stack the four loops of loop engineering with LangGraph and LangSmith to prevent runaway token burn, verify outputs, and compound reliability in production."
 author: Hugo S. Nascimento
 image: assets/images/posts/loop-engineering-controlling-agent-costs/cover.webp
+tldr: One unconstrained agent loop automates failure faster than work. Stack four loops across execution, graders, queues, and trace feedback.
+tldr_points:
+- Loop 2 RubricMiddleware catches errors before humans review PRs, but needs hard retry caps so edge cases stay cheap.
+- Event queues decouple verification from chat timeouts while LangSmith Engine turns production traces into harness fixes.
 ---
 
 *Reading time: 7 minutes. Author: Hugo S. Nascimento.*

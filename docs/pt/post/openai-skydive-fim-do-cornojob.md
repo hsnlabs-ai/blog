@@ -23,6 +23,10 @@ description: "O agente em vídeo e voz da OpenAI ataca tarefas repetitivas de te
 author: Hugo S. Nascimento
 image: assets/images/posts/openai-skydive-end-of-busywork/cover-pt.webp
 canvas_banner: true
+tldr: O Skydive opera telas sem API a 300 cliques por minuto e encerra o cornojob, mas sem trava no CPF multiplica o erro 26x mais rápido.
+tldr_points:
+- GPT-6.1 Terra reduz OSWorld 2.1 de 11 para 2 minutos, mas o System Card registrou 6 de 24 falhas ainda reproduzidas.
+- Cargos de folha e faturamento comprimem direto, e o Analista de RH se divide entre risco de corte e alçada no CPF.
 ---
 
 *Tempo de leitura: 9 minutos. Autor: Hugo S. Nascimento.*

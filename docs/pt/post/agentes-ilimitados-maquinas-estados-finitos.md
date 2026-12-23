@@ -9,6 +9,10 @@ tags:
 description: 'Auditoria de incidente de emergência e remédio de arquitetura para loops infinitos de chamadas em agentes por máquinas de estados finitos.'
 author: Hugo S. Nascimento
 image: assets/images/posts/unconstrained-agents-finite-state-machines/cover.webp
+tldr: Com 90% por etapa, um loop ReAct de 7 passos cai para 47% de sucesso. Um erro às 2h da manhã disparou 42 chamadas e queimou 30 dólares.
+tldr_points:
+- Por 8 minutos, o agente inventou IDs de clientes após um erro no banco até o limite da API cortar a conexão.
+- Máquinas de estados finitos tratam o LLM como motor de propostas, validado por guardas em Python e Pydantic.
 ---
 
 *Tempo de leitura: 4 minutos. Autor: Hugo S. Nascimento.*

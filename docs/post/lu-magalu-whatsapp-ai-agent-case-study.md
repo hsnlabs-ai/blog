@@ -11,6 +11,10 @@ tags:
 description: 'Case study examining how Magalu turned a public WhatsApp AI agent scope leak into a fast identity-layer defense, and the four pillars for enterprise agent governance.'
 author: Hugo S. Nascimento
 image: assets/images/posts/lu-magalu-whatsapp-ai-agent-case-study/cover.webp
+tldr: After Lu do Magalu debugged code on WhatsApp, identity checks tying CPF and phone stopped idle Meta Cloud API and LLM token burn.
+tldr_points:
+- Processing 9M+ chats and R$ 100M in sales at 3x app conversion required 18 months of multi-LLM engineering.
+- Replacing scolding blocklists with a semantic edge classifier, domain ontology, and LangGraph enables clean pivots.
 ---
 
 *Reading time: 8 minutes. Author: Hugo S. Nascimento.*

@@ -9,6 +9,10 @@ tags:
 description: 'Desmistificando os conceitos de ontologia e grafo de conhecimento em projetos corporativos de inteligência artificial e agentes autônomos.'
 author: Hugo S. Nascimento
 image: assets/images/posts/ontology-vs-knowledge-graph/cover.webp
+tldr: Confundir ontologia com grafo de conhecimento gera dados sem governança. A ontologia define as regras; o grafo guarda as instâncias vivas.
+tldr_points:
+- Sem contrato ontológico, o agente grava vínculos inválidos direto no Neo4j ou Neptune.
+- A camada de validação exige pedido aprovado e saldo livre antes de mutar o grafo.
 ---
 
 *Tempo de leitura: 6 minutos. Autor: Hugo S. Nascimento.*

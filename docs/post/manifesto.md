@@ -10,6 +10,10 @@ description: 'Foundational thesis of hsnlabs: building production-grade enterpri
   agent architectures on executable domain ontologies.'
 author: Hugo S. Nascimento
 image: assets/images/posts/manifesto/cover.webp
+tldr: After 1M+ daily agent interactions at Eva since 2023, I built hsnlabs to replace 100-slide decks with live production ontologies.
+tldr_points:
+- Production failures with raw SQL and drifting prompts forced rigid schemas and tracing.
+- Our 5-day Agentic Bootcamp ships working code over enterprise systems with full IP.
 ---
 
 *Reading time: 4 minutes. Author: Hugo S. Nascimento.*

@@ -9,6 +9,10 @@ tags:
 description: 'Passo a passo detalhado para desenhar, modelar e implantar ontologias corporativas funcionais para sistemas multiagente em produção.'
 author: Hugo S. Nascimento
 image: assets/images/posts/how-to-build-an-enterprise-ontology-from-scratch/cover.webp
+tldr: Começar um projeto de agentes pelo LLM ou banco vetorial inverte a engenharia. Modele 3 a 5 entidades com FSM e MCP antes do prompt.
+tldr_points:
+- Regras matemáticas barram somas erradas na entrada, e FSM com MCP trava pagamentos acima do teto de 10 mil dólares.
+- Debezium e Kafka mantêm SAP e PostgreSQL em sincronia, e testes adversariais bloqueiam saltos ilegais de estado.
 ---
 
 *Tempo de leitura: 8 minutos. Autor: Hugo S. Nascimento.*

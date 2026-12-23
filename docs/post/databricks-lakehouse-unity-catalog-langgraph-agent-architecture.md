@@ -11,6 +11,10 @@ tags:
 description: "Why autonomous agents fail when given unconstrained SQL over Delta tables, and how to bind LangGraph state machines and executable ontologies to Databricks Unity Catalog and Mosaic AI."
 author: Hugo S. Nascimento
 image: assets/images/posts/databricks-lakehouse-unity-catalog-langgraph-agent-architecture/cover.webp
+tldr: Giving LLMs raw SQL over Databricks Delta tables burns DBUs and hallucinates joins. Production agents need LangGraph and Pydantic.
+tldr_points:
+- 90% of Lakehouse pilots stall when models mix Bronze, Silver, and Gold tables instead of governed MCP contracts.
+- Unity Catalog enforces row filters while LangGraph checkpoints and MLflow guard writes to SAP, TOTVS, and Salesforce.
 ---
 
 *Reading time: 8 minutes. Author: Hugo S. Nascimento.*

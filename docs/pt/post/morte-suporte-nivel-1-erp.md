@@ -9,6 +9,10 @@ tags:
 description: 'Como agentes operacionais com compreensão de regras de negócio estão tornando obsoletas as mesas terceirizadas de atendimento de ERP.'
 author: Hugo S. Nascimento
 image: assets/images/posts/death-of-tier-1-erp-helpdesk/cover.webp
+tldr: Mais de 70% dos pacotes de suporte ERP pagam ajustes simples de CFOP e lote. Agentes MCP corrigem em 200ms e cortam até 85% das horas.
+tldr_points:
+- Chamados no SAP, TOTVS e AD levam 24h a 72h enquanto ITSM cobra por assento mais 30% a 60% por módulos de IA.
+- Agentes headless em LangGraph e Pydantic corrigem em 200ms a 5s com trilha criptográfica e zero taxa por assento.
 ---
 
 *Tempo de leitura: 6 minutos. Autor: Hugo S. Nascimento.*

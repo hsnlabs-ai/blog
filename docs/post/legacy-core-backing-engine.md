@@ -10,6 +10,10 @@ description: Why legacy core transaction systems remain the indispensable founda
   powering autonomous enterprise agents.
 author: Hugo S. Nascimento
 image: assets/images/posts/legacy-core-backing-engine/cover.webp
+tldr: Rewriting 30-year COBOL, SAP ECC, or Protheus cores drags 7 to 10 years and runs 300% over budget. Keep the engine and wrap the human UI.
+tldr_points:
+- Legacy code holds decades of undocumented tax rules, union exceptions, and edge cases.
+- Agents parse emails and PDFs against an ontology, committing straight to legacy APIs.
 ---
 
 *Reading time: 4 minutes. Author: Hugo S. Nascimento.*

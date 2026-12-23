@@ -9,6 +9,10 @@ tags:
 description: 'Por que decks genéricos de estratégia de consultorias tradicionais falham em entregar software agêntico em ambientes corporativos complexos.'
 author: Hugo S. Nascimento
 image: assets/images/posts/five-day-architecture-sprint/cover.webp
+tldr: Slides de Big 4 ignoram APIs do SAP de 8 segundos e levam 80% dos pilotos ao fracasso. Um sprint de 5 dias prova o código antes.
+tldr_points:
+- Estudos da RAND e Berkeley mostram por que descobertas de 60 a 120 dias falham ao tocar schemas do SAP e TOTVS.
+- Em 120 horas, entregamos protótipo LangGraph e MCP testado sob ataque, abatendo 100% do sprint no contrato final.
 ---
 
 *Tempo de leitura: 6 minutos. Autor: Hugo S. Nascimento.*

@@ -12,6 +12,10 @@ description: "Why per-seat SaaS pricing breaks in 2027 as AI agents bypass UI fo
 author: Hugo S. Nascimento
 image: assets/images/posts/end-of-saas-per-seat-pricing-2027/cover.webp
 canvas_banner: true
+tldr: When agents run ERPs via MCP, 100 clerk logins shrink to 3 managers. Per-seat SaaS breaks, and named sign-off becomes the scarce unit.
+tldr_points:
+- Growth Unhinged shows only 5% of investors back per-seat pricing, as AI gross margins compress to 50% to 60%.
+- Headless MCP pipelines cut the Dual Bleed and anchor liability on KYC-verified sign-off under ISO CG 40 47.
 ---
 
 *Reading time: 6 minutes. Author: Hugo S. Nascimento.*

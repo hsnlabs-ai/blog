@@ -10,6 +10,10 @@ tags:
 description: "Detailed case study on how Cleveland Clinic eliminated spreadsheet bottlenecks and cut bed capacity calculation time by 75% using operational ontologies."
 author: Hugo S. Nascimento
 image: assets/images/posts/cleveland-clinic-case-study-operational-agents/cover.webp
+tldr: Cleveland Clinic replaced morning bed spreadsheets across 6,600 beds with an operational ontology, cutting capacity math time by 75%.
+tldr_points:
+- Hourly RAG goes stale as vitals shift; binding Epic EHR and Kronos into typed bed invariants prevents clinical risk.
+- Audited Foundry deployment across 23 hospitals lifted daily patient transfers over 10% without adding physical beds.
 ---
 
 *Reading time: 5 minutes. Author: Hugo S. Nascimento.*

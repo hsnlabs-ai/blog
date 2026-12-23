@@ -10,6 +10,10 @@ tags:
 description: "Inside Palantir AIP bootcamps: how operational ontologies compress 9-month AI pilots into 5-day production systems, plus open-source alternatives."
 author: Hugo S. Nascimento
 image: assets/images/posts/palantir-aip-bootcamp-operational-ontology/cover.webp
+tldr: 85% of AI pilots die wiring LLMs to raw SQL. Palantir proved 5-day ontology sprints work, and open Python stacks replicate them.
+tldr_points:
+- Tampa General cut patient placement delays 83% and PACU holds 28% via ontology rules.
+- An open Python, Pydantic, LangGraph, and MCP sprint avoids seven-figure lock-in.
 ---
 
 *Reading time: 7 minutes. Author: Hugo S. Nascimento.*

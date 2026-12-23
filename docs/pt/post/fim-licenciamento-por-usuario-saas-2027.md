@@ -12,6 +12,10 @@ description: "A partir de 2027, agentes de IA vão operar softwares corporativos
 author: Hugo S. Nascimento
 image: assets/images/posts/end-of-saas-per-seat-pricing-2027/cover.webp
 canvas_banner: true
+tldr: Quando agentes operam ERPs via MCP, 100 logins humanos viram 3 gerentes. A licença por usuário quebra e a alçada no CPF vira o centro.
+tldr_points:
+- Levantamento Growth Unhinged mostra só 5% dos investidores defendendo assento, com margens de IA em 50% a 60%.
+- Contratos MCP encerram o duplo sangramento de licença e folha, exigindo assinatura no CPF sobre o assento agêntico.
 ---
 
 *Tempo de leitura: 6 minutos. Autor: Hugo S. Nascimento.*

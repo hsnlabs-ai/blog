@@ -11,6 +11,10 @@ tags:
 description: 'Estudo de caso sobre o incidente da Lu do Magalu no WhatsApp, a resposta rápida com trava de CPF na camada de identidade e os quatro pilares para sustentar agentes em escala.'
 author: Hugo S. Nascimento
 image: assets/images/posts/lu-magalu-whatsapp-ai-agent-case-study/cover.webp
+tldr: Após a Lu do Magalu corrigir código no WhatsApp, travar a entrada por CPF e telefone estancou a queima de tokens e janelas na Meta API.
+tldr_points:
+- Com 9 milhões de conversas e R$ 100 milhões em vendas, a trava de CPF preservou o funil real de compra no WhatsApp.
+- Trocar bloqueios rígidos por classificador na borda, ontologia de domínio e LangGraph sustenta o pivot comercial.
 ---
 
 *Tempo de leitura: 8 minutos. Autor: Hugo S. Nascimento.*

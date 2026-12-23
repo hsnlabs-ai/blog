@@ -24,6 +24,10 @@ description: "Inside Hermes Agent v1.0.0 The Olympus Release: redesigned Desktop
 author: Hugo S. Nascimento
 image: assets/images/posts/hermes-agent-v1-olympus-release-openclaw-future-of-work/cover.webp
 canvas_banner: true
+tldr: Hermes Agent v1.0 turns fragile scripts into always-on infra with auto prompt caching, resumable subagents, and main-branch safety locks.
+tldr_points:
+- Olympus ships 22,110 commits, redesigned Desktop, remote machine access, and 2,918 plugins saving 2,600 tokens/call.
+- Unattended cron and webhook runs block main pushes by default, separating personal leverage from enterprise risk.
 ---
 
 *Reading time: 8 minutes. Author: Hugo S. Nascimento.*

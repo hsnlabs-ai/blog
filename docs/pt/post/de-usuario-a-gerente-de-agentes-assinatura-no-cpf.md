@@ -12,6 +12,10 @@ description: "Como o profissional de escritório passa de usuário de chat a ger
 author: Hugo S. Nascimento
 image: assets/images/posts/from-ai-user-to-agent-manager-cpf-accountability/cover.webp
 canvas_banner: true
+tldr: Projetos de IA travam às 9h, não no modelo. Todo agente em produção exige um CPF assinando pelas alçadas e dividindo o ganho gerado.
+tldr_points:
+- Separe grupos abertos de fluxos determinísticos em ERP com assinatura no CPF via Datavalid, e-CPF ou PAdES no Gov.br.
+- Trave a aprovação com validade que expira se modelo ou regra mudar, somando bônus variável para evitar sabotagem.
 ---
 
 *Tempo de leitura: 7 minutos. Autor: Hugo S. Nascimento.*

@@ -10,6 +10,10 @@ tags:
 description: "Framework de arquitetura em 10 blocos para desenhar sistemas de IA corporativa antes de escrever código. Atualizado em outubro de 2026."
 author: "Hugo S. Nascimento"
 image: "assets/images/posts/the-agentic-pilot-canvas-v1-4/cover.webp"
+tldr: Sem especificação, pilotos morrem antes do deploy. O canvas em 10 blocos trava ontologia, alçada no CPF e ROI antes do código.
+tldr_points:
+- A cadeia de 10 blocos separa cálculo fiscal em código de leitura por IA antes de integrar SAP, TOTVS ou Salesforce.
+- O rollout só libera verba definitiva após validar centenas de testes em sandbox de 5 dias com ganho líquido na DRE.
 ---
 
 *Tempo de leitura: 5 minutos. Autor: Hugo S. Nascimento.*

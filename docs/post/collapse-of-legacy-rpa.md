@@ -10,6 +10,10 @@ description: Why brittle screen-recording bots are collapsing in enterprise envi
   and how production agent architectures replace them.
 author: Hugo S. Nascimento
 image: assets/images/posts/collapse-of-legacy-rpa/cover.webp
+tldr: Screen-scraping RPA breaks whenever an ERP button shifts three pixels. Headless MCP agents cut infra and license costs over 80%.
+tldr_points:
+- Audited clients paid $60k monthly fixing broken UiPath selectors on Windows VM farms across SAP and TOTVS Protheus.
+- Headless Python and LangGraph agents talk REST and RFC/BAPI directly, surviving UI redesigns with 10x throughput.
 ---
 
 *Reading time: 6 minutes. Author: Hugo S. Nascimento.*

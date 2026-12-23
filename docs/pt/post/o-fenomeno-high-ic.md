@@ -10,6 +10,10 @@ tags:
 description: 'Por que medir capacidade operacional pelo tamanho da equipe perdeu o sentido com a chegada dos agentes de inteligência artificial corporativos.'
 author: Hugo S. Nascimento
 image: assets/images/posts/the-high-ic-phenomenon/cover.webp
+tldr: Tamanho de equipe não mede mais produtividade. Com agentes, o especialista sênior entrega no nível de diretoria sem chefiar ninguém.
+tldr_points:
+- Dados do Levels.fyi mostram que High ICs ganham 35% a 55% acima de seniores comuns, mais 19% dominando agentes.
+- Como Jensen Huang na Nvidia, núcleos enxutos com agentes cortam cinco camadas de alinhamento no jurídico e finanças.
 ---
 
 *Tempo de leitura: 7 minutos. Autor: Hugo S. Nascimento.*

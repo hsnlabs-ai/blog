@@ -9,6 +9,10 @@ tags:
 description: 'Tese fundadora da hsnlabs: construindo arquiteturas de agentes enterprise sobre ontologias executáveis de domínio.'
 author: Hugo S. Nascimento
 image: assets/images/posts/manifesto/cover.webp
+tldr: Após mais de 1 milhão de interações diárias na Eva desde 2023, criei a hsnlabs para trocar decks de 100 slides por ontologias em produção.
+tldr_points:
+- Falhas reais com SQL aberto e prompts instáveis forçaram schemas e máquinas de estado.
+- Nosso Agentic Bootcamp entrega código funcional em ambientes corporativos sem lock-in.
 ---
 
 *Tempo de leitura: 4 minutos. Autor: Hugo S. Nascimento.*

@@ -10,6 +10,10 @@ tags:
 description: 'Por que empurrar desconhecidos por taxas fixas de funil falha em micro nichos e como construir gravidade do mercado em B2B.'
 author: Hugo S. Nascimento
 image: assets/images/posts/gtm-less-funnel-more-market-gravity/cover.webp
+tldr: Funis lineares não têm memória e secam na sexta-feira. Gravidade do mercado transforma clientes em produção em planetas que atraem luas.
+tldr_points:
+- Mais de 1 milhão de interações e 14.881 seguidores no LinkedIn vieram de consistência técnica, nunca de cadência fria.
+- 'Com metade da agenda em artigos e papos reais, o funil vira régua: 30 conversas rendem 10 reuniões e 1 cliente mensal.'
 ---
 
 *Tempo de leitura: 7 minutos. Autor: Hugo S. Nascimento.*

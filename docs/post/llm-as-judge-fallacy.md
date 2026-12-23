@@ -10,6 +10,10 @@ description: Structural vulnerabilities and compliance liabilities of relying on
   LLM evaluators to audit critical financial decisions.
 author: Hugo S. Nascimento
 image: assets/images/posts/llm-as-judge-fallacy/cover.webp
+tldr: A vendor pitched 99.2% banking accuracy by grading GPT-4 with GPT-4. Circular LLM scoring hides tail risks that trigger audit fines.
+tldr_points:
+- A single comma edit in an evaluator prompt can swing accuracy scores by 15 points.
+- A 4.8 out of 5 average can mask illegal transfers or PII leaks in 2% of transactions.
 ---
 
 *Reading time: 4 minutes. Author: Hugo S. Nascimento.*

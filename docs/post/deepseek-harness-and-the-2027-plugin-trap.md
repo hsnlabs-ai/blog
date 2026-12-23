@@ -12,6 +12,10 @@ description: "Why open-source plugin runtimes like DeepSeek Harness accelerate F
 author: Hugo S. Nascimento
 image: assets/images/posts/deepseek-harness-and-the-2027-plugin-trap/cover.webp
 canvas_banner: true
+tldr: Open plugin runtimes like DeepSeek Harness speed up demos, then open production hosts to CVE escapes and supply-chain worms via plugins.
+tldr_points:
+- CVE-2026-82533 scored CVSS 9.4 on sandbox escape, while CSA found 76 malicious skills and 534 critical flaws in 3,984.
+- Keep plugin runtimes in staging and isolate production tools in ephemeral containers gated by OWASP ASI-04 AI-BOMs.
 ---
 
 *Reading time: 7 minutes. Author: Hugo S. Nascimento.*

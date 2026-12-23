@@ -11,6 +11,10 @@ tags:
 description: "Why long-running enterprise agents fail from bloated context windows, and how write, select, compress, and isolate strategies in LangGraph control cost and accuracy."
 author: Hugo S. Nascimento
 image: assets/images/posts/context-engineering-enterprise-agents/cover.webp
+tldr: Pilots pass turn 1 and break by turn 12 as bloated context poisons reasoning. Write, select, compress, and isolate context in LangGraph.
+tldr_points:
+- Uncurated ERP payloads trigger poisoning, distraction, confusion, and clash; bigger windows only raise token bills.
+- Semantic tool RAG triples selection accuracy, while E2B sandboxes and LangGraph state fields isolate noisy payloads.
 ---
 
 *Reading time: 8 minutes. Author: Hugo S. Nascimento.*

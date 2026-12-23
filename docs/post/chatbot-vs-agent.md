@@ -10,6 +10,10 @@ description: Critical architectural differences between conversational chatbots 
   production enterprise agents mutating live ERP state.
 author: Hugo S. Nascimento
 image: assets/images/posts/chatbot-vs-agent/cover.webp
+tldr: Policy chatbots execute zero ERP work. BPO replacement fails when per-step approvals trap teams in Human-in-the-Loop Purgatory.
+tldr_points:
+- Approving every invoice match keeps labor flat and spikes latency, erasing the ROI of canceling BPO contracts.
+- Bounded state machines and Pydantic schemas run 95% of routine SAP or Totvs work and escalate only the 5% anomalies.
 ---
 
 *Reading time: 3 minutes. Author: Hugo S. Nascimento.*

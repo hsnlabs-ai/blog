@@ -10,6 +10,10 @@ tags:
 description: "Step-by-step engineering architecture to build an operational business ontology in pure Python using Pydantic schemas and Model Context Protocol actions without proprietary lock-in."
 author: Hugo S. Nascimento
 image: assets/images/posts/how-to-build-operational-ontology-python-mcp/cover.webp
+tldr: Enterprise ontologies do not need seven-figure contracts. Pydantic v2, MCP gateways, and LangGraph enforce the exact same guards.
+tldr_points:
+- Pydantic contracts reject bad inputs at serialization, before any ERP write executes.
+- MCP action gates enforce $5,000 dual sign-off and $50,000 executive escalation rules.
 ---
 
 *Reading time: 6 minutes. Author: Hugo S. Nascimento.*

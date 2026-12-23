@@ -12,6 +12,10 @@ description: "Why standard AI vendor contracts leave deployers exposed, and how 
 author: Hugo S. Nascimento
 image: assets/images/posts/when-an-ai-agent-fails-who-is-accountable/cover.webp
 canvas_banner: true
+tldr: Vendor contracts cap AI payouts and leave risk on the buyer. Without named live authority and governance logs, your balance sheet pays.
+tldr_points:
+- CodeX data shows 88% of AI vendors cap liability and 17% warrant compliance, while EU rules presume defect on gaps.
+- Log active policy, tool call, and human sign-off with drift expiry to meet IMDA, CA SB 947, and EU 6-month retention.
 ---
 
 *Reading time: 7 minutes. Author: Hugo S. Nascimento.*

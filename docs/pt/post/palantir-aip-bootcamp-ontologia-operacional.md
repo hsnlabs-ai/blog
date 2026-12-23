@@ -9,6 +9,10 @@ tags:
 description: 'Estudo aprofundado dos princípios de arquitetura do Palantir AIP e por que sua abordagem ontológica é a única que sobrevive em produção corporativa.'
 author: Hugo S. Nascimento
 image: assets/images/posts/palantir-aip-bootcamp-operational-ontology/cover.webp
+tldr: 85% dos pilotos de IA morrem ao ligar LLMs direto em SQL. Bootcamps de 5 dias com ontologia aberta replicam o modelo Palantir sem lock-in.
+tldr_points:
+- O Tampa General cortou 83% do atraso em leitos e 28% da retenção pós-anestésica.
+- Python, Pydantic, LangGraph e MCP entregam código do cliente sobre SAP e TOTVS.
 ---
 
 *Tempo de leitura: 7 minutos. Autor: Hugo S. Nascimento.*

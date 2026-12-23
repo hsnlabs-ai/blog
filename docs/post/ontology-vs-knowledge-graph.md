@@ -11,6 +11,10 @@ tags:
 description: "The architectural distinction between ontologies and knowledge graphs in enterprise AI systems: schemas versus instances, preventing graph drift, and building hybrid neuro-symbolic stacks."
 author: Hugo S. Nascimento
 image: assets/images/posts/ontology-vs-knowledge-graph/cover.webp
+tldr: Confusing ontologies with knowledge graphs breeds unindexed graph drift. The ontology compiles rules; the graph stores live facts.
+tldr_points:
+- Without schema invariants, LLMs invent arbitrary edges and corrupt Neo4j taxonomies.
+- Validation contracts block a $50,000 invoice from linking to a $12,000 PO balance.
 ---
 
 *Reading time: 12 minutes. Author: Hugo S. Nascimento.*

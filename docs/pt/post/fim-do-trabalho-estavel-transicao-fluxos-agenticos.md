@@ -12,6 +12,10 @@ description: "Por que o emprego de escritório baseado em cliques repetitivos ac
 author: Hugo S. Nascimento
 image: assets/images/posts/end-of-stable-work-hybrid-agentic-workforce/cover.webp
 canvas_banner: true
+tldr: Pedir para o analista treinar o agente no salário fixo trava a operação. Sem lastro humano e ganho dividido, a equipe freia o fluxo.
+tldr_points:
+- Pesquisa WRITER aponta 29% dos profissionais e 44% da Geração Z sabotando a IA sob medo de cortes sem contrapartida.
+- Fluxos híbridos multiplicam entregas de 5x a 20x quando o especialista assina pelos desvios e recebe bônus no ganho.
 ---
 
 *Tempo de leitura: 6 minutos. Autor: Hugo S. Nascimento.*

@@ -24,6 +24,10 @@ description: "Novidades do Hermes Agent v1.0.0 The Olympus Release: novo visual,
 author: Hugo S. Nascimento
 image: assets/images/posts/hermes-agent-v1-olympus-release-openclaw-future-of-work/cover.webp
 canvas_banner: true
+tldr: O Hermes Agent v1.0 tira os agentes do experimento de terminal com cache automático, subagentes resilientes e trava contra push na main.
+tldr_points:
+- Versão Olympus soma 22.110 commits, novo Desktop, acesso remoto autorizado e 2.918 plugins com 2.600 tokens a menos.
+- Rotinas e webhooks sem humano bloqueiam merge e push na main por padrão, alinhando escala individual e alçada.
 ---
 
 *Tempo de leitura: 8 minutos. Autor: Hugo S. Nascimento.*

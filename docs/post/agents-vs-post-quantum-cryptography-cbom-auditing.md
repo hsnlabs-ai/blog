@@ -12,6 +12,10 @@ description: "How engineering teams deploy read-only discovery agents, OWASP Cyc
 author: Hugo S. Nascimento
 image: assets/images/posts/agents-vs-post-quantum-cryptography-cbom-auditing/cover.webp
 canvas_banner: true
+tldr: Post-quantum migration stalls on repo blindness, not math. Read-only agents map CycloneDX CBOMs while engineers gate every key change.
+tldr_points:
+- NIST IR 8547 deprecates RSA and ECDSA after 2030, while EO 14412 sets 2030 to 2031 deadlines for critical systems.
+- Event-driven read-only MCP agents generate ECMA-424 CBOMs for deterministic triage and strict HITL pull-request gates.
 ---
 
 *Reading time: 6 minutes. Author: Hugo S. Nascimento.*

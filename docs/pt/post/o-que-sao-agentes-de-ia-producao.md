@@ -20,6 +20,10 @@ keywords:
 description: "Entenda o que é agente de IA além de chatbots, os seis níveis de autonomia e como combinar LangGraph, Deep Agents e LangSmith em produção."
 author: Hugo S. Nascimento
 image: assets/images/posts/what-are-ai-agents-enterprise-production/cover.webp
+tldr: A McKinsey viu 62% testando agentes, mas só 10% em escala. Agente real deixa o LLM decidir o fluxo, preso a máquinas de estado.
+tldr_points:
+- O Gartner prevê mais de 40% dos projetos cancelados até 2027 por custo e risco; adote o menor nível de autonomia útil.
+- A LATAM cortou 15% de custo em tokens e baixou erros de rota para 1% centralizando o supervisor sobre rastros LangSmith.
 ---
 
 *Tempo de leitura: 8 minutos. Autor: Hugo S. Nascimento.*

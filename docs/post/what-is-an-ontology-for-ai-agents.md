@@ -11,6 +11,10 @@ tags:
 description: "What an ontology for AI agents actually does in production: map business invariants into executable code, prevent hallucinations, and govern actions."
 author: Hugo S. Nascimento
 image: assets/images/posts/what-is-an-ontology-for-ai-agents/cover.webp
+tldr: Over 90% of multi-agent pilots collapse within 3 months without an ontology. System prompts drift; compiled invariants block bad writes.
+tldr_points:
+- An operational ontology binds live CDC state, Decimal arithmetic, and finite state machines via MCP action contracts.
+- Python, Pydantic, and FastMCP let teams safely delegate up to 80% of Tier-1 and Tier-2 ops without Palantir lock-in.
 ---
 
 *Reading time: 14 minutes. Author: Hugo S. Nascimento.*

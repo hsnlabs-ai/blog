@@ -10,6 +10,10 @@ description: How to detect and guard production agent workflows against silent r
   breaks caused by upstream schema and API drift.
 author: Hugo S. Nascimento
 image: assets/images/posts/integration-drift/cover.webp
+tldr: An unannounced model update broke a 3-week AP batch at 3 AM with hundreds of 500 errors. Prompts never replace strict API contracts.
+tldr_points:
+- Minor model updates turn integer IDs into strings or swap enum labels without warning.
+- Strict Pydantic parsing and FSM transition guards sanitize outputs before DB writes.
 ---
 
 *Reading time: 3 minutes. Author: Hugo S. Nascimento.*

@@ -10,6 +10,10 @@ tags:
 description: "Architectural breakdown comparing analytical lakehouses against operational ontologies for mission-critical enterprise AI agents."
 author: Hugo S. Nascimento
 image: assets/images/posts/palantir-vs-databricks-agent-architecture/cover.webp
+tldr: Databricks Unity Catalog governs tables, not ERP writes. Running agents on Delta lakes hits 20s latency and burns compute credits.
+tldr_points:
+- Five reasoning steps over 4-second warehouse cold starts stall sessions and spike bills.
+- A hybrid execution plane puts Pydantic and MCP between Databricks and SAP or TOTVS.
 ---
 
 *Reading time: 7 minutes. Author: Hugo S. Nascimento.*

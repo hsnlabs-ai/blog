@@ -10,6 +10,10 @@ description: Why vector similarity retrieval corrupts arithmetic precision and l
   integrity in enterprise financial ERPs.
 author: Hugo S. Nascimento
 image: assets/images/posts/why-rag-breaks-on-erp/cover.webp
+tldr: In corporate finance, 95% accuracy equals broken. Cosine similarity cannot join SAP tables, zero out ledgers, or isolate fiscal dates.
+tldr_points:
+- Chunking a ledger drops 3 of 10 line items and pulls two-year-old tax rules alongside current vendor invoices.
+- Pre-compiled ontologies, parameterized query templates, and Pydantic assertions verify ledger math before output.
 ---
 
 *Reading time: 4 minutes. Author: Hugo S. Nascimento.*

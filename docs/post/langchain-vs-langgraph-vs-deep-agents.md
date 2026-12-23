@@ -11,6 +11,10 @@ tags:
 description: "Compare LangChain, LangGraph, and Deep Agents in enterprise production. Learn when to choose runtime determinism, middleware loops, or an agent harness."
 author: Hugo S. Nascimento
 image: assets/images/posts/langchain-vs-langgraph-vs-deep-agents/cover.webp
+tldr: LangGraph, LangChain, and Deep Agents are stacked layers, not rivals. Choosing the wrong one burns months or breaks ERP compliance.
+tldr_points:
+- Both create_agent and create_deep_agent compile to LangGraph, trading fixed StateGraph determinism for built-in agency.
+- LangChain's GTM agent runs ~10,000 weekly tasks on Deep Agents, while SAP credit gates stay deterministic in LangGraph.
 ---
 
 *Reading time: 8 minutes. Author: Hugo S. Nascimento.*

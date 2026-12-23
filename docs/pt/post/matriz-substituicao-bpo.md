@@ -9,6 +9,10 @@ tags:
 description: 'Framework quantitativo analisando economia unitária, métricas operacionais e impacto na margem ao substituir contratos de BPO por agentes de software.'
 author: Hugo S. Nascimento
 image: assets/images/posts/bpo-replacement-matrix/cover.webp
+tldr: Terceirização por horas perde margem em 13 verticais de BPO. Agentes com máquina de estados cortam custos unitários de 75% a 95%.
+tldr_points:
+- Conformidade de terceiros cai 95% no custo unitário, tesouraria e cálculos judiciais caem 90% e folha CLT cai 85%.
+- Modelos sugerem ações em réplicas isoladas com MCP, mas só máquinas de estados finitos gravam nos bancos centrais.
 ---
 
 *Tempo de leitura: 6 minutos. Autor: Hugo S. Nascimento.*

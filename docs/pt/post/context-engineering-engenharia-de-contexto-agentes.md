@@ -11,6 +11,10 @@ tags:
 description: "Como context engineering em LangGraph aplica escrever, selecionar, comprimir e isolar contexto em ERPs brasileiros para cortar desperdício de tokens em USD e proteger dados sob LGPD."
 author: Hugo S. Nascimento
 image: assets/images/posts/context-engineering-enterprise-agents/cover.webp
+tldr: Pilotos passam no primeiro turno e quebram no décimo segundo com janela inchada. Escreva, selecione, comprima e isole no LangGraph.
+tldr_points:
+- Payloads brutos de SAP e Totvs geram envenenamento, distração, confusão e conflito; janelas maiores só encarecem o USD.
+- RAG em descrições de ferramentas triplica a acurácia de seleção, enquanto LangMem e sandboxes isolam dados sob a LGPD.
 ---
 
 *Tempo de leitura: 8 minutos. Autor: Hugo S. Nascimento.*

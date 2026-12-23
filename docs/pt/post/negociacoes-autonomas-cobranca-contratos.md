@@ -10,6 +10,10 @@ tags:
 description: 'Como agentes operacionais com ontologia e máquinas de estados finitos automatizam negociação de cobrança e aditamentos contratuais sem erro.'
 author: Hugo S. Nascimento
 image: assets/images/posts/autonomous-negotiations-collections-contracts/cover.webp
+tldr: Chatbot em cobrança promete desconto proibido. Cercar o modelo com ontologia e FSM derrubou o acordo de 4 dias para 7 minutos.
+tldr_points:
+- Em mais de 50 mil operações financeiras, o custo por contrato caiu 82% com zero acordos fora da matriz de crédito.
+- Máquina de estados e verificação em dois fatores gravam logs criptográficos antes de qualquer baixa no ERP.
 ---
 
 *Tempo de leitura: 5 minutos. Autor: Hugo S. Nascimento.*

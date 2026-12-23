@@ -9,6 +9,10 @@ tags:
 description: 'Por que a busca vetorial por similaridade corrompe a precisão aritmética e a integridade de livros contábeis em ERPs.'
 author: Hugo S. Nascimento
 image: assets/images/posts/why-rag-breaks-on-erp/cover.webp
+tldr: Em finanças corporativas, 95% de acerto equivale a estar quebrado. Busca vetorial não une tabelas do SAP nem fecha partidas dobradas.
+tldr_points:
+- Fatiar o livro contábil em chunks resgata 7 de 10 itens e mistura regras antigas de retenção fiscal do SPED.
+- Ontologias pré-compiladas, templates parametrizados e asserções em Pydantic validam saldos antes do retorno.
 ---
 
 *Tempo de leitura: 4 minutos. Autor: Hugo S. Nascimento.*

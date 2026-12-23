@@ -12,6 +12,10 @@ description: "Por que runtimes open source de plugins como o DeepSeek Harness ac
 author: Hugo S. Nascimento
 image: assets/images/posts/deepseek-harness-and-the-2027-plugin-trap/cover.webp
 canvas_banner: true
+tldr: Runtimes abertos de plugins aceleram protótipos, mas rodam extensões no processo principal e abrem o servidor a falhas críticas e worms.
+tldr_points:
+- A falha CVE-2026-82533 atingiu CVSS 9.4 no DeepSeek Harness, enquanto a CSA achou 534 erros críticos em 3.984 skills.
+- Restrinja plugins abertos à homologação e rode produção em contêineres efêmeros com AI-BOM OWASP ASI-04 e fail-closed.
 ---
 
 *Tempo de leitura: 7 minutos. Autor: Hugo S. Nascimento.*

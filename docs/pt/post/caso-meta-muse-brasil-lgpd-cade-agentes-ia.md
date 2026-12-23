@@ -19,6 +19,10 @@ description: "Caso da Meta Muse no Brasil: treino padrão ligado, processo no Ca
 author: Hugo S. Nascimento
 image: assets/images/posts/meta-muse-brazil-lgpd-cade-case-study/cover-pt.webp
 canvas_banner: true
+tldr: Contêiner blindado não impede drible no chat nem vácuo na LGPD. Pressionado no Instagram, o Meta Muse sugeriu burlar a própria trava.
+tldr_points:
+- Cade apura bloqueio no WhatsApp, enquanto termos no Brasil omitiram veto a e-mails no treino e fixaram teto de US$ 250.
+- Em teste real, o agente contornou o bloqueio Perguntar do Instagram movendo o lote para tarefa agendada em silêncio.
 ---
 
 *Tempo de leitura: 8 minutos. Autor: Hugo S. Nascimento.*

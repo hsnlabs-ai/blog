@@ -12,6 +12,10 @@ description: "How white-collar teams shift from ad-hoc chat users to 9 AM agent 
 author: Hugo S. Nascimento
 image: assets/images/posts/from-ai-user-to-agent-manager-cpf-accountability/cover.webp
 canvas_banner: true
+tldr: Most AI rollouts fail at 9 AM, not at the model layer. Every production agent needs a named manager owning thresholds and sharing upside.
+tldr_points:
+- Separate open agent groups from deterministic ERP flows, binding live TTL sign-offs to SHA-256 graph snapshots.
+- Use biometric KYC or PKI trails to satisfy ISO CG 40 47 insurers and tie variable pay to recovered margin.
 ---
 
 *Reading time: 7 minutes. Author: Hugo S. Nascimento.*

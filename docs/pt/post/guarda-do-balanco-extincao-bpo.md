@@ -9,6 +9,10 @@ tags:
 description: 'Lições operacionais sobre o colapso estrutural de contratos de terceirização de RH e fluxos de trabalho manuais em grandes empresas.'
 author: Hugo S. Nascimento
 image: assets/images/posts/balance-sheet-guard-bpo-extinction/cover.webp
+tldr: BPO financeiro cobra por mão de obra em regras matemáticas fechadas. Grafos de regras reduzem custo em 80% e fecham o mês em 15 min.
+tldr_points:
+- Folha CLT no eSocial e conciliação de SPED e XML rodam em segundos sobre SAP, Oracle e Totvs Protheus.
+- Checagem contínua de INSS, FGTS e notas em três vias elimina multas e responsabilidade solidária por terceiros.
 ---
 
 *Tempo de leitura: 5 minutos. Autor: Hugo S. Nascimento.*

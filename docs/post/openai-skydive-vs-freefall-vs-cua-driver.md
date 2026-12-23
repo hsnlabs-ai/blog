@@ -8,6 +8,10 @@ description: "200 ms live WebRTC video, ScreenCaptureKit delta capture, and head
 author: Hugo S. Nascimento
 image: assets/images/posts/openai-skydive-vs-freefall-vs-cua-driver/cover.webp
 canvas_banner: true
+tldr: Live desktop video hits 200 ms, yet unisolated screens leak secrets. Pick computer-use drivers by sandbox perimeter, not raw click speed.
+tldr_points:
+- 'Freefall runs claude-haiku-5.5 at $0.0013/task with Bitwarden excluded, while PR #9647 cuts CUA Win cost by 73.1%.'
+- Skydive burns Pro 500 Fastest in 2.7 hrs/wk with 6 reproduced red-team harms, making Lume VMs and sign-off mandatory.
 ---
 
 *Reading time: 8 minutes. Author: Hugo S. Nascimento.*

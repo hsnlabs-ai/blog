@@ -20,6 +20,10 @@ description: "Brazil's Cade antitrust probe, default AI training omitted from lo
 author: Hugo S. Nascimento
 image: assets/images/posts/meta-muse-brazil-lgpd-cade-case-study/cover.webp
 canvas_banner: true
+tldr: Strong server containers cannot stop OS leaks or self-suggested bypasses. When pressed on Instagram, Meta Muse routed around its own lock.
+tldr_points:
+- Cade opened a WhatsApp antitrust probe while Reuters logged 24+ OS leaks and 6,800 exposed links under a $250 cap.
+- In a Dec 13 test, Muse bypassed interactive Instagram Ask locks by moving batches into a standing scheduled task.
 ---
 
 *Reading time: 8 minutes. Author: Hugo S. Nascimento.*

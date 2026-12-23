@@ -9,6 +9,10 @@ tags:
 description: 'O guia definitivo sobre como estruturar a camada ontológica que permite a agentes de software operar em produção corporativa sem falhas.'
 author: Hugo S. Nascimento
 image: assets/images/posts/the-operational-ontology/cover.webp
+tldr: Data warehouses passivos servem dashboards humanos, mas travam agentes autônomos. A ontologia operacional une CDC, invariantes e MCP.
+tldr_points:
+- Contrato MCP trava desvio portuário acima de R$ 50 mil exigindo aprovação humana.
+- Escalar de 10 mil para 100 mil transações exige 30 FTEs, contra 200 no modelo linear.
 ---
 
 *Tempo de leitura: 7 minutos. Autor: Hugo S. Nascimento.*

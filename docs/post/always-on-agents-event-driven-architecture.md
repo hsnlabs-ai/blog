@@ -11,6 +11,10 @@ tags:
 description: "How 24/7 AI agents operate without burning token budgets: event inbox, durable timers, persistent memory, zero-trust proxy, and outbox governance."
 author: Hugo S. Nascimento
 image: assets/images/posts/always-on-agents-event-driven-architecture/cover.webp
+tldr: An always-on agent sleeps at zero token cost. It wakes only on queued events via an inbox lock, durable timers, and an outbox gate.
+tldr_points:
+- Event inbox deduplicates webhooks with a single-worker lock to stop race conditions across SAP and WhatsApp.
+- Opus 5.5 cut long-horizon cost 78%, while an external proxy and outbox gate silence noise and defer HITL.
 ---
 
 *Reading time: 9 minutes. Author: Hugo S. Nascimento.*

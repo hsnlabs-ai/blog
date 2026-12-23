@@ -11,6 +11,10 @@ tags:
 description: "Análise técnica e econômica entre assentos de Salesforce, Twenty CRM e stacks agênticas proprietárias para líderes de tecnologia."
 author: Hugo S. Nascimento
 image: assets/images/posts/buy-versus-build-b2b-enterprise-crm/cover.webp
+tldr: Com 20 vendedores, CRM e 35% do tempo em telas queimam R$ 1,9 milhão ao ano. Stacks MCP sem UI cortam o custo operacional em até 80%.
+tldr_points:
+- Abaixo de 15 vendedores, compre SaaS; acima de R$ 250 mil ao ano em sangria dupla, adote Twenty ou stack MCP.
+- A Klarna trocou Salesforce e Zendesk por uma stack agêntica própria, economizando US$ 40 milhões anuais.
 ---
 
 *Tempo de leitura: 16 minutos. Autor: Hugo S. Nascimento.*

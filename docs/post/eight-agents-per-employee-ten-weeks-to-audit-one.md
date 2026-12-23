@@ -22,6 +22,10 @@ description: "Anthropic runs 43,000 agents for 5,300 employees, hitting a 10-wee
 author: Hugo S. Nascimento
 image: assets/images/posts/eight-agents-per-employee-ten-weeks-to-audit-one/cover.webp
 canvas_banner: true
+tldr: At 8 agents per employee, Anthropic hit a 10-week audit queue and 61,435 daily permission pings. Only external harness rules tame swarms.
+tldr_points:
+- Unregulated swarms hit API limits 23/24 hours, inflated rules 1,200% in 3 weeks, and duplicated 69% of tasks.
+- A $1.00 prompt fee stalled at 20% fixes, while quotas, mirrors, TTL locks, and raw quotes hit 92% to 100%.
 ---
 
 *Reading time: 9 minutes. Author: Hugo S. Nascimento.*

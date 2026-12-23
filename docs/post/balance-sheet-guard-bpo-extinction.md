@@ -10,6 +10,10 @@ description: Operational field lessons on the structural collapse of enterprise 
   outsourcing contracts and manual workflows.
 author: Hugo S. Nascimento
 image: assets/images/posts/balance-sheet-guard-bpo-extinction/cover.webp
+tldr: Back-office BPOs sell headcount for closed tax math. Rule-graph agents cut opex 80% and shrink monthly close from 15 days to 15m.
+tldr_points:
+- eSocial, CLT payroll, and SPED XML workflows run on deterministic schema guards across SAP, Oracle, and Totvs.
+- Three-way invoice matching and vendor clearance checks remove joint labor liability without manual BPO queues.
 ---
 
 *Reading time: 5 minutes. Author: Hugo S. Nascimento.*

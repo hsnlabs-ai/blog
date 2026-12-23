@@ -10,6 +10,10 @@ description: Why traditional Big 4 strategy slide decks fail to deliver working 
   software in complex enterprise production environments.
 author: Hugo S. Nascimento
 image: assets/images/posts/five-day-architecture-sprint/cover.webp
+tldr: Big 4 slide decks miss 8-second SAP BAPI latency, dooming 80%+ of AI pilots. A 5-day sprint builds live code and credits 100% of its fee.
+tldr_points:
+- RAND and Berkeley data show 60 to 120-day slide studies collapse once teams hit live SAP or TOTVS Protheus schemas.
+- Senior engineers ship a LangGraph and MCP sandbox prototype in 120 hours with adversarial tests and audited ROI.
 ---
 
 *Reading time: 6 minutes. Author: Hugo S. Nascimento.*

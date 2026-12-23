@@ -10,6 +10,10 @@ description: Architectural patterns for perimeter isolation, context contracts, 
   cryptographic access boundaries shielding enterprise data from AI agents.
 author: Hugo S. Nascimento
 image: assets/images/posts/perimeter-isolation-mcp-data-contracts/cover.webp
+tldr: Handing an agent root PostgreSQL write credentials fails CISO review on sight. One PDF prompt injection can wipe balances or leak tax IDs.
+tldr_points:
+- Agents must query isolated read replicas with dynamic PII masking, never primary DBs.
+- Typed MCP tools push mutations to async queues where code workers verify invariants.
 ---
 
 *Reading time: 4 minutes. Author: Hugo S. Nascimento.*

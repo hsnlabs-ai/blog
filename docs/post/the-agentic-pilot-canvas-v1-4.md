@@ -10,6 +10,10 @@ tags:
 description: "10-block architecture framework for scoping and deploying enterprise AI systems before writing production code. Updated in October 2026."
 author: "Hugo S. Nascimento"
 image: "assets/images/posts/the-agentic-pilot-canvas-v1-4/cover.webp"
+tldr: Without engineering specs, AI pilots die before launch. This 10-block canvas locks ontology, blast radius, and ROI pre-code.
+tldr_points:
+- The 10-stage chain isolates deterministic ERP math from stochastic parsing before touching SAP, TOTVS, or Salesforce.
+- Five-day sandbox gates only unlock production rollout budgets once hundreds of eval cases prove net margin gain.
 ---
 
 *Reading time: 5 minutes. Author: Hugo S. Nascimento.*

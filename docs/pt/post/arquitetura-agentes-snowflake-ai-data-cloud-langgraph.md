@@ -11,6 +11,10 @@ tags:
 description: "Por que agentes autônomos falham ao receber acesso SQL direto e como vincular máquinas de estado em LangGraph e ontologias executáveis à Snowflake AI Data Cloud."
 author: Hugo S. Nascimento
 image: assets/images/posts/snowflake-ai-data-cloud-langgraph-agent-architecture/cover.webp
+tldr: Dar SQL livre para agentes na Snowflake queima créditos e burla políticas de acesso. Produção exige LangGraph e contratos MCP.
+tldr_points:
+- 90% dos pilotos travam quando SQL irrestrito alucina visões históricas e ignora mascaramento e RBAC da Snowflake.
+- Cortex Search faz ancoragem sem cópias enquanto LangGraph e Pydantic v2 validam escritas no SAP, TOTVS e Salesforce.
 ---
 
 *Tempo de leitura: 8 minutos. Autor: Hugo S. Nascimento.*

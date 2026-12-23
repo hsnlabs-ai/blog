@@ -11,6 +11,10 @@ tags:
 description: "The core architecture of executable business ontologies: moving from static documentation to kinetic action engines, Palantir AIP mechanics, and deploying production MCP harnesses."
 author: Hugo S. Nascimento
 image: assets/images/posts/the-operational-ontology/cover.webp
+tldr: Passive data lakes built for BI dashboards fail acting agents. An operational ontology turns CDC state and MCP tools into control.
+tldr_points:
+- An insurer hit 72% touchless claims and 0.00% math errors, saving $4.2M a year in BPO.
+- Hardcoded FSM and $25,000 cap gates block prompt tricks and break linear FTE scaling.
 ---
 
 *Reading time: 14 minutes. Author: Hugo S. Nascimento.*

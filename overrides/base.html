@@ -34,6 +34,11 @@
     {%- block extrahead %}
     {%- set page_meta_title = page.meta.title if (page and page.meta and page.meta.title) else (page.title if page else config.site_name) -%}
     {%- set page_meta_desc = page.meta.description if (page and page.meta and page.meta.description) else config.site_description -%}
+    {%- if page and page.meta and page.meta.tldr -%}
+      {%- set page_og_desc = 'TL;DR: ' ~ page.meta.tldr -%}
+    {%- else -%}
+      {%- set page_og_desc = page_meta_desc -%}
+    {%- endif -%}
     {%- if page and page.meta and page.meta.image -%}
       {%- if page.meta.image.startswith('http') -%}
         {%- set post_image_url = page.meta.image -%}
@@ -67,7 +72,7 @@
     <meta property="og:locale:alternate" content="{{ 'en_US' if is_pt else 'pt_BR' }}">
     <meta property="og:type" content="{{ 'article' if (page and not page.is_homepage and not is_pt_home) else 'website' }}">
     <meta property="og:title" content="{{ page_meta_title }}">
-    <meta property="og:description" content="{{ page_meta_desc }}">
+    <meta property="og:description" content="{{ page_og_desc }}">
     <meta property="og:url" content="{{ page_canonical_url }}">
     <meta property="og:image" content="{{ post_image_url }}">
     <meta property="og:image:secure_url" content="{{ post_image_url }}">
@@ -85,7 +90,7 @@
     <meta name="twitter:site" content="@hsnlabs">
     <meta name="twitter:creator" content="@hugo_nasc">
     <meta name="twitter:title" content="{{ page_meta_title }}">
-    <meta name="twitter:description" content="{{ page_meta_desc }}">
+    <meta name="twitter:description" content="{{ page_og_desc }}">
     <meta name="twitter:image" content="{{ post_image_url }}">
 
     {%- if page and page.meta -%}

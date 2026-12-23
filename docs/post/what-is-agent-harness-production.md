@@ -11,6 +11,10 @@ tags:
 description: "The anatomy of an agent harness in 2026: why raw models fail in enterprise production and how filesystems, sandboxes, and LangGraph protect core workflows."
 author: Hugo S. Nascimento
 image: assets/images/posts/what-is-agent-harness-production/cover.webp
+tldr: Keeping gpt-5.2-codex fixed, harness engineering lifted Terminal Bench 2.0 from 52.8% to 66.5%. Raw models fail without runtime control.
+tldr_points:
+- Teams spend 90% of effort debating model weights while lacking durable filesystems, sandboxes, and loop guards.
+- LangGraph state control, context compaction, and LangSmith verification hooks protect SAP and TOTVS from blind retries.
 ---
 
 *Reading time: 9 minutes. Author: Hugo S. Nascimento.*

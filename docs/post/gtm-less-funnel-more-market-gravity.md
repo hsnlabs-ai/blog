@@ -10,6 +10,10 @@ tags:
 description: 'Why linear B2B funnels break across micro-niches, and how compounding market gravity outperforms cold outbound volume.'
 author: Hugo S. Nascimento
 image: assets/images/posts/gtm-less-funnel-more-market-gravity/cover.webp
+tldr: Linear B2B funnels have zero memory and reset every week. Market gravity turns live clients into dense planets pulling referrals.
+tldr_points:
+- Over 1M agent interactions and 14,881 LinkedIn followers came from compounding consistency, never cold outbound hacks.
+- 'Two engines, essays and 1-on-1 rapport, demote the funnel to a ruler: 30 talks yield 10 meetings and 1 monthly client.'
 ---
 
 *Reading time: 7 minutes. Author: Hugo S. Nascimento.*

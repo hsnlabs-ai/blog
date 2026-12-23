@@ -12,6 +12,10 @@ description: "Quando tokens custam 2% do projeto e código CRUD vira commodity, 
 author: Hugo S. Nascimento
 image: assets/images/posts/why-tokens-cost-two-percent-and-software-ip-collapses/cover.webp
 canvas_banner: true
+tldr: Tokens custam 2% do projeto enquanto agentes clonam CRUD por US$ 260. O fosso do software migrou para os 94% de legado, dados e gente.
+tldr_points:
+- Auditoria Waxi Brasil de R$ 115.200 no ano 1 soma 2% em tokens e 94% em integração, LGPD, treino e operação humana.
+- Com 95% dos pilotos sem retorno na DRE segundo o MIT, a vantagem fica na ontologia de negócio e conectores de ERP.
 ---
 
 *Tempo de leitura: 7 minutos. Autor: Hugo S. Nascimento.*

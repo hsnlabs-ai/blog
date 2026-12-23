@@ -11,6 +11,10 @@ tags:
 description: "Como aplicar loop engineering em quatro camadas com LangGraph e LangSmith para conter custos em dólar, latência e falhas silenciosas de agentes em produção."
 author: Hugo S. Nascimento
 image: assets/images/posts/loop-engineering-controlling-agent-costs/cover.webp
+tldr: Um agente em loop único automatiza falhas e explode a conta em dólar. Empilhe execução, avaliador, fila de eventos e análise de rastros.
+tldr_points:
+- O loop de verificação via RubricMiddleware barra erros antes da entrega, mas exige teto rígido de retentativas em USD.
+- Filas assíncronas evitam timeout no WhatsApp e Slack, enquanto o LangSmith Engine corrige prompts a partir de rastros.
 ---
 
 *Tempo de leitura: 7 minutos. Autor: Hugo S. Nascimento.*

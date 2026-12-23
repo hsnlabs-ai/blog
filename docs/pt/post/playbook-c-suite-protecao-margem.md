@@ -9,6 +9,10 @@ tags:
 description: 'Guia executivo para CEOs, CFOs e CIOs sobre como proteger margens operacionais substituindo custos fixos de BPO por software agêntico.'
 author: Hugo S. Nascimento
 image: assets/images/posts/c-suite-margin-protection-playbook/cover.webp
+tldr: Renegociar BPO e comprar RPA não protege mais o EBITDA. Trocar custo variável por ontologia proprietária e MCP blinda a margem.
+tldr_points:
+- Em 90% das auditorias, o gargalo está em conciliação fiscal, compras, sinistros e suporte Nível 1 de ERP e CRM.
+- Código aberto com MCP elimina cobrança por assento, mantém o ativo na empresa e garante escrita sob regra da LGPD.
 ---
 
 *Tempo de leitura: 6 minutos. Autor: Hugo S. Nascimento.*

@@ -22,6 +22,10 @@ description: "Anthropic opera 43.000 agentes para 5.300 pessoas, enfrenta fila d
 author: Hugo S. Nascimento
 image: assets/images/posts/eight-agents-per-employee-ten-weeks-to-audit-one/cover-pt.webp
 canvas_banner: true
+tldr: Com 8 agentes por pessoa, a Anthropic levou 10 semanas para ler 1. Sem trava fora do modelo, enxames travam APIs e criam regras zumbis.
+tldr_points:
+- Enxames soltos estouraram APIs em 23 de 24 horas, inflaram normas em 1.200% e duplicaram 69% das tarefas.
+- Multa de US$ 1,00 no prompt estagnou em 20% de merges, enquanto cotas, espelhos, TTL e citação bateram 92% a 100%.
 ---
 
 *Tempo de leitura: 9 minutos. Autor: Hugo S. Nascimento.*

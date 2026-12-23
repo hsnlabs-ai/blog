@@ -11,6 +11,10 @@ tags:
 description: "Por que testes manuais de prompt falham na produção corporativa e como integrar suítes de avaliação do Braintrust e travas de CI/CD em agentes LangGraph."
 author: Hugo S. Nascimento
 image: assets/images/posts/braintrust-evals-cicd-langgraph-agent-architecture/cover.webp
+tldr: 90% dos times testam prompts no olhômetro com cinco perguntas. Sem travas de CI/CD, regressões silenciosas corrompem o ERP.
+tldr_points:
+- Braintrust pontua cada nó do LangGraph e payloads Pydantic v2 contra bases reais antes de tocar Snowflake ou SAP.
+- Queda abaixo de 100% em schema ou alçada trava o deploy, e cada falha em produção vira caso permanente de teste.
 ---
 
 *Tempo de leitura: 8 minutos. Autor: Hugo S. Nascimento.*

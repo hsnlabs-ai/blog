@@ -12,6 +12,10 @@ description: "Como agentes em modo somente leitura auditam código legado com Cy
 author: Hugo S. Nascimento
 image: assets/images/posts/agents-vs-post-quantum-cryptography-cbom-auditing/cover.webp
 canvas_banner: true
+tldr: Migrar para criptografia pós-quântica trava na cegueira de inventário, não na matemática. Agentes mapeiam CBOM e humanos aprovam chaves.
+tldr_points:
+- NIST IR 8547 torna RSA e ECDSA obsoletos após 2030, e a EO 14412 fixa prazos mandatórios entre 2030 e 2031.
+- Agentes em modo somente leitura geram inventário CycloneDX CBOM para regras determinísticas e revisão humana de PRs.
 ---
 
 *Tempo de leitura: 8 minutos. Autor: Hugo S. Nascimento.*

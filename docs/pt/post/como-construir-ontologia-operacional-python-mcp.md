@@ -9,6 +9,10 @@ tags:
 description: 'Implementação prática em Python utilizando Pydantic e servidores Model Context Protocol para criar ontologias executáveis para agentes.'
 author: Hugo S. Nascimento
 image: assets/images/posts/how-to-build-operational-ontology-python-mcp/cover.webp
+tldr: Ontologia operacional dispensa contratos milionários. Pydantic e gateways MCP impõem as mesmas travas determinísticas em código Python.
+tldr_points:
+- Contratos tipados barram entradas inválidas na serialização, antes de tocar o ERP.
+- O gateway MCP exige dupla aprovação humana acima do teto e gera recibo imutável.
 ---
 
 *Tempo de leitura: 6 minutos. Autor: Hugo S. Nascimento.*

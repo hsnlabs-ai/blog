@@ -9,6 +9,10 @@ tags:
 description: 'Como o processamento multimodal e protocolos de validação automatizam análise de sinistros e subscrição de apólices sem intermediação humana.'
 author: Hugo S. Nascimento
 image: assets/images/posts/protocol-arbitrage-claims-underwriting/cover.webp
+tldr: Peritos levam 14 dias cruzando fotos, laudos e apólices. Agentes com ontologia liquidam sinistros em menos de 10 minutos.
+tldr_points:
+- Visão computacional detecta peças danificadas e imagens reutilizadas contra fraudes.
+- Aprovação automática via Pix reduz os custos de perícia e regulação em 75%.
 ---
 
 *Tempo de leitura: 6 minutos. Autor: Hugo S. Nascimento.*

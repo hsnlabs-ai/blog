@@ -9,6 +9,10 @@ tags:
 description: 'Como detectar e blindar fluxos de agentes em produção contra quebras silenciosas provocadas por desvios de schemas e APIs.'
 author: Hugo S. Nascimento
 image: assets/images/posts/integration-drift/cover.webp
+tldr: Uma atualização silenciosa de modelo derrubou uma esteira de contas a pagar às 3h com erros 500. Prompt nunca serve como contrato de API.
+tldr_points:
+- Mudanças nos pesos do provedor trocam inteiros por texto e alteram enums sem aviso.
+- Schemas Pydantic e máquinas de estados finitos bloqueiam mutações fora do padrão.
 ---
 
 *Tempo de leitura: 3 minutos. Autor: Hugo S. Nascimento.*

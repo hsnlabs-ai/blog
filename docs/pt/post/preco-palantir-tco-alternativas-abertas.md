@@ -9,6 +9,10 @@ tags:
 description: 'Dissecando o custo total de propriedade da Palantir e como construir ontologias operacionais comparáveis com software de código aberto.'
 author: Hugo S. Nascimento
 image: assets/images/posts/palantir-pricing-tco-and-open-alternatives/cover.webp
+tldr: Com licença anual de 3 milhões de libras na tabela pública, a Palantir trava o câmbio. Stack aberta Python e MCP reduz o TCO em até 80%.
+tldr_points:
+- Top 20 clientes pagam US$ 93,9 mi em média, e G-Cloud lista 66 mil libras por core.
+- Pydantic, LangGraph e MCP rodam na nuvem do cliente sobre SAP, TOTVS e Oracle.
 ---
 
 *Tempo de leitura: 8 minutos. Autor: Hugo S. Nascimento.*

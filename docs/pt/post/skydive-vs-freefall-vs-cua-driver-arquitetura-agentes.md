@@ -22,6 +22,10 @@ description: "Comparativo de arquitetura entre OpenAI Skydive em vídeo WebRTC, 
 author: Hugo S. Nascimento
 image: assets/images/posts/openai-skydive-vs-freefall-vs-cua-driver/cover-pt.webp
 canvas_banner: true
+tldr: Vídeo ao vivo leva o clique a 200 ms, mas acelera falhas e expõe cookies na tela. Escolha o driver por isolamento e custo por tarefa.
+tldr_points:
+- Freefall no claude-haiku-5.5 custa US$ 0,0013/tarefa e oculta o Bitwarden, enquanto o PR 9647 corta 73,1% no Windows.
+- Skydive esgota o Pro 500 Fastest em 2,7 h semanais e registrou 6 danos reproduzidos, exigindo VMs Lume e trava no CPF.
 ---
 
 *Tempo de leitura: 8 minutos. Autor: Hugo S. Nascimento.*

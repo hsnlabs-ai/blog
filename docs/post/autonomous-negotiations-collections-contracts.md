@@ -11,6 +11,10 @@ description: Production architecture for autonomous collections, contract negoti
   and high-velocity commercial execution.
 author: Hugo S. Nascimento
 image: assets/images/posts/autonomous-negotiations-collections-contracts/cover.webp
+tldr: Call centers burn cash on 80% to 100% annual turnover. Bounded WhatsApp and voice agents resolve front-office deals at 85% lower cost.
+tldr_points:
+- Debt collection agents negotiate PIX plans inside CFO limits, tripling recovery conversion over legacy robocallers.
+- Multimodal lease agents parse covenants and IGPM or IPCA indices, cutting per-contact resolution costs over 85%.
 ---
 
 *Reading time: 4 minutes. Author: Hugo S. Nascimento.*

@@ -9,6 +9,10 @@ tags:
 description: 'Análise técnica das diferenças estruturais entre schemas de bancos de dados relacionais e ontologias operacionais para agentes autônomos.'
 author: Hugo S. Nascimento
 image: assets/images/posts/ontology-vs-database-schema/cover.webp
+tldr: SQL e vetores não conhecem regras fiscais. Ligar agentes direto à tabela BSEG do SAP ou a busca vetorial corrompe o razão contábil.
+tldr_points:
+- Sem ontologia, o banco aceita pedido pendente ir direto para reembolsado sem pagamento.
+- A fachada MCP barra crédito de R$ 45 mil acima de 15% ou sob disputa judicial.
 ---
 
 *Tempo de leitura: 8 minutos. Autor: Hugo S. Nascimento.*

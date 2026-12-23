@@ -14,6 +14,10 @@ description: "Funcionários viram sabotadores silenciosos quando ficam fora do h
 author: Hugo S. Nascimento
 image: assets/images/posts/silent-saboteurs-agent-harness-ownership/cover.webp
 canvas_banner: true
+tldr: Quando a TI isola o harness da operação, o time não briga. Só deixa o agente sem exceções nem ganho no CPF até o projeto morrer.
+tldr_points:
+- LangChain subiu o acerto de 52,8% para 66,5% só no harness, mas 29% dos profissionais e 44% da Gen Z sabotam a IA.
+- Traga o especialista desde o dia um com assinatura no CPF, trava por mudança e bônus pelo ganho líquido na área.
 ---
 
 *Tempo de leitura: 7 minutos. Autor: Hugo S. Nascimento.*

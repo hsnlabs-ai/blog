@@ -11,6 +11,10 @@ tags:
 description: "A anatomia do agent harness em 2026: por que modelos isolados falham em produção e como arquivos, sandboxes e LangGraph protegem ERPs no Brasil."
 author: Hugo S. Nascimento
 image: assets/images/posts/what-is-agent-harness-production/cover.webp
+tldr: Com o gpt-5.2-codex fixo, ajustes só no harness elevaram o score de 52,8% para 66,5%. Modelo puro sem controle quebra em produção.
+tldr_points:
+- Times gastam 90% da energia escolhendo LLM e ignoram filesystem, sandboxes isoladas e travas contra loops cegos.
+- Compactação contra context rot e contratos MCP em LangGraph blindam TOTVS Protheus e SAP sob regras da LGPD.
 ---
 
 *Tempo de leitura: 9 minutos. Autor: Hugo S. Nascimento.*

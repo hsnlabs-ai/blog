@@ -9,6 +9,10 @@ tags:
 description: 'Padrões de arquitetura para isolamento de perímetro, contratos de contexto e limites de acesso blindando dados corporativos contra agentes de IA.'
 author: Hugo S. Nascimento
 image: assets/images/posts/perimeter-isolation-mcp-data-contracts/cover.webp
+tldr: Dar senha de escrita no PostgreSQL para agente LangChain reprova na hora com o CISO. Uma injeção de prompt em PDF pode apagar saldos.
+tldr_points:
+- Agentes consultam apenas réplicas de leitura com mascaramento dinâmico de dados.
+- Servidores MCP validam schemas JSON e enviam mutações para filas assíncronas auditadas.
 ---
 
 *Tempo de leitura: 4 minutos. Autor: Hugo S. Nascimento.*
