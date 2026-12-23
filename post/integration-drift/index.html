@@ -24,7 +24,7 @@
     <meta property="og:locale:alternate" content="pt_BR">
     <meta property="og:type" content="article">
     <meta property="og:title" content="The Integration Drift: When Prompts Break Production">
-    <meta property="og:description" content="How to detect and guard production agent workflows against silent runtime breaks caused by upstream schema and API drift.">
+    <meta property="og:description" content="TL;DR: An unannounced model update broke a 3-week AP batch at 3 AM with hundreds of 500 errors. Prompts never replace strict API contracts.">
     <meta property="og:url" content="https://hsnlabs.ai/blog/post/integration-drift/">
     <meta property="og:image" content="https://hsnlabs.ai/blog/assets/images/posts/integration-drift/cover.webp">
     <meta property="og:image:secure_url" content="https://hsnlabs.ai/blog/assets/images/posts/integration-drift/cover.webp">
@@ -33,7 +33,7 @@
     <meta name="twitter:site" content="@hsnlabs">
     <meta name="twitter:creator" content="@hugo_nasc">
     <meta name="twitter:title" content="The Integration Drift: When Prompts Break Production">
-    <meta name="twitter:description" content="How to detect and guard production agent workflows against silent runtime breaks caused by upstream schema and API drift.">
+    <meta name="twitter:description" content="TL;DR: An unannounced model update broke a 3-week AP batch at 3 AM with hundreds of 500 errors. Prompts never replace strict API contracts.">
     <meta name="twitter:image" content="https://hsnlabs.ai/blog/assets/images/posts/integration-drift/cover.webp"><meta name="author" content="Hugo S. Nascimento"><meta name="date" content="2026-07-29">
       <meta property="article:published_time" content="2026-07-29"><meta property="article:section" content="Why Agents Fail">
 
@@ -200,7 +200,7 @@
                 <a href="../openai-skydive-end-of-busywork/">OpenAI Launches Skydive and Ends Screen Busywork</a>
                 
                 <div class="blog-sidebar-post-meta">
-                    <span class="blog-sidebar-date" data-date="2026-12-21">posted today</span>
+                    <span class="blog-sidebar-date" data-date="2026-12-21">2 days ago</span>
                 </div>
                 
             </li>
@@ -209,7 +209,7 @@
                 <a href="../openai-skydive-vs-freefall-vs-cua-driver/">Skydive vs. Freefall vs. cua-driver</a>
                 
                 <div class="blog-sidebar-post-meta">
-                    <span class="blog-sidebar-date" data-date="2026-12-21">posted today</span>
+                    <span class="blog-sidebar-date" data-date="2026-12-21">2 days ago</span>
                 </div>
                 
             </li>
@@ -218,7 +218,7 @@
                 <a href="../eight-agents-per-employee-ten-weeks-to-audit-one/">Eight Agents per Employee: Ten Weeks to Audit One</a>
                 
                 <div class="blog-sidebar-post-meta">
-                    <span class="blog-sidebar-date" data-date="2026-12-20">1 day ago</span>
+                    <span class="blog-sidebar-date" data-date="2026-12-20">3 days ago</span>
                 </div>
                 
             </li>
@@ -227,7 +227,7 @@
                 <a href="../meta-muse-brazil-lgpd-cade-case-study/">Meta Muse in Brazil: Privacy Gaps and Guardrail Bypasses</a>
                 
                 <div class="blog-sidebar-post-meta">
-                    <span class="blog-sidebar-date" data-date="2026-12-13">8 days ago</span>
+                    <span class="blog-sidebar-date" data-date="2026-12-13">10 days ago</span>
                 </div>
                 
             </li>
@@ -236,7 +236,7 @@
                 <a href="../agent-fleets-vs-headcount-singularity-org-chart-2027/">Agent Fleets vs. Headcount: Sam Altman's Singularity and the 2027 Org Chart</a>
                 
                 <div class="blog-sidebar-post-meta">
-                    <span class="blog-sidebar-date" data-date="2026-12-08">13 days ago</span>
+                    <span class="blog-sidebar-date" data-date="2026-12-08">15 days ago</span>
                 </div>
                 
             </li>
@@ -541,13 +541,29 @@
         <p class="page-dates">
             
                 Created on 2026-07-29
-                 — updated on November 26, 2026
+                 — updated on December 23, 2026
             
         </p>
         
         <hr class="page-dates-divider">
         
         
+        
+
+        
+        <aside class="article-tldr-box" aria-label="TL;DR">
+            <div class="article-tldr-label">TL;DR</div>
+            <p class="article-tldr-lead">An unannounced model update broke a 3-week AP batch at 3 AM with hundreds of 500 errors. Prompts never replace strict API contracts.</p>
+            
+            <ul class="article-tldr-points">
+                
+                <li>Minor model updates turn integer IDs into strings or swap enum labels without warning.</li>
+                
+                <li>Strict Pydantic parsing and FSM transition guards sanitize outputs before DB writes.</li>
+                
+            </ul>
+            
+        </aside>
         
 
         
