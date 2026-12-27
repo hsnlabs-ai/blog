@@ -13,6 +13,52 @@
     "language": "en",
     "items": [
         {
+            "id": "https://hsnlabs.ai/blog/post/ai-ownership-org-chart-single-vs-shared-accountability/",
+            "url": "https://hsnlabs.ai/blog/post/ai-ownership-org-chart-single-vs-shared-accountability/",
+            "title": "The AI Ownership Org Chart: Single vs. Shared",
+            "content_html": "Nine in ten companies lack a formally accountable agent owner while 52% suffer live incidents. Here is how one business DRI plus a backup closes the gap.",
+            "image": "https://hsnlabs.ai/blog/assets/images/posts/ai-ownership-org-chart-single-vs-shared-accountability/cover.webp",
+            "date_modified": "2026-12-26T00:00:00+00:00",
+            "date_published": "2026-12-26T00:00:00+00:00",
+            "authors": [
+                {
+                    "name": "Hugo S. Nascimento"
+                }
+            ],
+            "tags": [
+                "Future of Work",
+                "agentic-ai",
+                "ai-governance",
+                "ai-ownership",
+                "enterprise-ai",
+                "future-of-work",
+                "org-chart"
+            ]
+        },
+        {
+            "id": "https://hsnlabs.ai/blog/post/human-md-the-boundary-between-ai-autonomy-and-human-approval/",
+            "url": "https://hsnlabs.ai/blog/post/human-md-the-boundary-between-ai-autonomy-and-human-approval/",
+            "title": "human.md: Where AI Autonomy Stops and Humans Approve",
+            "content_html": "Plain-text human.md files sketch where AI agents ought to pause, yet only live system controls stop unapproved actions across ERP and payroll.",
+            "image": "https://hsnlabs.ai/blog/assets/images/posts/human-md-the-boundary-between-ai-autonomy-and-human-approval/cover.webp",
+            "date_modified": "2026-12-24T00:00:00+00:00",
+            "date_published": "2026-12-24T00:00:00+00:00",
+            "authors": [
+                {
+                    "name": "Hugo S. Nascimento"
+                }
+            ],
+            "tags": [
+                "Future of Work",
+                "agentic-ai",
+                "ai-governance",
+                "enterprise-ai",
+                "future-of-work",
+                "human-in-the-loop",
+                "human-md"
+            ]
+        },
+        {
             "id": "https://hsnlabs.ai/blog/post/openai-skydive-end-of-busywork/",
             "url": "https://hsnlabs.ai/blog/post/openai-skydive-end-of-busywork/",
             "title": "OpenAI Launches Skydive and Ends Screen Busywork",
@@ -417,50 +463,6 @@
                 "enterprise-ai",
                 "future-of-work",
                 "workforce-transition"
-            ]
-        },
-        {
-            "id": "https://hsnlabs.ai/blog/post/lu-magalu-whatsapp-ai-agent-case-study/",
-            "url": "https://hsnlabs.ai/blog/post/lu-magalu-whatsapp-ai-agent-case-study/",
-            "title": "Lu do Magalu on WhatsApp: From Scope Drift to Identity Locks in Production",
-            "content_html": "Case study examining how Magalu turned a public WhatsApp AI agent scope leak into a fast identity-layer defense, and the four pillars for enterprise agent governance.",
-            "image": "https://hsnlabs.ai/blog/assets/images/posts/lu-magalu-whatsapp-ai-agent-case-study/cover.webp",
-            "date_modified": "2026-11-16T00:00:00+00:00",
-            "date_published": "2026-11-16T00:00:00+00:00",
-            "authors": [
-                {
-                    "name": "Hugo S. Nascimento"
-                }
-            ],
-            "tags": [
-                "Why Agents Fail",
-                "case-studies",
-                "guardrails",
-                "ontology",
-                "production",
-                "why-agents-fail"
-            ]
-        },
-        {
-            "id": "https://hsnlabs.ai/blog/post/langsmith-evals-production-agents/",
-            "url": "https://hsnlabs.ai/blog/post/langsmith-evals-production-agents/",
-            "title": "LangSmith and Production Evals: Measuring Agents Before Failures Hit Users",
-            "content_html": "How LangSmith observability, targeted trajectory evals, and efficiency ratios catch Deep Agents failures before they hit enterprise users.",
-            "image": "https://hsnlabs.ai/blog/assets/images/posts/langsmith-evals-production-agents/cover.webp",
-            "date_modified": "2026-11-15T00:00:00+00:00",
-            "date_published": "2026-11-15T00:00:00+00:00",
-            "authors": [
-                {
-                    "name": "Hugo S. Nascimento"
-                }
-            ],
-            "tags": [
-                "Why Agents Fail",
-                "deep-agents",
-                "evaluation",
-                "langsmith",
-                "observability",
-                "production"
             ]
         }
     ]

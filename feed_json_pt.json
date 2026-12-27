@@ -7,6 +7,54 @@
   "icon": "https://hsnlabs.ai/blog/assets/brand/symbol/symbol-square-pure-cyan.png",
   "items": [
     {
+      "id": "https://hsnlabs.ai/blog/pt/post/organograma-de-donos-da-ia-na-empresa/",
+      "url": "https://hsnlabs.ai/blog/pt/post/organograma-de-donos-da-ia-na-empresa/",
+      "title": "Organograma de donos da IA na empresa",
+      "summary": "Dois terços das empresas brasileiras já rodam agentes, mas só 19,8% definiram quem responde por eles. Veja o modelo de titular único com substituto.",
+      "image": "https://hsnlabs.ai/blog/assets/images/posts/ai-ownership-org-chart-single-vs-shared-accountability/cover-pt.webp",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "language": "pt-BR",
+      "tags": [
+        "Future of Work",
+        "future-of-work",
+        "ai-governance",
+        "ai-ownership",
+        "agentic-ai",
+        "enterprise-ai",
+        "org-chart"
+      ],
+      "authors": [
+        {
+          "name": "Hugo S. Nascimento",
+          "url": "https://hsnlabs.ai"
+        }
+      ]
+    },
+    {
+      "id": "https://hsnlabs.ai/blog/pt/post/human-md-limite-entre-autonomia-ia-e-aprovacao-humana/",
+      "url": "https://hsnlabs.ai/blog/pt/post/human-md-limite-entre-autonomia-ia-e-aprovacao-humana/",
+      "title": "human.md: o limite entre autonomia e aprovação humana",
+      "summary": "Arquivos human.md mostram onde a IA deveria parar, mas só travas de sistema impedem cliques sem alçada no ERP, na folha e no caixa.",
+      "image": "https://hsnlabs.ai/blog/assets/images/posts/human-md-the-boundary-between-ai-autonomy-and-human-approval/cover-pt.webp",
+      "date_published": "2026-12-24T00:00:00+00:00",
+      "language": "pt-BR",
+      "tags": [
+        "Future of Work",
+        "future-of-work",
+        "human-md",
+        "ai-governance",
+        "human-in-the-loop",
+        "agentic-ai",
+        "enterprise-ai"
+      ],
+      "authors": [
+        {
+          "name": "Hugo S. Nascimento",
+          "url": "https://hsnlabs.ai"
+        }
+      ]
+    },
+    {
       "id": "https://hsnlabs.ai/blog/pt/post/openai-skydive-fim-do-cornojob/",
       "url": "https://hsnlabs.ai/blog/pt/post/openai-skydive-fim-do-cornojob/",
       "title": "OpenAI lança Skydive e declara o fim do cornojob",
