@@ -13,8 +13,8 @@
     <language>en</language>
 
     
-    <pubDate>Wed, 23 Dec 2026 20:46:53 -0000</pubDate>
-    <lastBuildDate>Wed, 23 Dec 2026 20:46:53 -0000</lastBuildDate>
+    <pubDate>Sun, 27 Dec 2026 00:49:29 -0000</pubDate>
+    <lastBuildDate>Sun, 27 Dec 2026 00:49:29 -0000</lastBuildDate>
     <ttl>1440</ttl>
 
     
@@ -30,6 +30,80 @@
     
 
     
+    
+    <item>
+      <title>The AI Ownership Org Chart: Single vs. Shared</title>
+      
+      
+        
+      <author>Hugo S. Nascimento</author>
+        
+      
+      
+      
+        
+      <category>Future of Work</category>
+        
+      <category>agentic-ai</category>
+        
+      <category>ai-governance</category>
+        
+      <category>ai-ownership</category>
+        
+      <category>enterprise-ai</category>
+        
+      <category>future-of-work</category>
+        
+      <category>org-chart</category>
+        
+      
+      <description>Nine in ten companies lack a formally accountable agent owner while 52% suffer live incidents. Here is how one business DRI plus a backup closes the gap.</description>
+      <link>https://hsnlabs.ai/blog/post/ai-ownership-org-chart-single-vs-shared-accountability/</link>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+      <source url="https://hsnlabs.ai/blog/feed_rss_updated.xml">Hugo Nascimento · Enterprise Agent Architecture</source>
+      
+      <guid isPermaLink="true">https://hsnlabs.ai/blog/post/ai-ownership-org-chart-single-vs-shared-accountability/</guid>
+      
+      <enclosure url="https://hsnlabs.ai/blog/assets/images/posts/ai-ownership-org-chart-single-vs-shared-accountability/cover.webp" type="image/webp" length="None" />
+      
+    </item>
+    
+    <item>
+      <title>human.md: Where AI Autonomy Stops and Humans Approve</title>
+      
+      
+        
+      <author>Hugo S. Nascimento</author>
+        
+      
+      
+      
+        
+      <category>Future of Work</category>
+        
+      <category>agentic-ai</category>
+        
+      <category>ai-governance</category>
+        
+      <category>enterprise-ai</category>
+        
+      <category>future-of-work</category>
+        
+      <category>human-in-the-loop</category>
+        
+      <category>human-md</category>
+        
+      
+      <description>Plain-text human.md files sketch where AI agents ought to pause, yet only live system controls stop unapproved actions across ERP and payroll.</description>
+      <link>https://hsnlabs.ai/blog/post/human-md-the-boundary-between-ai-autonomy-and-human-approval/</link>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <source url="https://hsnlabs.ai/blog/feed_rss_updated.xml">Hugo Nascimento · Enterprise Agent Architecture</source>
+      
+      <guid isPermaLink="true">https://hsnlabs.ai/blog/post/human-md-the-boundary-between-ai-autonomy-and-human-approval/</guid>
+      
+      <enclosure url="https://hsnlabs.ai/blog/assets/images/posts/human-md-the-boundary-between-ai-autonomy-and-human-approval/cover.webp" type="image/webp" length="None" />
+      
+    </item>
     
     <item>
       <title>OpenAI Launches Skydive and Ends Screen Busywork</title>
@@ -680,76 +754,6 @@
       <guid isPermaLink="true">https://hsnlabs.ai/blog/post/end-of-stable-work-hybrid-agentic-workforce/</guid>
       
       <enclosure url="https://hsnlabs.ai/blog/assets/images/posts/end-of-stable-work-hybrid-agentic-workforce/cover.webp" type="image/webp" length="None" />
-      
-    </item>
-    
-    <item>
-      <title>Lu do Magalu on WhatsApp: From Scope Drift to Identity Locks in Production</title>
-      
-      
-        
-      <author>Hugo S. Nascimento</author>
-        
-      
-      
-      
-        
-      <category>Why Agents Fail</category>
-        
-      <category>case-studies</category>
-        
-      <category>guardrails</category>
-        
-      <category>ontology</category>
-        
-      <category>production</category>
-        
-      <category>why-agents-fail</category>
-        
-      
-      <description>Case study examining how Magalu turned a public WhatsApp AI agent scope leak into a fast identity-layer defense, and the four pillars for enterprise agent governance.</description>
-      <link>https://hsnlabs.ai/blog/post/lu-magalu-whatsapp-ai-agent-case-study/</link>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
-      <source url="https://hsnlabs.ai/blog/feed_rss_updated.xml">Hugo Nascimento · Enterprise Agent Architecture</source>
-      
-      <guid isPermaLink="true">https://hsnlabs.ai/blog/post/lu-magalu-whatsapp-ai-agent-case-study/</guid>
-      
-      <enclosure url="https://hsnlabs.ai/blog/assets/images/posts/lu-magalu-whatsapp-ai-agent-case-study/cover.webp" type="image/webp" length="None" />
-      
-    </item>
-    
-    <item>
-      <title>LangSmith and Production Evals: Measuring Agents Before Failures Hit Users</title>
-      
-      
-        
-      <author>Hugo S. Nascimento</author>
-        
-      
-      
-      
-        
-      <category>Why Agents Fail</category>
-        
-      <category>deep-agents</category>
-        
-      <category>evaluation</category>
-        
-      <category>langsmith</category>
-        
-      <category>observability</category>
-        
-      <category>production</category>
-        
-      
-      <description>How LangSmith observability, targeted trajectory evals, and efficiency ratios catch Deep Agents failures before they hit enterprise users.</description>
-      <link>https://hsnlabs.ai/blog/post/langsmith-evals-production-agents/</link>
-      <pubDate>Sun, 15 Nov 2026 00:00:00 +0000</pubDate>
-      <source url="https://hsnlabs.ai/blog/feed_rss_updated.xml">Hugo Nascimento · Enterprise Agent Architecture</source>
-      
-      <guid isPermaLink="true">https://hsnlabs.ai/blog/post/langsmith-evals-production-agents/</guid>
-      
-      <enclosure url="https://hsnlabs.ai/blog/assets/images/posts/langsmith-evals-production-agents/cover.webp" type="image/webp" length="None" />
       
     </item>
     

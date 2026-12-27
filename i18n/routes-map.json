@@ -775,6 +775,28 @@
       "target_keyword_pt": "anthropic 8 agentes por pessoa 10 semanas revisao governanca",
       "en_path": "/blog/post/eight-agents-per-employee-ten-weeks-to-audit-one/",
       "pt_path": "/blog/pt/post/oito-agentes-por-pessoa-dez-semanas-de-revisao/"
+    },
+    {
+      "slug_en": "human-md-the-boundary-between-ai-autonomy-and-human-approval",
+      "slug_pt": "human-md-limite-entre-autonomia-ia-e-aprovacao-humana",
+      "title_en": "human.md: Where AI Autonomy Stops and Humans Approve",
+      "title_pt": "human.md: o limite entre autonomia e aprovação humana",
+      "category_en": "Future of Work",
+      "category_pt": "O Futuro do Trabalho",
+      "target_keyword_pt": "human md autonomia ia aprovacao humana governanca",
+      "en_path": "/blog/post/human-md-the-boundary-between-ai-autonomy-and-human-approval/",
+      "pt_path": "/blog/pt/post/human-md-limite-entre-autonomia-ia-e-aprovacao-humana/"
+    },
+    {
+      "slug_en": "ai-ownership-org-chart-single-vs-shared-accountability",
+      "slug_pt": "organograma-de-donos-da-ia-na-empresa",
+      "title_en": "The AI Ownership Org Chart: Single vs. Shared",
+      "title_pt": "Organograma de donos da IA na empresa",
+      "category_en": "Future of Work",
+      "category_pt": "O Futuro do Trabalho",
+      "target_keyword_pt": "organograma de donos ia dono unico compartilhado governanca",
+      "en_path": "/blog/post/ai-ownership-org-chart-single-vs-shared-accountability/",
+      "pt_path": "/blog/pt/post/organograma-de-donos-da-ia-na-empresa/"
     }
   ]
 }

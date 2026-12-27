@@ -18,6 +18,30 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
 ---
 
 <div class="blog-list" id="component-blog-list" data-posts-per-page="10">
+  <article class="blog-row blog-post-item" data-page="1" data-category="Future of Work" data-tags="future-of-work,ai-governance,ai-ownership,agentic-ai,enterprise-ai,org-chart">
+    <a class="blog-row-card-link" href="/blog/pt/post/organograma-de-donos-da-ia-na-empresa/">
+      <div class="blog-row-thumb">
+        <img src="../assets/images/posts/ai-ownership-org-chart-single-vs-shared-accountability/cover-pt.webp" alt="Organograma de donos da IA na empresa" loading="lazy">
+      </div>
+      <div class="blog-row-body">
+        <h2 class="blog-row-title">Organograma de donos da IA na empresa</h2>
+        <p class="blog-row-description">No Brasil, 67,3% rodam agentes, mas só 19,8% têm dono claro. Veja o modelo de titular único com substituto.</p>
+        <p class="blog-row-meta">26/12/2026</p>
+      </div>
+    </a>
+  </article>
+  <article class="blog-row blog-post-item" data-page="1" data-category="Future of Work" data-tags="future-of-work,human-md,ai-governance,human-in-the-loop,agentic-ai,enterprise-ai">
+    <a class="blog-row-card-link" href="/blog/pt/post/human-md-limite-entre-autonomia-ia-e-aprovacao-humana/">
+      <div class="blog-row-thumb">
+        <img src="../assets/images/posts/human-md-the-boundary-between-ai-autonomy-and-human-approval/cover-pt.webp" alt="human.md: o limite entre autonomia e aprovação humana" loading="lazy">
+      </div>
+      <div class="blog-row-body">
+        <h2 class="blog-row-title">human.md: o limite entre autonomia e aprovação humana</h2>
+        <p class="blog-row-description">Arquivos human.md expõem onde a IA deve pedir aval, mas 60% das empresas ainda não conseguem parar um agente em erro.</p>
+        <p class="blog-row-meta">24/12/2026</p>
+      </div>
+    </a>
+  </article>
   <article class="blog-row blog-post-item" data-page="1" data-category="Future of Work" data-tags="future-of-work,openai-skydive,computer-use,agentic-ai,enterprise-ai,ai-governance,bpo">
     <a class="blog-row-card-link" href="/blog/pt/post/openai-skydive-fim-do-cornojob/">
       <div class="blog-row-thumb">
@@ -114,7 +138,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="1" data-category="Future of Work" data-tags="future-of-work,ai-governance,accountability,liability,cpf">
+  <article class="blog-row blog-post-item" data-page="2" data-category="Future of Work" data-tags="future-of-work,ai-governance,accountability,liability,cpf" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/quando-agente-ia-erra-qual-cpf-responde/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/when-an-ai-agent-fails-who-is-accountable/cover.webp" alt="Responsabilidade em Agentes de IA: Quem Responde Quando Dá M****?" loading="lazy">
@@ -126,7 +150,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="1" data-category="Future of Work" data-tags="future-of-work,ai-governance,cpf,gov-br,accountability">
+  <article class="blog-row blog-post-item" data-page="2" data-category="Future of Work" data-tags="future-of-work,ai-governance,cpf,gov-br,accountability" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/de-usuario-a-gerente-de-agentes-assinatura-no-cpf/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/from-ai-user-to-agent-manager-cpf-accountability/cover.webp" alt="De usuário a gerente de agentes: todo agente vai ter um CPF assinando por ele" loading="lazy">
@@ -234,7 +258,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="2" data-category="Why Agents Fail" data-tags="why-agents-fail,case-studies,production,guardrails,ontology" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="3" data-category="Why Agents Fail" data-tags="why-agents-fail,case-studies,production,guardrails,ontology" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/estudo-caso-lu-magalu-whatsapp-agentes-ia/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/lu-magalu-whatsapp-ai-agent-case-study/cover.webp" alt="Lu do Magalu no WhatsApp: do desvio de escopo à trava de identidade em produção" loading="lazy">
@@ -246,7 +270,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="2" data-category="Why Agents Fail" data-tags="langsmith,evaluation,deep-agents,observability,production" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="3" data-category="Why Agents Fail" data-tags="langsmith,evaluation,deep-agents,observability,production" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/langsmith-evals-producao-agentes/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/langsmith-evals-production-agents/cover.webp" alt="LangSmith e evals em produção: como medir agentes antes do erro" loading="lazy">
@@ -354,7 +378,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="3" data-category="Agentic AI" data-tags="snowflake,langgraph,architecture,data-contracts,production" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="4" data-category="Agentic AI" data-tags="snowflake,langgraph,architecture,data-contracts,production" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/arquitetura-agentes-snowflake-ai-data-cloud-langgraph/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/snowflake-ai-data-cloud-langgraph-agent-architecture/cover.webp" alt="Snowflake AI Data Cloud e LangGraph: Conectando Máquinas de Estado aos Dados Corporativos" loading="lazy">
@@ -366,7 +390,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="3" data-category="Agentic AI" data-tags="canvas,architecture,enterprise-agents,methodology" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="4" data-category="Agentic AI" data-tags="canvas,architecture,enterprise-agents,methodology" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/the-agentic-pilot-canvas-v1-4/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/the-agentic-pilot-canvas-v1-4/cover.webp" alt="The Agentic Canvas™: O Framework para Desenhar Sistemas de IA que Sobrevivem à Produção" loading="lazy">
@@ -474,7 +498,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="4" data-category="Agentic AI" data-tags="python,mcp,pydantic" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="5" data-category="Agentic AI" data-tags="python,mcp,pydantic" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/como-construir-ontologia-operacional-python-mcp/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/how-to-build-operational-ontology-python-mcp/cover.webp" alt="Como Construir uma Ontologia Operacional de Negócios em Python com Pydantic e MCP" loading="lazy">
@@ -486,7 +510,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="4" data-category="Future of Work" data-tags="c-suite,margins,unit-economics" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="5" data-category="Future of Work" data-tags="c-suite,margins,unit-economics" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/playbook-c-suite-protecao-margem/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/c-suite-margin-protection-playbook/cover.webp" alt="Playbook C-Suite: Proteção de Margem e Redução de Custos com Software Agêntico" loading="lazy">
@@ -594,7 +618,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="5" data-category="Future of Work" data-tags="erp,support,consulting" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="6" data-category="Future of Work" data-tags="erp,support,consulting" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/morte-suporte-nivel-1-erp/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/death-of-tier-1-erp-helpdesk/cover.webp" alt="A Morte do Suporte Nível 1: Por Que Consultorias de ERP Não Sustentarão o Modelo de Horas Faturáveis" loading="lazy">
@@ -606,7 +630,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="5" data-category="Future of Work" data-tags="economics,rpa,automation" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="6" data-category="Future of Work" data-tags="economics,rpa,automation" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/colapso-rpa-legado/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/collapse-of-legacy-rpa/cover.webp" alt="O Mercado de RPA Está em Colapso" loading="lazy">
@@ -714,7 +738,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="6" data-category="Agentic AI" data-tags="architecture,guardrails,state-machines" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="7" data-category="Agentic AI" data-tags="architecture,guardrails,state-machines" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/chatbot-vs-agente/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/chatbot-vs-agent/cover.webp" alt="Chatbot vs Agente: Por Que Substituir BPOs Exige Ontologias em Produção" loading="lazy">
@@ -726,7 +750,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="6" data-category="Future of Work" data-tags="architecture,legacy-it,reliability" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="7" data-category="Future of Work" data-tags="architecture,legacy-it,reliability" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/custo-ia-ilimitada-ti-legada/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/cost-legacy-it/cover.webp" alt="O Custo de IA Sem Limites na TI Legada" loading="lazy">
@@ -752,7 +776,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
   </article>
   <div id="blog-pagination" class="blog-pagination" data-total-pages="7" data-page-size="10">
     <div class="pagination-info">
-      <span id="pagination-status">Mostrando 1–10 de 61 posts</span>
+      <span id="pagination-status">Mostrando 1–10 de 63 posts</span>
     </div>
     <nav class="pagination-controls" aria-label="Paginação do Blog">
       <button class="pagination-btn pagination-nav" id="pagination-prev" disabled aria-label="Página anterior">

@@ -47,6 +47,10 @@ Anchoring agentic workflows to validated state machines across legacy ERPs to re
 Technical posts, case studies, and post-mortems on enterprise agent architectures and runtime observability.
 - RSS Feed EN: https://hsnlabs.ai/blog/feed_rss_created.xml
 - JSON Feed EN: https://hsnlabs.ai/blog/feed_json_created.json
+- The AI Ownership Org Chart: Single vs. Shared: https://hsnlabs.ai/blog/post/ai-ownership-org-chart-single-vs-shared-accountability/
+  Nine in ten companies lack a formally accountable agent owner while 52% suffer live incidents. Here is how one business DRI plus a backup closes the gap.
+- human.md: Where AI Autonomy Stops and Humans Approve: https://hsnlabs.ai/blog/post/human-md-the-boundary-between-ai-autonomy-and-human-approval/
+  Plain-text human.md files sketch where AI agents ought to pause, yet only live system controls stop unapproved actions across ERP and payroll.
 - OpenAI Launches Skydive and Ends Screen Busywork: https://hsnlabs.ai/blog/post/openai-skydive-end-of-busywork/
   OpenAI Skydive trades slow screenshot loops for continuous desktop video, hits 26x speed, and splits corporate back-office roles between compression and leverage.
 - Skydive vs. Freefall vs. cua-driver: https://hsnlabs.ai/blog/post/openai-skydive-vs-freefall-vs-cua-driver/
@@ -179,6 +183,10 @@ Technical posts, case studies, and post-mortems on enterprise agent architecture
 - Blog hsnlabs em Português: https://hsnlabs.ai/blog/pt/
 - Feed RSS em Português: https://hsnlabs.ai/blog/feed_rss_pt.xml
 - Feed JSON em Português: https://hsnlabs.ai/blog/feed_json_pt.json
+- Organograma de donos da IA na empresa: https://hsnlabs.ai/blog/pt/post/organograma-de-donos-da-ia-na-empresa/
+  Dois terços das empresas brasileiras já rodam agentes, mas só 19,8% definiram quem responde por eles. Veja o modelo de titular único com substituto.
+- human.md: o limite entre autonomia e aprovação humana: https://hsnlabs.ai/blog/pt/post/human-md-limite-entre-autonomia-ia-e-aprovacao-humana/
+  Arquivos human.md mostram onde a IA deveria parar, mas só travas de sistema impedem cliques sem alçada no ERP, na folha e no caixa.
 - OpenAI lança Skydive e declara o fim do cornojob: https://hsnlabs.ai/blog/pt/post/openai-skydive-fim-do-cornojob/
   O agente em vídeo e voz da OpenAI ataca tarefas repetitivas de tela, aposenta o loop lento de capturas e divide o Analista de RH entre risco e alavancagem.
 - Skydive vs Freefall vs cua-driver: https://hsnlabs.ai/blog/pt/post/skydive-vs-freefall-vs-cua-driver-arquitetura-agentes/
