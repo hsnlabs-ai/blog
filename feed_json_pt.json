@@ -7,6 +7,30 @@
   "icon": "https://hsnlabs.ai/blog/assets/brand/symbol/symbol-square-pure-cyan.png",
   "items": [
     {
+      "id": "https://hsnlabs.ai/blog/pt/post/profissoes-2027-jogo-das-cadeiras-ia-30-cargos/",
+      "url": "https://hsnlabs.ai/blog/pt/post/profissoes-2027-jogo-das-cadeiras-ia-30-cargos/",
+      "title": "Profissões em 2027: o jogo das cadeiras nas empresas",
+      "summary": "Matriz com 30 cargos em 5 áreas corporativas cruza projeção de vagas e uso real de IA para guiar orçamentos e o PDI 2027 no Brasil.",
+      "image": "https://hsnlabs.ai/blog/assets/images/posts/ai-career-musical-chairs-2027-30-roles-matrix/cover-pt.webp",
+      "date_published": "2026-12-27T00:00:00+00:00",
+      "language": "pt-BR",
+      "tags": [
+        "Future of Work",
+        "future-of-work",
+        "ai-jobs-2027",
+        "pdi-2027",
+        "brazil-market",
+        "agentic-ai",
+        "workforce-strategy"
+      ],
+      "authors": [
+        {
+          "name": "Hugo S. Nascimento",
+          "url": "https://hsnlabs.ai"
+        }
+      ]
+    },
+    {
       "id": "https://hsnlabs.ai/blog/pt/post/organograma-de-donos-da-ia-na-empresa/",
       "url": "https://hsnlabs.ai/blog/pt/post/organograma-de-donos-da-ia-na-empresa/",
       "title": "Organograma de donos da IA na empresa",
@@ -22,6 +46,30 @@
         "agentic-ai",
         "enterprise-ai",
         "org-chart"
+      ],
+      "authors": [
+        {
+          "name": "Hugo S. Nascimento",
+          "url": "https://hsnlabs.ai"
+        }
+      ]
+    },
+    {
+      "id": "https://hsnlabs.ai/blog/pt/post/como-ia-esta-demitindo-silenciosamente-ceticos/",
+      "url": "https://hsnlabs.ai/blog/pt/post/como-ia-esta-demitindo-silenciosamente-ceticos/",
+      "title": "Como a IA está demitindo silenciosamente os céticos",
+      "summary": "O colega com copiloto entrega 10x mais rápido e absorve o escopo do cético antes da revisão de orçamento. Veja os dados no Brasil e o corte nas lideranças.",
+      "image": "https://hsnlabs.ai/blog/assets/images/posts/how-ai-quietly-fires-skeptics-2027/cover-pt.webp",
+      "date_published": "2026-12-25T00:00:00+00:00",
+      "language": "pt-BR",
+      "tags": [
+        "Why Agents Fail",
+        "why-agents-fail",
+        "quiet-replacement",
+        "ai-adoption",
+        "brazil-market",
+        "agentic-ai",
+        "leveson"
       ],
       "authors": [
         {
