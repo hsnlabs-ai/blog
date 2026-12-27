@@ -47,8 +47,12 @@ Anchoring agentic workflows to validated state machines across legacy ERPs to re
 Technical posts, case studies, and post-mortems on enterprise agent architectures and runtime observability.
 - RSS Feed EN: https://hsnlabs.ai/blog/feed_rss_created.xml
 - JSON Feed EN: https://hsnlabs.ai/blog/feed_json_created.json
+- The 2027 Career Musical Chairs Across Five Departments: https://hsnlabs.ai/blog/post/ai-career-musical-chairs-2027-30-roles-matrix/
+  A 30-role empirical matrix across HR, Finance, Sales, Marketing, and Tech showing where AI compresses headcount and how to calibrate 2027 career plans.
 - The AI Ownership Org Chart: Single vs. Shared: https://hsnlabs.ai/blog/post/ai-ownership-org-chart-single-vs-shared-accountability/
   Nine in ten companies lack a formally accountable agent owner while 52% suffer live incidents. Here is how one business DRI plus a backup closes the gap.
+- How AI Is Quietly Firing Skeptics Across Teams: https://hsnlabs.ai/blog/post/how-ai-quietly-fires-skeptics-2027/
+  AI rarely fires skeptics with a layoff memo. A peer using a personal copilot at 10x speed absorbs their workload months before budget cuts arrive.
 - human.md: Where AI Autonomy Stops and Humans Approve: https://hsnlabs.ai/blog/post/human-md-the-boundary-between-ai-autonomy-and-human-approval/
   Plain-text human.md files sketch where AI agents ought to pause, yet only live system controls stop unapproved actions across ERP and payroll.
 - OpenAI Launches Skydive and Ends Screen Busywork: https://hsnlabs.ai/blog/post/openai-skydive-end-of-busywork/
@@ -183,8 +187,12 @@ Technical posts, case studies, and post-mortems on enterprise agent architecture
 - Blog hsnlabs em Português: https://hsnlabs.ai/blog/pt/
 - Feed RSS em Português: https://hsnlabs.ai/blog/feed_rss_pt.xml
 - Feed JSON em Português: https://hsnlabs.ai/blog/feed_json_pt.json
+- Profissões em 2027: o jogo das cadeiras nas empresas: https://hsnlabs.ai/blog/pt/post/profissoes-2027-jogo-das-cadeiras-ia-30-cargos/
+  Matriz com 30 cargos em 5 áreas corporativas cruza projeção de vagas e uso real de IA para guiar orçamentos e o PDI 2027 no Brasil.
 - Organograma de donos da IA na empresa: https://hsnlabs.ai/blog/pt/post/organograma-de-donos-da-ia-na-empresa/
   Dois terços das empresas brasileiras já rodam agentes, mas só 19,8% definiram quem responde por eles. Veja o modelo de titular único com substituto.
+- Como a IA está demitindo silenciosamente os céticos: https://hsnlabs.ai/blog/pt/post/como-ia-esta-demitindo-silenciosamente-ceticos/
+  O colega com copiloto entrega 10x mais rápido e absorve o escopo do cético antes da revisão de orçamento. Veja os dados no Brasil e o corte nas lideranças.
 - human.md: o limite entre autonomia e aprovação humana: https://hsnlabs.ai/blog/pt/post/human-md-limite-entre-autonomia-ia-e-aprovacao-humana/
   Arquivos human.md mostram onde a IA deveria parar, mas só travas de sistema impedem cliques sem alçada no ERP, na folha e no caixa.
 - OpenAI lança Skydive e declara o fim do cornojob: https://hsnlabs.ai/blog/pt/post/openai-skydive-fim-do-cornojob/

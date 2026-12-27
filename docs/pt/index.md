@@ -18,6 +18,18 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
 ---
 
 <div class="blog-list" id="component-blog-list" data-posts-per-page="10">
+  <article class="blog-row blog-post-item" data-page="1" data-category="Future of Work" data-tags="future-of-work,ai-jobs-2027,pdi-2027,brazil-market,agentic-ai,workforce-strategy">
+    <a class="blog-row-card-link" href="/blog/pt/post/profissoes-2027-jogo-das-cadeiras-ia-30-cargos/">
+      <div class="blog-row-thumb">
+        <img src="../assets/images/posts/ai-career-musical-chairs-2027-30-roles-matrix/cover-pt.webp" alt="Profissões em 2027: o jogo das cadeiras nas empresas" loading="lazy">
+      </div>
+      <div class="blog-row-body">
+        <h2 class="blog-row-title">Profissões em 2027: o jogo das cadeiras nas empresas</h2>
+        <p class="blog-row-description">Cruzamos vagas e uso real de IA em 30 cargos de 5 áreas para guiar orçamentos de líderes e o PDI de profissionais em 2027.</p>
+        <p class="blog-row-meta">27/12/2026</p>
+      </div>
+    </a>
+  </article>
   <article class="blog-row blog-post-item" data-page="1" data-category="Future of Work" data-tags="future-of-work,ai-governance,ai-ownership,agentic-ai,enterprise-ai,org-chart">
     <a class="blog-row-card-link" href="/blog/pt/post/organograma-de-donos-da-ia-na-empresa/">
       <div class="blog-row-thumb">
@@ -27,6 +39,18 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
         <h2 class="blog-row-title">Organograma de donos da IA na empresa</h2>
         <p class="blog-row-description">No Brasil, 67,3% rodam agentes, mas só 19,8% têm dono claro. Veja o modelo de titular único com substituto.</p>
         <p class="blog-row-meta">26/12/2026</p>
+      </div>
+    </a>
+  </article>
+  <article class="blog-row blog-post-item" data-page="1" data-category="Why Agents Fail" data-tags="why-agents-fail,quiet-replacement,ai-adoption,brazil-market,agentic-ai,leveson">
+    <a class="blog-row-card-link" href="/blog/pt/post/como-ia-esta-demitindo-silenciosamente-ceticos/">
+      <div class="blog-row-thumb">
+        <img src="../assets/images/posts/how-ai-quietly-fires-skeptics-2027/cover-pt.webp" alt="Como a IA está demitindo silenciosamente os céticos" loading="lazy">
+      </div>
+      <div class="blog-row-body">
+        <h2 class="blog-row-title">Como a IA está demitindo silenciosamente os céticos</h2>
+        <p class="blog-row-description">O cético cai quando o colega com copiloto entrega 10x mais rápido e absorve seu escopo antes da revisão de orçamento.</p>
+        <p class="blog-row-meta">25/12/2026</p>
       </div>
     </a>
   </article>
@@ -114,7 +138,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="1" data-category="Future of Work" data-tags="future-of-work,agent-harness,ai-governance,accountability,cpf,enterprise-ai,incentives">
+  <article class="blog-row blog-post-item" data-page="2" data-category="Future of Work" data-tags="future-of-work,agent-harness,ai-governance,accountability,cpf,enterprise-ai,incentives" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/sabotadores-silenciosos-harness-agentico-lastro-cpf/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/silent-saboteurs-agent-harness-ownership/cover.webp" alt="Sabotadores silenciosos da IA agêntica: coautoria no harness e ganho no CPF" loading="lazy">
@@ -126,7 +150,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="1" data-category="Why Agents Fail" data-tags="agent-harness,ai-governance,ai-security,enterprise-ai,mcp">
+  <article class="blog-row blog-post-item" data-page="2" data-category="Why Agents Fail" data-tags="agent-harness,ai-governance,ai-security,enterprise-ai,mcp" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/deepseek-harness-e-a-armadilha-dos-plugins-em-2027/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/deepseek-harness-and-the-2027-plugin-trap/cover.webp" alt="DeepSeek Harness e a armadilha dos plugins em 2027" loading="lazy">
@@ -234,7 +258,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="2" data-category="Why Agents Fail" data-tags="why-agents-fail,tco-ia,propriedade-intelectual,ontologia,enterprise-ai" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="3" data-category="Why Agents Fail" data-tags="why-agents-fail,tco-ia,propriedade-intelectual,ontologia,enterprise-ai" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/custo-humano-ia-tokens-e-fim-propriedade-intelectual-software/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/why-tokens-cost-two-percent-and-software-ip-collapses/cover.webp" alt="Custo humano da IA, tokens a 2% e o fim da propriedade intelectual em software" loading="lazy">
@@ -246,7 +270,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="2" data-category="Future of Work" data-tags="future-of-work,economics,ai-agents,hybrid-workforce,labor-transition" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="3" data-category="Future of Work" data-tags="future-of-work,economics,ai-agents,hybrid-workforce,labor-transition" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/fim-do-trabalho-estavel-transicao-fluxos-agenticos/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/end-of-stable-work-hybrid-agentic-workforce/cover.webp" alt="O fim do trabalho estável: da reação contra a IA aos fluxos agênticos" loading="lazy">
@@ -354,7 +378,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="3" data-category="Agentic AI" data-tags="databricks,langgraph,architecture,data-contracts,production" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="4" data-category="Agentic AI" data-tags="databricks,langgraph,architecture,data-contracts,production" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/arquitetura-agentes-databricks-lakehouse-unity-catalog-langgraph/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/databricks-lakehouse-unity-catalog-langgraph-agent-architecture/cover.webp" alt="Databricks Lakehouse e LangGraph: Conectando Unity Catalog e Mosaic AI a Máquinas de Estado Operacionais" loading="lazy">
@@ -366,7 +390,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="3" data-category="Agentic AI" data-tags="evaluation,langgraph,architecture,production,guardrails" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="4" data-category="Agentic AI" data-tags="evaluation,langgraph,architecture,production,guardrails" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/arquitetura-agentes-braintrust-evals-cicd-langgraph/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/braintrust-evals-cicd-langgraph-agent-architecture/cover.webp" alt="Braintrust Evals e LangGraph: Substituindo Testes Manuais por CI/CD Determinístico" loading="lazy">
@@ -474,7 +498,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="4" data-category="Agentic AI" data-tags="ontology,knowledge-graph,architecture" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="5" data-category="Agentic AI" data-tags="ontology,knowledge-graph,architecture" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/ontologia-vs-grafo-conhecimento/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/ontology-vs-knowledge-graph/cover.webp" alt="Ontologia vs Grafo de Conhecimento: Diferenças Centrais, Arquitetura e Aplicações Enterprise" loading="lazy">
@@ -486,7 +510,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="4" data-category="Why Agents Fail" data-tags="ontology,database,vector-stores" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="5" data-category="Why Agents Fail" data-tags="ontology,database,vector-stores" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/ontologia-vs-schema-banco-dados/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/ontology-vs-database-schema/cover.webp" alt="Ontologia vs Schema de Banco de Dados: Por Que Tabelas Relacionais e Vetores Não Bastam para IA" loading="lazy">
@@ -594,7 +618,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="5" data-category="Future of Work" data-tags="insurance,healthcare,underwriting" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="6" data-category="Future of Work" data-tags="insurance,healthcare,underwriting" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/arbitragem-protocolo-sinistros-subscricao/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/protocol-arbitrage-claims-underwriting/cover.webp" alt="Arbitragem de Protocolo: Liquidação Multimodal Autônoma em Seguros e Saúde" loading="lazy">
@@ -606,7 +630,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="5" data-category="Why Agents Fail" data-tags="palantir,databricks,architecture" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="6" data-category="Why Agents Fail" data-tags="palantir,databricks,architecture" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/palantir-vs-databricks-arquitetura-agentes/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/palantir-vs-databricks-agent-architecture/cover.webp" alt="Palantir vs Databricks: Por Que Data Lakes Falham em Operações com Agentes Autônomos" loading="lazy">
@@ -714,7 +738,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="6" data-category="Agentic AI" data-tags="architecture,legacy-core,mainframe" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="7" data-category="Agentic AI" data-tags="architecture,legacy-core,mainframe" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/sistemas-legados-motor-execucao/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/legacy-core-backing-engine/cover.webp" alt="Sistemas Transacionais Legados Não Vão Morrer: Eles São o Motor" loading="lazy">
@@ -726,7 +750,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="6" data-category="Why Agents Fail" data-tags="architecture,schema-drift,mcp" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="7" data-category="Why Agents Fail" data-tags="architecture,schema-drift,mcp" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/deriva-de-integracao/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/integration-drift/cover.webp" alt="A Deriva de Integração: Quando Prompts Quebram Agentes em Produção" loading="lazy">
@@ -776,7 +800,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
   </article>
   <div id="blog-pagination" class="blog-pagination" data-total-pages="7" data-page-size="10">
     <div class="pagination-info">
-      <span id="pagination-status">Mostrando 1–10 de 63 posts</span>
+      <span id="pagination-status">Mostrando 1–10 de 65 posts</span>
     </div>
     <nav class="pagination-controls" aria-label="Paginação do Blog">
       <button class="pagination-btn pagination-nav" id="pagination-prev" disabled aria-label="Página anterior">

@@ -13,8 +13,8 @@
     <language>en</language>
 
     
-    <pubDate>Sun, 27 Dec 2026 09:17:08 -0000</pubDate>
-    <lastBuildDate>Sun, 27 Dec 2026 09:17:08 -0000</lastBuildDate>
+    <pubDate>Sun, 27 Dec 2026 10:47:45 -0000</pubDate>
+    <lastBuildDate>Sun, 27 Dec 2026 10:47:45 -0000</lastBuildDate>
     <ttl>1440</ttl>
 
     
@@ -30,6 +30,43 @@
     
 
     
+    
+    <item>
+      <title>The 2027 Career Musical Chairs Across Five Departments</title>
+      
+      
+        
+      <author>Hugo S. Nascimento</author>
+        
+      
+      
+      
+        
+      <category>Future of Work</category>
+        
+      <category>agentic-ai</category>
+        
+      <category>ai-jobs-2027</category>
+        
+      <category>career-strategy</category>
+        
+      <category>enterprise-ai</category>
+        
+      <category>future-of-work</category>
+        
+      <category>workforce-redesign</category>
+        
+      
+      <description>A 30-role empirical matrix across HR, Finance, Sales, Marketing, and Tech showing where AI compresses headcount and how to calibrate 2027 career plans.</description>
+      <link>https://hsnlabs.ai/blog/post/ai-career-musical-chairs-2027-30-roles-matrix/</link>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+      <source url="https://hsnlabs.ai/blog/feed_rss_updated.xml">Hugo Nascimento · Enterprise Agent Architecture</source>
+      
+      <guid isPermaLink="true">https://hsnlabs.ai/blog/post/ai-career-musical-chairs-2027-30-roles-matrix/</guid>
+      
+      <enclosure url="https://hsnlabs.ai/blog/assets/images/posts/ai-career-musical-chairs-2027-30-roles-matrix/cover.webp" type="image/webp" length="None" />
+      
+    </item>
     
     <item>
       <title>The AI Ownership Org Chart: Single vs. Shared</title>
@@ -65,6 +102,43 @@
       <guid isPermaLink="true">https://hsnlabs.ai/blog/post/ai-ownership-org-chart-single-vs-shared-accountability/</guid>
       
       <enclosure url="https://hsnlabs.ai/blog/assets/images/posts/ai-ownership-org-chart-single-vs-shared-accountability/cover.webp" type="image/webp" length="None" />
+      
+    </item>
+    
+    <item>
+      <title>How AI Is Quietly Firing Skeptics Across Teams</title>
+      
+      
+        
+      <author>Hugo S. Nascimento</author>
+        
+      
+      
+      
+        
+      <category>Why Agents Fail</category>
+        
+      <category>agentic-ai</category>
+        
+      <category>ai-adoption</category>
+        
+      <category>enterprise-ai</category>
+        
+      <category>leveson</category>
+        
+      <category>quiet-replacement</category>
+        
+      <category>why-agents-fail</category>
+        
+      
+      <description>AI rarely fires skeptics with a layoff memo. A peer using a personal copilot at 10x speed absorbs their workload months before budget cuts arrive.</description>
+      <link>https://hsnlabs.ai/blog/post/how-ai-quietly-fires-skeptics-2027/</link>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <source url="https://hsnlabs.ai/blog/feed_rss_updated.xml">Hugo Nascimento · Enterprise Agent Architecture</source>
+      
+      <guid isPermaLink="true">https://hsnlabs.ai/blog/post/how-ai-quietly-fires-skeptics-2027/</guid>
+      
+      <enclosure url="https://hsnlabs.ai/blog/assets/images/posts/how-ai-quietly-fires-skeptics-2027/cover.webp" type="image/webp" length="None" />
       
     </item>
     
@@ -684,76 +758,6 @@
       <guid isPermaLink="true">https://hsnlabs.ai/blog/post/end-of-saas-per-seat-pricing-2027/</guid>
       
       <enclosure url="https://hsnlabs.ai/blog/assets/images/posts/end-of-saas-per-seat-pricing-2027/cover.webp" type="image/webp" length="None" />
-      
-    </item>
-    
-    <item>
-      <title>Why Tokens Are 2% of AI Cost While Software IP Collapses</title>
-      
-      
-        
-      <author>Hugo S. Nascimento</author>
-        
-      
-      
-      
-        
-      <category>Why Agents Fail</category>
-        
-      <category>ai-tco</category>
-        
-      <category>enterprise-ai</category>
-        
-      <category>ontology</category>
-        
-      <category>software-ip</category>
-        
-      <category>why-agents-fail</category>
-        
-      
-      <description>Token prices fell 725x, yet 94% of enterprise AI TCO sits in integration, data, and human ops as generic SaaS IP commoditizes.</description>
-      <link>https://hsnlabs.ai/blog/post/why-tokens-cost-two-percent-and-software-ip-collapses/</link>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-      <source url="https://hsnlabs.ai/blog/feed_rss_updated.xml">Hugo Nascimento · Enterprise Agent Architecture</source>
-      
-      <guid isPermaLink="true">https://hsnlabs.ai/blog/post/why-tokens-cost-two-percent-and-software-ip-collapses/</guid>
-      
-      <enclosure url="https://hsnlabs.ai/blog/assets/images/posts/why-tokens-cost-two-percent-and-software-ip-collapses/cover.webp" type="image/webp" length="None" />
-      
-    </item>
-    
-    <item>
-      <title>The End of Stable Work: Turning AI Pushback into Accountable Workflows</title>
-      
-      
-        
-      <author>Hugo S. Nascimento</author>
-        
-      
-      
-      
-        
-      <category>Future of Work</category>
-        
-      <category>accountability</category>
-        
-      <category>ai-adoption</category>
-        
-      <category>enterprise-ai</category>
-        
-      <category>future-of-work</category>
-        
-      <category>workforce-transition</category>
-        
-      
-      <description>Why static office jobs are ending and how leaders turn AI pushback into accountable workflows backed by named sign-off and shared upside.</description>
-      <link>https://hsnlabs.ai/blog/post/end-of-stable-work-hybrid-agentic-workforce/</link>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-      <source url="https://hsnlabs.ai/blog/feed_rss_updated.xml">Hugo Nascimento · Enterprise Agent Architecture</source>
-      
-      <guid isPermaLink="true">https://hsnlabs.ai/blog/post/end-of-stable-work-hybrid-agentic-workforce/</guid>
-      
-      <enclosure url="https://hsnlabs.ai/blog/assets/images/posts/end-of-stable-work-hybrid-agentic-workforce/cover.webp" type="image/webp" length="None" />
       
     </item>
     

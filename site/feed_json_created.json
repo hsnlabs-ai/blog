@@ -13,6 +13,29 @@
     "language": "en",
     "items": [
         {
+            "id": "https://hsnlabs.ai/blog/post/ai-career-musical-chairs-2027-30-roles-matrix/",
+            "url": "https://hsnlabs.ai/blog/post/ai-career-musical-chairs-2027-30-roles-matrix/",
+            "title": "The 2027 Career Musical Chairs Across Five Departments",
+            "content_html": "A 30-role empirical matrix across HR, Finance, Sales, Marketing, and Tech showing where AI compresses headcount and how to calibrate 2027 career plans.",
+            "image": "https://hsnlabs.ai/blog/assets/images/posts/ai-career-musical-chairs-2027-30-roles-matrix/cover.webp",
+            "date_modified": "2026-12-27T00:00:00+00:00",
+            "date_published": "2026-12-27T00:00:00+00:00",
+            "authors": [
+                {
+                    "name": "Hugo S. Nascimento"
+                }
+            ],
+            "tags": [
+                "Future of Work",
+                "agentic-ai",
+                "ai-jobs-2027",
+                "career-strategy",
+                "enterprise-ai",
+                "future-of-work",
+                "workforce-redesign"
+            ]
+        },
+        {
             "id": "https://hsnlabs.ai/blog/post/ai-ownership-org-chart-single-vs-shared-accountability/",
             "url": "https://hsnlabs.ai/blog/post/ai-ownership-org-chart-single-vs-shared-accountability/",
             "title": "The AI Ownership Org Chart: Single vs. Shared",
@@ -33,6 +56,29 @@
                 "enterprise-ai",
                 "future-of-work",
                 "org-chart"
+            ]
+        },
+        {
+            "id": "https://hsnlabs.ai/blog/post/how-ai-quietly-fires-skeptics-2027/",
+            "url": "https://hsnlabs.ai/blog/post/how-ai-quietly-fires-skeptics-2027/",
+            "title": "How AI Is Quietly Firing Skeptics Across Teams",
+            "content_html": "AI rarely fires skeptics with a layoff memo. A peer using a personal copilot at 10x speed absorbs their workload months before budget cuts arrive.",
+            "image": "https://hsnlabs.ai/blog/assets/images/posts/how-ai-quietly-fires-skeptics-2027/cover.webp",
+            "date_modified": "2026-12-25T00:00:00+00:00",
+            "date_published": "2026-12-25T00:00:00+00:00",
+            "authors": [
+                {
+                    "name": "Hugo S. Nascimento"
+                }
+            ],
+            "tags": [
+                "Why Agents Fail",
+                "agentic-ai",
+                "ai-adoption",
+                "enterprise-ai",
+                "leveson",
+                "quiet-replacement",
+                "why-agents-fail"
             ]
         },
         {
@@ -419,50 +465,6 @@
                 "future-of-work",
                 "saas-pricing",
                 "unit-economics"
-            ]
-        },
-        {
-            "id": "https://hsnlabs.ai/blog/post/why-tokens-cost-two-percent-and-software-ip-collapses/",
-            "url": "https://hsnlabs.ai/blog/post/why-tokens-cost-two-percent-and-software-ip-collapses/",
-            "title": "Why Tokens Are 2% of AI Cost While Software IP Collapses",
-            "content_html": "Token prices fell 725x, yet 94% of enterprise AI TCO sits in integration, data, and human ops as generic SaaS IP commoditizes.",
-            "image": "https://hsnlabs.ai/blog/assets/images/posts/why-tokens-cost-two-percent-and-software-ip-collapses/cover.webp",
-            "date_modified": "2026-11-22T00:00:00+00:00",
-            "date_published": "2026-11-22T00:00:00+00:00",
-            "authors": [
-                {
-                    "name": "Hugo S. Nascimento"
-                }
-            ],
-            "tags": [
-                "Why Agents Fail",
-                "ai-tco",
-                "enterprise-ai",
-                "ontology",
-                "software-ip",
-                "why-agents-fail"
-            ]
-        },
-        {
-            "id": "https://hsnlabs.ai/blog/post/end-of-stable-work-hybrid-agentic-workforce/",
-            "url": "https://hsnlabs.ai/blog/post/end-of-stable-work-hybrid-agentic-workforce/",
-            "title": "The End of Stable Work: Turning AI Pushback into Accountable Workflows",
-            "content_html": "Why static office jobs are ending and how leaders turn AI pushback into accountable workflows backed by named sign-off and shared upside.",
-            "image": "https://hsnlabs.ai/blog/assets/images/posts/end-of-stable-work-hybrid-agentic-workforce/cover.webp",
-            "date_modified": "2026-11-20T00:00:00+00:00",
-            "date_published": "2026-11-20T00:00:00+00:00",
-            "authors": [
-                {
-                    "name": "Hugo S. Nascimento"
-                }
-            ],
-            "tags": [
-                "Future of Work",
-                "accountability",
-                "ai-adoption",
-                "enterprise-ai",
-                "future-of-work",
-                "workforce-transition"
             ]
         }
     ]
