@@ -18,6 +18,18 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
 ---
 
 <div class="blog-list" id="component-blog-list" data-posts-per-page="10">
+  <article class="blog-row blog-post-item" data-page="1" data-category="Future of Work" data-tags="future-of-work,total-rewards,variable-compensation,ai-jobs-2027,hr-strategy,clt-compliance">
+    <a class="blog-row-card-link" href="/blog/pt/post/fim-do-salario-fixo-alto-sem-variavel/">
+      <div class="blog-row-thumb">
+        <img src="../assets/images/posts/end-of-high-fixed-salary-without-variable-pay/cover-pt.webp" alt="O fim do salário fixo alto sem variável" loading="lazy">
+      </div>
+      <div class="blog-row-body">
+        <h2 class="blog-row-title">O fim do salário fixo alto sem variável</h2>
+        <p class="blog-row-description">Orçamento do fixo travou em 3% e o ganho por IA migra para variável fora de vendas sem quebrar na CLT.</p>
+        <p class="blog-row-meta">01/01/2027</p>
+      </div>
+    </a>
+  </article>
   <article class="blog-row blog-post-item" data-page="1" data-category="Future of Work" data-tags="future-of-work,ai-jobs-2027,pdi-2027,brazil-market,agentic-ai,workforce-strategy">
     <a class="blog-row-card-link" href="/blog/pt/post/profissoes-2027-jogo-das-cadeiras-ia-30-cargos/">
       <div class="blog-row-thumb">
@@ -126,7 +138,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="1" data-category="Future of Work" data-tags="future-of-work,hermes-agent,openclaw,agent-harness,always-on-agents,ai-agents,enterprise-ai">
+  <article class="blog-row blog-post-item" data-page="2" data-category="Future of Work" data-tags="future-of-work,hermes-agent,openclaw,agent-harness,always-on-agents,ai-agents,enterprise-ai" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/hermes-agent-v1-olympus-novidades-futuro-trabalho/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/hermes-agent-v1-olympus-release-openclaw-future-of-work/cover.webp" alt="Hermes Agent acaba de lançar versão 1.0 com interface reformulada e novos recursos" loading="lazy">
@@ -246,7 +258,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="2" data-category="Future of Work" data-tags="future-of-work,saas,economics,ai-agents,pricing" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="3" data-category="Future of Work" data-tags="future-of-work,saas,economics,ai-agents,pricing" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/fim-licenciamento-por-usuario-saas-2027/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/end-of-saas-per-seat-pricing-2027/cover.webp" alt="O fim da cobrança por usuário no SaaS: quando a IA assume a interface em 2027" loading="lazy">
@@ -366,7 +378,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="3" data-category="Future of Work" data-tags="future-of-work,economics,c-suite,ai-agents" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="4" data-category="Future of Work" data-tags="future-of-work,economics,c-suite,ai-agents" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/o-fenomeno-high-ic/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/the-high-ic-phenomenon/cover.webp" alt="O Fenômeno High IC: Produtividade e Equipes Enxutas" loading="lazy">
@@ -486,7 +498,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="4" data-category="Why Agents Fail" data-tags="ontology,definitive-guide,engineering" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="5" data-category="Why Agents Fail" data-tags="ontology,definitive-guide,engineering" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/o-que-e-uma-ontologia-para-agentes-ia/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/what-is-an-ontology-for-ai-agents/cover.webp" alt="O Que É uma Ontologia para Agentes de IA? O Guia Definitivo para Engenharia Corporativa" loading="lazy">
@@ -606,7 +618,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="5" data-category="Future of Work" data-tags="palantir,tco,pricing" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="6" data-category="Future of Work" data-tags="palantir,tco,pricing" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/preco-palantir-tco-alternativas-abertas/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/palantir-pricing-tco-and-open-alternatives/cover.webp" alt="O TCO Real da Palantir: A Barreira dos Milhões de Dólares e Alternativas Abertas Modernas" loading="lazy">
@@ -726,7 +738,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
       </div>
     </a>
   </article>
-  <article class="blog-row blog-post-item" data-page="6" data-category="Why Agents Fail" data-tags="architecture,rag,erp" style="display: none;">
+  <article class="blog-row blog-post-item" data-page="7" data-category="Why Agents Fail" data-tags="architecture,rag,erp" style="display: none;">
     <a class="blog-row-card-link" href="/blog/pt/post/por-que-rag-falha-em-erp/">
       <div class="blog-row-thumb">
         <img src="../assets/images/posts/why-rag-breaks-on-erp/cover.webp" alt="Por Que RAG Tradicional Falha em ERPs Financeiros" loading="lazy">
@@ -800,7 +812,7 @@ Arquiteturas entregues incluem **Deloitte**, **Santander**, **Softplan**, **Unip
   </article>
   <div id="blog-pagination" class="blog-pagination" data-total-pages="7" data-page-size="10">
     <div class="pagination-info">
-      <span id="pagination-status">Mostrando 1–10 de 65 posts</span>
+      <span id="pagination-status">Mostrando 1–10 de 66 posts</span>
     </div>
     <nav class="pagination-controls" aria-label="Paginação do Blog">
       <button class="pagination-btn pagination-nav" id="pagination-prev" disabled aria-label="Página anterior">

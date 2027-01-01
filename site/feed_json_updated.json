@@ -13,6 +13,29 @@
     "language": "en",
     "items": [
         {
+            "id": "https://hsnlabs.ai/blog/post/end-of-high-fixed-salary-without-variable-pay/",
+            "url": "https://hsnlabs.ai/blog/post/end-of-high-fixed-salary-without-variable-pay/",
+            "title": "The End of High Fixed Pay Without Variable",
+            "content_html": "Base raise budgets stalled near 3% as AI widened team output gaps, pushing enterprise upside into variable pools tied to audited margin.",
+            "image": "https://hsnlabs.ai/blog/assets/images/posts/end-of-high-fixed-salary-without-variable-pay/cover.webp",
+            "date_modified": "2027-01-01T00:00:00+00:00",
+            "date_published": "2027-01-01T00:00:00+00:00",
+            "authors": [
+                {
+                    "name": "Hugo S. Nascimento"
+                }
+            ],
+            "tags": [
+                "Future of Work",
+                "ai-jobs-2027",
+                "executive-pay",
+                "future-of-work",
+                "hr-strategy",
+                "total-rewards",
+                "variable-compensation"
+            ]
+        },
+        {
             "id": "https://hsnlabs.ai/blog/post/ai-career-musical-chairs-2027-30-roles-matrix/",
             "url": "https://hsnlabs.ai/blog/post/ai-career-musical-chairs-2027-30-roles-matrix/",
             "title": "The 2027 Career Musical Chairs Across Five Departments",
@@ -443,28 +466,6 @@
                 "enterprise-ai",
                 "mcp",
                 "why-agents-fail"
-            ]
-        },
-        {
-            "id": "https://hsnlabs.ai/blog/post/end-of-saas-per-seat-pricing-2027/",
-            "url": "https://hsnlabs.ai/blog/post/end-of-saas-per-seat-pricing-2027/",
-            "title": "The End of Per-Seat SaaS: When Agents Take Over the Interface in 2027",
-            "content_html": "Why per-seat SaaS pricing breaks in 2027 as AI agents bypass UI forms via MCP and named human sign-off becomes the scarce billing unit.",
-            "image": "https://hsnlabs.ai/blog/assets/images/posts/end-of-saas-per-seat-pricing-2027/cover.webp",
-            "date_modified": "2026-11-25T00:00:00+00:00",
-            "date_published": "2026-11-25T00:00:00+00:00",
-            "authors": [
-                {
-                    "name": "Hugo S. Nascimento"
-                }
-            ],
-            "tags": [
-                "Future of Work",
-                "ai-agents",
-                "enterprise-ai",
-                "future-of-work",
-                "saas-pricing",
-                "unit-economics"
             ]
         }
     ]
