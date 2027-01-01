@@ -13,8 +13,8 @@
     <language>en</language>
 
     
-    <pubDate>Sun, 27 Dec 2026 10:47:45 -0000</pubDate>
-    <lastBuildDate>Sun, 27 Dec 2026 10:47:45 -0000</lastBuildDate>
+    <pubDate>Fri, 01 Jan 2027 19:25:06 -0000</pubDate>
+    <lastBuildDate>Fri, 01 Jan 2027 19:25:06 -0000</lastBuildDate>
     <ttl>1440</ttl>
 
     
@@ -30,6 +30,43 @@
     
 
     
+    
+    <item>
+      <title>The End of High Fixed Pay Without Variable</title>
+      
+      
+        
+      <author>Hugo S. Nascimento</author>
+        
+      
+      
+      
+        
+      <category>Future of Work</category>
+        
+      <category>ai-jobs-2027</category>
+        
+      <category>executive-pay</category>
+        
+      <category>future-of-work</category>
+        
+      <category>hr-strategy</category>
+        
+      <category>total-rewards</category>
+        
+      <category>variable-compensation</category>
+        
+      
+      <description>Base raise budgets stalled near 3% as AI widened team output gaps, pushing enterprise upside into variable pools tied to audited margin.</description>
+      <link>https://hsnlabs.ai/blog/post/end-of-high-fixed-salary-without-variable-pay/</link>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <source url="https://hsnlabs.ai/blog/feed_rss_updated.xml">Hugo Nascimento · Enterprise Agent Architecture</source>
+      
+      <guid isPermaLink="true">https://hsnlabs.ai/blog/post/end-of-high-fixed-salary-without-variable-pay/</guid>
+      
+      <enclosure url="https://hsnlabs.ai/blog/assets/images/posts/end-of-high-fixed-salary-without-variable-pay/cover.webp" type="image/webp" length="None" />
+      
+    </item>
     
     <item>
       <title>The 2027 Career Musical Chairs Across Five Departments</title>
@@ -723,41 +760,6 @@
       <guid isPermaLink="true">https://hsnlabs.ai/blog/post/why-shopping-agents-failed-black-friday-2026/</guid>
       
       <enclosure url="https://hsnlabs.ai/blog/assets/images/posts/why-shopping-agents-failed-black-friday-2026/cover.webp" type="image/webp" length="None" />
-      
-    </item>
-    
-    <item>
-      <title>The End of Per-Seat SaaS: When Agents Take Over the Interface in 2027</title>
-      
-      
-        
-      <author>Hugo S. Nascimento</author>
-        
-      
-      
-      
-        
-      <category>Future of Work</category>
-        
-      <category>ai-agents</category>
-        
-      <category>enterprise-ai</category>
-        
-      <category>future-of-work</category>
-        
-      <category>saas-pricing</category>
-        
-      <category>unit-economics</category>
-        
-      
-      <description>Why per-seat SaaS pricing breaks in 2027 as AI agents bypass UI forms via MCP and named human sign-off becomes the scarce billing unit.</description>
-      <link>https://hsnlabs.ai/blog/post/end-of-saas-per-seat-pricing-2027/</link>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <source url="https://hsnlabs.ai/blog/feed_rss_updated.xml">Hugo Nascimento · Enterprise Agent Architecture</source>
-      
-      <guid isPermaLink="true">https://hsnlabs.ai/blog/post/end-of-saas-per-seat-pricing-2027/</guid>
-      
-      <enclosure url="https://hsnlabs.ai/blog/assets/images/posts/end-of-saas-per-seat-pricing-2027/cover.webp" type="image/webp" length="None" />
       
     </item>
     

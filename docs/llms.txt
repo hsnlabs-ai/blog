@@ -47,6 +47,8 @@ Anchoring agentic workflows to validated state machines across legacy ERPs to re
 Technical posts, case studies, and post-mortems on enterprise agent architectures and runtime observability.
 - RSS Feed EN: https://hsnlabs.ai/blog/feed_rss_created.xml
 - JSON Feed EN: https://hsnlabs.ai/blog/feed_json_created.json
+- The End of High Fixed Pay Without Variable: https://hsnlabs.ai/blog/post/end-of-high-fixed-salary-without-variable-pay/
+  Base raise budgets stalled near 3% as AI widened team output gaps, pushing enterprise upside into variable pools tied to audited margin.
 - The 2027 Career Musical Chairs Across Five Departments: https://hsnlabs.ai/blog/post/ai-career-musical-chairs-2027-30-roles-matrix/
   A 30-role empirical matrix across HR, Finance, Sales, Marketing, and Tech showing where AI compresses headcount and how to calibrate 2027 career plans.
 - The AI Ownership Org Chart: Single vs. Shared: https://hsnlabs.ai/blog/post/ai-ownership-org-chart-single-vs-shared-accountability/
@@ -187,6 +189,8 @@ Technical posts, case studies, and post-mortems on enterprise agent architecture
 - Blog hsnlabs em Português: https://hsnlabs.ai/blog/pt/
 - Feed RSS em Português: https://hsnlabs.ai/blog/feed_rss_pt.xml
 - Feed JSON em Português: https://hsnlabs.ai/blog/feed_json_pt.json
+- O fim do salário fixo alto sem variável: https://hsnlabs.ai/blog/pt/post/fim-do-salario-fixo-alto-sem-variavel/
+  Com reajustes fixos travados em 3% e IA multiplicando entregas fora de vendas, o ganho acima da mediana migra para bônus e metas protegidos na CLT.
 - Profissões em 2027: o jogo das cadeiras nas empresas: https://hsnlabs.ai/blog/pt/post/profissoes-2027-jogo-das-cadeiras-ia-30-cargos/
   Matriz com 30 cargos em 5 áreas corporativas cruza projeção de vagas e uso real de IA para guiar orçamentos e o PDI 2027 no Brasil.
 - Organograma de donos da IA na empresa: https://hsnlabs.ai/blog/pt/post/organograma-de-donos-da-ia-na-empresa/
