@@ -7,6 +7,30 @@
   "icon": "https://hsnlabs.ai/blog/assets/brand/symbol/symbol-square-pure-cyan.png",
   "items": [
     {
+      "id": "https://hsnlabs.ai/blog/pt/post/quando-todo-rastro-ensina-um-agente/",
+      "url": "https://hsnlabs.ai/blog/pt/post/quando-todo-rastro-ensina-um-agente/",
+      "title": "Quando todo rastro ensina um agente",
+      "summary": "Em 2030 todo sistema deixa rastro para agentes aprenderem, exigindo um pacto simples de convivência que separe fluxo de tribunal humano.",
+      "image": "https://hsnlabs.ai/blog/assets/images/posts/when-every-trace-trains-an-agent/cover-pt.webp",
+      "date_published": "2027-01-02T00:00:00+00:00",
+      "language": "pt-BR",
+      "tags": [
+        "Future of Work",
+        "future-of-work",
+        "agentic-workforce",
+        "workplace-coexistence",
+        "employee-brain",
+        "ai-governance",
+        "rbac"
+      ],
+      "authors": [
+        {
+          "name": "Hugo S. Nascimento",
+          "url": "https://hsnlabs.ai"
+        }
+      ]
+    },
+    {
       "id": "https://hsnlabs.ai/blog/pt/post/fim-do-salario-fixo-alto-sem-variavel/",
       "url": "https://hsnlabs.ai/blog/pt/post/fim-do-salario-fixo-alto-sem-variavel/",
       "title": "O fim do salário fixo alto sem variável",
