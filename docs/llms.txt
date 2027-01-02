@@ -47,6 +47,8 @@ Anchoring agentic workflows to validated state machines across legacy ERPs to re
 Technical posts, case studies, and post-mortems on enterprise agent architectures and runtime observability.
 - RSS Feed EN: https://hsnlabs.ai/blog/feed_rss_created.xml
 - JSON Feed EN: https://hsnlabs.ai/blog/feed_json_created.json
+- When Every Trace Trains an Agent: https://hsnlabs.ai/blog/post/when-every-trace-trains-an-agent/
+  By 2030 every system leaves traces that train agents, demanding simple coexistence rules separating workflow learning from human judgment.
 - The End of High Fixed Pay Without Variable: https://hsnlabs.ai/blog/post/end-of-high-fixed-salary-without-variable-pay/
   Base raise budgets stalled near 3% as AI widened team output gaps, pushing enterprise upside into variable pools tied to audited margin.
 - The 2027 Career Musical Chairs Across Five Departments: https://hsnlabs.ai/blog/post/ai-career-musical-chairs-2027-30-roles-matrix/
@@ -189,6 +191,8 @@ Technical posts, case studies, and post-mortems on enterprise agent architecture
 - Blog hsnlabs em Português: https://hsnlabs.ai/blog/pt/
 - Feed RSS em Português: https://hsnlabs.ai/blog/feed_rss_pt.xml
 - Feed JSON em Português: https://hsnlabs.ai/blog/feed_json_pt.json
+- Quando todo rastro ensina um agente: https://hsnlabs.ai/blog/pt/post/quando-todo-rastro-ensina-um-agente/
+  Em 2030 todo sistema deixa rastro para agentes aprenderem, exigindo um pacto simples de convivência que separe fluxo de tribunal humano.
 - O fim do salário fixo alto sem variável: https://hsnlabs.ai/blog/pt/post/fim-do-salario-fixo-alto-sem-variavel/
   Com reajustes fixos travados em 3% e IA multiplicando entregas fora de vendas, o ganho acima da mediana migra para bônus e metas protegidos na CLT.
 - Profissões em 2027: o jogo das cadeiras nas empresas: https://hsnlabs.ai/blog/pt/post/profissoes-2027-jogo-das-cadeiras-ia-30-cargos/
