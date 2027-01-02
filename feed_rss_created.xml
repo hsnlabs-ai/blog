@@ -13,8 +13,8 @@
     <language>en</language>
 
     
-    <pubDate>Fri, 01 Jan 2027 19:53:21 -0000</pubDate>
-    <lastBuildDate>Fri, 01 Jan 2027 19:53:21 -0000</lastBuildDate>
+    <pubDate>Sat, 02 Jan 2027 17:45:36 -0000</pubDate>
+    <lastBuildDate>Sat, 02 Jan 2027 17:45:36 -0000</lastBuildDate>
     <ttl>1440</ttl>
 
     
@@ -30,6 +30,43 @@
     
 
     
+    
+    <item>
+      <title>When Every Trace Trains an Agent</title>
+      
+      
+        
+      <dc:creator>Hugo S. Nascimento</dc:creator>
+        
+      
+      
+      
+        
+      <category>Future of Work</category>
+        
+      <category>agentic-workforce</category>
+        
+      <category>ai-governance</category>
+        
+      <category>employee-brain</category>
+        
+      <category>future-of-work</category>
+        
+      <category>rbac</category>
+        
+      <category>workplace-coexistence</category>
+        
+      
+      <description>By 2030 every system leaves traces that train agents, demanding simple coexistence rules separating workflow learning from human judgment.</description>
+      <link>https://hsnlabs.ai/blog/post/when-every-trace-trains-an-agent/</link>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <source url="https://hsnlabs.ai/blog/feed_rss_created.xml">Hugo Nascimento · Enterprise Agent Architecture</source>
+      
+      <guid isPermaLink="true">https://hsnlabs.ai/blog/post/when-every-trace-trains-an-agent/</guid>
+      
+      <enclosure url="https://hsnlabs.ai/blog/assets/images/posts/when-every-trace-trains-an-agent/cover.webp" type="image/webp" length="0" />
+      
+    </item>
     
     <item>
       <title>The End of High Fixed Pay Without Variable</title>
@@ -725,41 +762,6 @@
       <guid isPermaLink="true">https://hsnlabs.ai/blog/post/gtm-less-funnel-more-market-gravity/</guid>
       
       <enclosure url="https://hsnlabs.ai/blog/assets/images/posts/gtm-less-funnel-more-market-gravity/cover.webp" type="image/webp" length="0" />
-      
-    </item>
-    
-    <item>
-      <title>Why Shopping Agents Failed Black Friday 2026: 43% Error Rate and Bot Blocks</title>
-      
-      
-        
-      <dc:creator>Hugo S. Nascimento</dc:creator>
-        
-      
-      
-      
-        
-      <category>Why Agents Fail</category>
-        
-      <category>agentic-commerce</category>
-        
-      <category>browser-agents</category>
-        
-      <category>enterprise-ai</category>
-        
-      <category>mcp</category>
-        
-      <category>why-agents-fail</category>
-        
-      
-      <description>Black Friday 2026 exposed why browser agents fail—49% bot blocks and 42.8% errors—and why production AI needs typed ACP, UCP, and MCP contracts.</description>
-      <link>https://hsnlabs.ai/blog/post/why-shopping-agents-failed-black-friday-2026/</link>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-      <source url="https://hsnlabs.ai/blog/feed_rss_created.xml">Hugo Nascimento · Enterprise Agent Architecture</source>
-      
-      <guid isPermaLink="true">https://hsnlabs.ai/blog/post/why-shopping-agents-failed-black-friday-2026/</guid>
-      
-      <enclosure url="https://hsnlabs.ai/blog/assets/images/posts/why-shopping-agents-failed-black-friday-2026/cover.webp" type="image/webp" length="0" />
       
     </item>
     
